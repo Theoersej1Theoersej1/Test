@@ -1,6 +1,6 @@
 # Task 1 – sample 2: noter til gennemgang
 
-`Task1_sample2_Asger_extraction.xlsx` er hovedfilen (stram version, 120 events i 67 artikler). `Task1_sample2_Asger_extraction_inclusive.xlsx` er den brede version (173 events) til reference.
+`Task1_sample2_Asger_extraction.xlsx` er den endelige version. Rækker, der blev overvejet men ikke medtaget, står nedenfor med begrundelse (reglerne er beskrevet i README).
 Rækkenumrene nedenfor henviser til hovedfilen (Excel-række inkl. overskrift).
 
 ## Markerede rækker i hovedfilen
@@ -9,81 +9,77 @@ Rækkenumrene nedenfor henviser til hovedfilen (Excel-række inkl. overskrift).
 |---|---|---|---|
 | 6 | 2 | BORDERLINE | Non-involvement during six weeks of protests, contrasted with 1991. Borderline (journalist's characterisation). |
 | 8 | 4 | BORDERLINE | Reported disobedience in Yugoslav units, from a NATO (adversary) briefing - very uncertain. |
-| 10 | 5 | ACTOR-ELIGIBILITY | Retired general speaking as part of ABRI ('We have a high-stakes game here'): criticism of Suharto's concentration of power. Retired status flagged. |
-| 25 | 18 | ACTOR-ELIGIBILITY | Head of the Security Council overseeing police and security forces publicly concedes fraud and calls for a new vote. Eligibility: senior official whose security-sector role is stated; he opposes Shevardnadze's ouster. |
-| 36 | 29 | ACTOR-ELIGIBILITY | ACTOR ELIGIBILITY: a senator and ex-colonel; the source links him to the military via his coup past and 'considerable influence in the MILITARY and the POLICE'. Alleged plot; he denies involvement. |
-| 51 | 43 | BORDERLINE | Warning about the army's limits and implicit call for a settlement. |
-| 52 | 43 | BORDERLINE | Warning to the political factions (incl. the government). |
-| 54 | 45 | ACTOR-ELIGIBILITY | Attack on the president's residence described as a mutiny. ACTOR: the attackers are identified only through 'MUTINy' and the soldier casualties/arrests. |
-| 76 | 59 | BORDERLINE | Officers complain to the army chief about harassment by the president's security operatives. Borderline: an internal grievance. |
-| 85 | 66 | BORDERLINE | High command's decision to stay neutral in the crisis. |
-| 86 | 66 | BORDERLINE | Defence minister resigns from the embattled president's cabinet. Borderline: he resigns because his closeness to Bucaram compromised the military's neutrality. |
-| 88 | 70 | ACTOR-ELIGIBILITY | Prison guards' unions call a nationwide blockade and accuse the authorities. Eligibility: prison service is not on the worksheet's list (other state security organisation?) - flagged. |
-| 89 | 70 | ACTOR-ELIGIBILITY | Prison guards' blockades and protests against the government over working conditions. Eligibility flagged as above. |
-| 90 | 71 | ACTOR-ELIGIBILITY | Protest by security-force employees over exclusion and unpaid salaries. Location not tied to this group (the article lists Baghdad, Anbar and Basra). Eligibility: ministry security forces - flagged. |
-| 104 | 86 | INCUMBENT-AMBIGUOUS | Sacked officers rally against the (suspended) president. INCUMBENT ambiguous: the president is suspended and the government (Ponta) backs his impeachment. Former members: status tied to the protest. |
-| 115 | 97 | BORDERLINE | Officer seeks to leave to run against a government minister and takes the army chief to court. Borderline as anti-incumbent. |
-| 116 | 97 | ACTOR-ELIGIBILITY | Retired colonel challenging the president. ACTOR ELIGIBILITY: retired and acting as a politician; the source links him to his army status. |
-| 117 | 97 | ACTOR-ELIGIBILITY | Former officers who joined the opposition. Eligibility: former members in a political role. |
-| 118 | 97 | ACTOR-ELIGIBILITY | Retired major, now opposition official, criticises the regime's practice. Eligibility: acting as opposition politician (cf. Task II row 1872). |
+| 10 | 5 | BORDERLINE | Mild public criticism of government policy. Borderline: otherwise defends controlled openness. |
+| 11 | 5 | ACTOR-ELIGIBILITY | Retired general speaking as part of ABRI ('We have a high-stakes game here'): criticism of Suharto's concentration of power. Retired status flagged. |
+| 18 | 10 | BORDERLINE | Declared non-interference in the conflict between the government and the opposition. Borderline: also dismisses coup rumours. |
+| 27 | 18 | ACTOR-ELIGIBILITY | Head of the Security Council overseeing police and security forces publicly concedes fraud and calls for a new vote. Eligibility: senior official whose security-sector role is stated; he opposes Shevardnadze's ouster. |
+| 35 | 25 | BORDERLINE | Military charged with order under the state of emergency was absent as thousands defied the ban. Borderline: the emergency was annulled the same day. |
+| 39 | 29 | ACTOR-ELIGIBILITY | ACTOR ELIGIBILITY: a senator and ex-colonel; the source links him to the military via his coup past and 'considerable influence in the MILITARY and the POLICE'. Alleged plot; he denies involvement. |
+| 55 | 43 | BORDERLINE | Warning about the army's limits and implicit call for a settlement. |
+| 56 | 43 | BORDERLINE | Warning to the political factions (incl. the government). |
+| 58 | 45 | ACTOR-ELIGIBILITY | Attack on the president's residence described as a mutiny. ACTOR: the attackers are identified only through 'MUTINy' and the soldier casualties/arrests. |
+| 67 | 54 | BORDERLINE | Retired officers defend the general sacked for criticising the government. Borderline (retired; content of the defence not given). |
+| 74 | 57 | BORDERLINE | Headline of a linked report: an army chief announcing the president's dismissal (the coup announcement). |
+| 82 | 59 | BORDERLINE | Officers complain to the army chief about harassment by the president's security operatives. Borderline: an internal grievance. |
+| 85 | 61 | BORDERLINE | Military reportedly resisted deployment without legal assurances (conditional refusal). Perception of political actors - uncertain. |
+| 92 | 66 | BORDERLINE | High command's decision to stay neutral in the crisis. |
+| 93 | 66 | BORDERLINE | Defence minister resigns from the embattled president's cabinet. Borderline: he resigns because his closeness to Bucaram compromised the military's neutrality. |
+| 94 | 67 | BORDERLINE | Allegiance pledged to the constitution (not the president) amid rumours of his removal. Borderline: may be a stabilising statement. |
+| 96 | 70 | ACTOR-ELIGIBILITY | Prison guards' unions call a nationwide blockade and accuse the authorities. Eligibility: prison service is not on the worksheet's list (other state security organisation?) - flagged. |
+| 97 | 70 | ACTOR-ELIGIBILITY | Prison guards' blockades and protests against the government over working conditions. Eligibility flagged as above. |
+| 98 | 71 | ACTOR-ELIGIBILITY | Protest by security-force employees over exclusion and unpaid salaries. Location not tied to this group (the article lists Baghdad, Anbar and Basra). Eligibility: ministry security forces - flagged. |
+| 112 | 85 | BORDERLINE | Former chief calls the prosecution political. Borderline: defence of his own case. |
+| 113 | 86 | INCUMBENT-AMBIGUOUS | Sacked officers rally against the (suspended) president. INCUMBENT ambiguous: the president is suspended and the government (Ponta) backs his impeachment. Former members: status tied to the protest. |
+| 122 | 93 | BORDERLINE | Senior police investigator resigns in protest at his transfer and the treatment of his team; undermines the junta's claims. Borderline as anti-incumbent. |
+| 123 | 95 | BORDERLINE | A Syrian officer who broke away and is with the armed opposition. Borderline: his defection is described only as a status. |
+| 129 | 97 | BORDERLINE | Officer seeks to leave to run against a government minister and takes the army chief to court. Borderline as anti-incumbent. |
+| 130 | 97 | ACTOR-ELIGIBILITY | Retired colonel challenging the president. ACTOR ELIGIBILITY: retired and acting as a politician; the source links him to his army status. |
+| 131 | 97 | ACTOR-ELIGIBILITY | Former officers who joined the opposition. Eligibility: former members in a political role. |
+| 132 | 97 | ACTOR-ELIGIBILITY | Retired major, now opposition official, criticises the regime's practice. Eligibility: acting as opposition politician (cf. Task II row 1872). |
 
-## Fjernet i den stramme version (findes i den brede version)
+## Ekstraheret, men ikke medtaget (efter reglerne i README)
 
 | Artikel | Aktør | Begrundelse |
 |---|---|---|
-| 5 | the ARMED FORCEs chief of socio-political affairs, LIEUTENANT-General Syarwan Hamid | Policy advice ('needed to do more') while defending controlled openness - no opposition expressed. |
-| 6 | Suharto | Historical event mentioned only in passing - not an event reported by the article. |
-| 10 | Supreme COMMANDER Gen . Rueangrot Mahasaranon, head of the country’s ARMED FORCEs | Dismisses coup rumours; non-interference statement reassures the government. |
-| 13 | the ARMY | Historical event mentioned only in passing - not an event reported by the article. |
-| 15 | POLICE | Low police presence; no deliberate withholding described. |
-| 19 | An AIR FORCE fighter jet | Meaning of the flyover is the journalist's reading. |
-| 19 | the riot POLICE | Crowd pushed through the barricade - inability, not refusal. |
-| 19 | the MILITARY | Historical event mentioned only in passing - not an event reported by the article. |
-| 23 | POLICE | Historical event mentioned only in passing - not an event reported by the article. |
-| 25 | The MILITARY | Absence coincides with the state of emergency being annulled the same day. |
-| 27 | Its chief COMMANDER, Gen. Wiranto | Declining the vice-presidency is not described as opposition to the incumbent. |
-| 27 | Pakistan’s MILITARY | Historical event mentioned only in passing - not an event reported by the article. |
-| 29 | Honasan, an ex- COLONEL | Historical event mentioned only in passing - not an event reported by the article. |
-| 33 | the MILITARY | Historical event mentioned only in passing - not an event reported by the article. |
-| 34 | popular ARMY chief Abdel Fattah al-Sisi | Historical event mentioned only in passing - not an event reported by the article. |
-| 35 | an ARMY | Historical event mentioned only in passing - not an event reported by the article. |
-| 44 | Conte | Historical event mentioned only in passing - not an event reported by the article. |
-| 46 | the MILITARY | Historical event mentioned only in passing - not an event reported by the article. |
-| 52 | La Paz POLICE | Assembly 'not yet ... an uprising' - no disloyal act described. |
-| 54 | some retired OFFICERs | Content of the 'defence' is not described. |
-| 54 | the MILITARY regime that ran Brazil from 1964-1985 | Historical event mentioned only in passing - not an event reported by the article. |
-| 56 | About 20 SOLDIERs | Unclear whether these soldiers back the coup or the government. |
-| 57 | Burundi ARMY chief | Headline of a linked article; the coup is covered by the article's own text. |
-| 59 | former intelligence chief General Godefroid Niyombare | Historical event mentioned only in passing - not an event reported by the article. |
-| 60 | a POLICE OFFICER | Witness testimony to an NGO - no expressed opposition. |
-| 60 | a SOLDIER | Witness testimony to an NGO - no expressed opposition. |
-| 61 | the MILITARY | Rests on what 'Political sectors felt' (perception). |
-| 62 | Separovic | Resignation over the intelligence community, not the government. |
-| 67 | the ARMED FORCEs | Stabilising allegiance to the constitution amid coup rumours. |
-| 69 | Gutierrez, then an acting ARMY COLONEL | Historical event mentioned only in passing - not an event reported by the article. |
-| 76 | Guei’s MUTINeers | Historical event mentioned only in passing - not an event reported by the article. |
-| 77 | At least 33 rebel POLICEmen – including their leader | Surrender phase; the mutiny itself is already extracted. |
-| 80 | POLICE | Historical event mentioned only in passing - not an event reported by the article. |
-| 80 | MILITARY | Historical event mentioned only in passing - not an event reported by the article. |
-| 81 | the MILITARY | Historical event mentioned only in passing - not an event reported by the article. |
-| 81 | POLICE | Historical event mentioned only in passing - not an event reported by the article. |
-| 84 | The Paraguayan ARMY | Backs the constitutional successor after the president's reported resignation. |
-| 84 | former ARMY chief Lino Oviedo | Historical event mentioned only in passing - not an event reported by the article. |
-| 85 | Gen. Nosek | Defence of his own case. |
-| 87 | Park Chung-Hee, a former General | Historical event mentioned only in passing - not an event reported by the article. |
-| 87 | his own spy chief | Historical event mentioned only in passing - not an event reported by the article. |
-| 89 | As a COLONEL in the Sudanese MILITARY , al-Bashir | Historical event mentioned only in passing - not an event reported by the article. |
-| 91 | some of the OFFICERs who played key roles during the political unrest and the May 22 coup | Historical event mentioned only in passing - not an event reported by the article. |
-| 92 | Prayuth | Historical event mentioned only in passing - not an event reported by the article. |
-| 93 | lead POLICE investigator Paween Pongsiri | Resignation over personal safety and promotions; no opposition to the incumbent. |
-| 94 | the MILITARY | Historical event mentioned only in passing - not an event reported by the article. |
-| 95 | a breakaway Syrian OFFICER with the militants | Defection only implied as a status; no action described. |
-| 97 | a big number of senior ARMY OFFICERs | Anti-regime stance is a 'suspicion'; seeking retirement alone is not disloyalty. |
-| 97 | Gen Sejusa, then known as Tinyefuza | Historical event mentioned only in passing - not an event reported by the article. |
-| 97 | Brig Henry TumukundeR0111 | Historical event mentioned only in passing - not an event reported by the article. |
-| 97 | Col Fred BogereThe former UPDF MP | Historical event mentioned only in passing - not an event reported by the article. |
-| 98 | Charlottesville POLICE Chief Al Thomas | Misconduct (obstructing a records request), not opposition to the incumbent. |
-| 100 | ARMY TROOPs | Historical event mentioned only in passing - not an event reported by the article. |
+| 6 | Suharto | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 13 | the ARMY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 15 | POLICE | Rule 2: 'very little visible POLICE presence' - no withholding of enforcement is described. |
+| 19 | An AIR FORCE fighter jet | Rule 3: the meaning of the flyover is the journalist's reading ('reminders'). |
+| 19 | the riot POLICE | Rule 4: the crowd 'pushed quickly through' the barricade - inability, not refusal. |
+| 19 | the MILITARY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 23 | POLICE | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 27 | Its chief COMMANDER, Gen. Wiranto | Rule 2: declining the vice-presidency 'to concentrate on security matters' is not opposition on its face. |
+| 27 | Pakistan’s MILITARY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 29 | Honasan, an ex- COLONEL | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 34 | popular ARMY chief Abdel Fattah al-Sisi | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 35 | an ARMY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 44 | Conte | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 46 | the MILITARY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 52 | La Paz POLICE | Rule 2: police assembled but 'have not yet spoken of an uprising' - no disloyal act described. |
+| 54 | the MILITARY regime that ran Brazil from 1964-1985 | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 56 | About 20 SOLDIERs | Rule 2: not stated whether these soldiers act for or against the government. |
+| 59 | former intelligence chief General Godefroid Niyombare | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 60 | a POLICE OFFICER | Rule 2: giving witness accounts to an NGO is not described as opposition. |
+| 60 | a SOLDIER | Rule 2: giving witness accounts to an NGO is not described as opposition. |
+| 62 | Separovic | Rule 2: dissatisfaction with the intelligence community, not the government. |
+| 69 | Gutierrez, then an acting ARMY COLONEL | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 76 | Guei’s MUTINeers | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 77 | At least 33 rebel POLICEmen – including their leader | Rule 2: surrender; the mutiny itself is already extracted for this article. |
+| 80 | POLICE | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 80 | MILITARY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 81 | the MILITARY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 81 | POLICE | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 84 | The Paraguayan ARMY | Rule 2: backs the successor 'after' the president's reported resignation. |
+| 84 | former ARMY chief Lino Oviedo | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 87 | Park Chung-Hee, a former General | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 87 | his own spy chief | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 89 | As a COLONEL in the Sudanese MILITARY , al-Bashir | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 91 | some of the OFFICERs who played key roles during the political unrest and the May 22 coup | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 92 | Prayuth | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 94 | the MILITARY | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
+| 97 | a big number of senior ARMY OFFICERs | Rule 3: seeking retirement alone; the anti-regime stance is only a 'suspicion'. |
+| 98 | Charlottesville POLICE Chief Al Thomas | Rule 2: a records dispute with the city council - not directed at the incumbent government. |
+| 100 | ARMY TROOPs | Rule 6: historical event mentioned only in passing as background - not part of the events the article reports. |
 
 ## Fravalgt allerede ved ekstraktionen
 
@@ -164,6 +160,6 @@ Rækkenumrene nedenfor henviser til hovedfilen (Excel-række inkl. overskrift).
 | 99 | Lt.-Cmdr. Queeg / executive OFFICER Steve Maryk | The Caine MUTINy | Fictional film plot. |
 | 100 | forces loyal to former President Ali Abdullah Saleh who did not take part in recent fighting | Houthi call for mobilisation | No act of these forces is described. |
 
-## Artikler uden events i hovedfilen (33)
+## Artikler uden events i hovedfilen (26)
 
-10, 15, 21, 25, 27, 33, 34, 35, 41, 46, 47, 48, 50, 61, 67, 69, 72, 74, 75, 76, 78, 80, 81, 83, 84, 87, 91, 92, 93, 94, 95, 98, 99
+15, 21, 27, 34, 35, 41, 46, 47, 48, 50, 69, 72, 74, 75, 76, 78, 80, 81, 83, 84, 87, 91, 92, 94, 98, 99
