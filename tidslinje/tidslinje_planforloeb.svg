@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="790" viewBox="0 0 2000 790" font-family="'Times New Roman', 'Liberation Serif', serif">
+<rect width="2000" height="790" fill="#ffffff"/>
+<line x1="180" y1="270" x2="1708.2" y2="270" stroke="#2b5fc6" stroke-width="5" stroke-linecap="round"/>
+<line x1="185.3" y1="270" x2="185.3" y2="84" stroke="#2b5fc6" stroke-width="2.5"/>
+<rect x="177.3" y="20" width="262" height="64" rx="4" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3"/>
+<text x="187.3" y="44" font-size="17" font-weight="bold" fill="#111">Efterår 2024</text>
+<text x="187.3" y="66" font-size="17" fill="#111">Dialog om datacenter indledes.</text>
+<line x1="744.9" y1="270" x2="744.9" y2="234" stroke="#2b5fc6" stroke-width="2.5"/>
+<rect x="736.9" y="148" width="236" height="86" rx="4" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3"/>
+<text x="746.9" y="172" font-size="17" font-weight="bold" fill="#111">Sommer 2025</text>
+<text x="746.9" y="194" font-size="17" fill="#111">Høring om afgrænsning af</text>
+<text x="746.9" y="216" font-size="17" fill="#111">miljøvurderingen.</text>
+<line x1="1088.4" y1="270" x2="1088.4" y2="106" stroke="#2b5fc6" stroke-width="2.5"/>
+<rect x="1080.4" y="20" width="202" height="86" rx="4" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3"/>
+<text x="1090.4" y="44" font-size="17" font-weight="bold" fill="#111">Jan. 2026</text>
+<text x="1090.4" y="66" font-size="17" fill="#111">Ministeren giver</text>
+<text x="1090.4" y="88" font-size="17" fill="#111">planlægningstilladelse.</text>
+<line x1="1239.8" y1="270" x2="1239.8" y2="234" stroke="#2b5fc6" stroke-width="2.5"/>
+<rect x="1231.8" y="148" width="172" height="86" rx="4" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3"/>
+<text x="1241.8" y="172" font-size="17" font-weight="bold" fill="#111">Apr. 2026</text>
+<text x="1241.8" y="194" font-size="17" fill="#111">Byrådet vedtager</text>
+<text x="1241.8" y="216" font-size="17" fill="#111">planforslaget.</text>
+<line x1="1538.9" y1="270" x2="1538.9" y2="106" stroke="#2b5fc6" stroke-width="2.5"/>
+<rect x="1530.9" y="20" width="178" height="86" rx="4" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3"/>
+<text x="1540.9" y="44" font-size="17" font-weight="bold" fill="#111">6. okt. 2026</text>
+<text x="1540.9" y="66" font-size="17" fill="#111">Byrådet vedtager</text>
+<text x="1540.9" y="88" font-size="17" fill="#111">planerne endeligt.</text>
+<circle cx="185.3" cy="270" r="6.5" fill="#2b5fc6"/>
+<circle cx="744.9" cy="270" r="6.5" fill="#2b5fc6"/>
+<circle cx="1088.4" cy="270" r="6.5" fill="#2b5fc6"/>
+<circle cx="1239.8" cy="270" r="6.5" fill="#2b5fc6"/>
+<circle cx="1538.9" cy="270" r="6.5" fill="#2b5fc6"/>
+<line x1="180" y1="404" x2="1007.7631578947369" y2="404" stroke="#6ea7e7" stroke-width="2" stroke-dasharray="6 7" opacity="0.7"/>
+<line x1="1007.7631578947369" y1="404" x2="1708.2" y2="404" stroke="#6ea7e7" stroke-width="5" stroke-linecap="round"/>
+<line x1="1007.8" y1="404" x2="1007.8" y2="582" stroke="#6ea7e7" stroke-width="2.5"/>
+<rect x="999.8" y="582" width="180" height="86" rx="4" fill="#ffffff" stroke="#6ea7e7" stroke-width="3"/>
+<text x="1009.8" y="606" font-size="17" font-weight="bold" fill="#111">Dec. 2025</text>
+<text x="1009.8" y="628" font-size="17" fill="#111">Microsoft anmoder</text>
+<text x="1009.8" y="650" font-size="17" fill="#111">om lokalplaner.</text>
+<line x1="1182.2" y1="404" x2="1182.2" y2="440" stroke="#6ea7e7" stroke-width="2.5"/>
+<rect x="1174.2" y="440" width="120" height="64" rx="4" fill="#ffffff" stroke="#6ea7e7" stroke-width="3"/>
+<text x="1184.2" y="464" font-size="17" font-weight="bold" fill="#111">Forår 2026</text>
+<text x="1184.2" y="486" font-size="17" fill="#111">Idéfase.</text>
+<line x1="1476.0" y1="404" x2="1476.0" y2="700" stroke="#6ea7e7" stroke-width="2.5"/>
+<rect x="1468.0" y="700" width="180" height="64" rx="4" fill="#ffffff" stroke="#6ea7e7" stroke-width="3"/>
+<text x="1478.0" y="724" font-size="17" font-weight="bold" fill="#111">Sensommer 2026</text>
+<text x="1478.0" y="746" font-size="17" fill="#111">Afgrænsningshøring.</text>
+<line x1="1587.6" y1="404" x2="1587.6" y2="582" stroke="#6ea7e7" stroke-width="2.5"/>
+<rect x="1579.6" y="582" width="150" height="86" rx="4" fill="#ffffff" stroke="#6ea7e7" stroke-width="3"/>
+<text x="1589.6" y="606" font-size="17" font-weight="bold" fill="#111">3. nov. 2026</text>
+<text x="1589.6" y="628" font-size="17" fill="#111">Planlægningen</text>
+<text x="1589.6" y="650" font-size="17" fill="#111">sættes i bero.</text>
+<line x1="1641.6" y1="404" x2="1641.6" y2="440" stroke="#6ea7e7" stroke-width="2.5"/>
+<rect x="1633.6" y="440" width="200" height="108" rx="4" fill="#ffffff" stroke="#6ea7e7" stroke-width="3"/>
+<text x="1643.6" y="464" font-size="17" font-weight="bold" fill="#111">Dec. 2026</text>
+<text x="1643.6" y="486" font-size="17" fill="#111">Tinghøj ventes opgivet;</text>
+<text x="1643.6" y="508" font-size="17" fill="#111">Lunde fortsætter.</text>
+<text x="1643.6" y="530" font-size="17" fill="#111">Ingen endelig afgørelse.</text>
+<circle cx="1007.8" cy="404" r="6.5" fill="#6ea7e7"/>
+<circle cx="1182.2" cy="404" r="6.5" fill="#6ea7e7"/>
+<circle cx="1476.0" cy="404" r="6.5" fill="#6ea7e7"/>
+<circle cx="1587.6" cy="404" r="6.5" fill="#6ea7e7"/>
+<circle cx="1641.6" cy="404" r="6.5" fill="#6ea7e7"/>
+<rect x="172" y="319.0" width="1758" height="36" fill="#14245a"/>
+<polygon points="1929,306 1975,337 1929,368" fill="#14245a"/>
+<text x="186" y="344" font-size="20" font-weight="bold" fill="#ffffff">Sep. 2024</text>
+<text x="304" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="348" y="344" font-size="20" font-weight="bold" fill="#ffffff">Dec. 2024</text>
+<text x="466" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="510" y="344" font-size="20" font-weight="bold" fill="#ffffff">Mar. 2025</text>
+<text x="628" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="672" y="344" font-size="20" font-weight="bold" fill="#ffffff">Jun. 2025</text>
+<text x="790" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="834" y="344" font-size="20" font-weight="bold" fill="#ffffff">Sep. 2025</text>
+<text x="952" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="996" y="344" font-size="20" font-weight="bold" fill="#ffffff">Dec. 2025</text>
+<text x="1114" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="1158" y="344" font-size="20" font-weight="bold" fill="#ffffff">Mar. 2026</text>
+<text x="1276" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="1320" y="344" font-size="20" font-weight="bold" fill="#ffffff">Jun. 2026</text>
+<text x="1438" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="1482" y="344" font-size="20" font-weight="bold" fill="#ffffff">Sep. 2026</text>
+<text x="1600" y="344" font-size="17" fill="#ffffff">&#9654;</text>
+<text x="1644" y="344" font-size="20" font-weight="bold" fill="#ffffff">Dec. 2026</text>
+<text x="160" y="278" font-size="24" font-weight="bold" text-anchor="end" fill="#111">Krageris</text>
+<text x="160" y="398" font-size="24" font-weight="bold" text-anchor="end" fill="#111">Tinghøj og</text>
+<text x="160" y="424" font-size="24" font-weight="bold" text-anchor="end" fill="#111">Lunde</text>
+</svg>
