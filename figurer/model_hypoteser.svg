@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820" font-family="'Times New Roman', 'Liberation Serif', serif">
+<rect width="1500" height="820" fill="#ffffff"/>
+<rect x="20" y="30" width="545" height="175" rx="5" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3.5"/>
+<text x="292.5" y="132.5" font-size="42" text-anchor="middle" fill="#111111"><tspan font-weight="bold">H1:</tspan> Eksternaliteter</text>
+<rect x="20" y="320" width="545" height="175" rx="5" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3.5"/>
+<text x="292.5" y="422.5" font-size="42" text-anchor="middle" fill="#111111"><tspan font-weight="bold">H2:</tspan> Kompensation</text>
+<rect x="20" y="610" width="545" height="175" rx="5" fill="#cfe2f8" stroke="#2b5fc6" stroke-width="3.5"/>
+<text x="292.5" y="712.5" font-size="42" text-anchor="middle" fill="#111111"><tspan font-weight="bold">H3:</tspan> Lokale gevinster</text>
+<rect x="930" y="320" width="545" height="175" rx="5" fill="#14245a" stroke="#14245a" stroke-width="3.5"/>
+<text x="1202.5" y="422.5" font-size="42" font-weight="bold" text-anchor="middle" fill="#ffffff">Lokal modstand</text>
+<line x1="612" y1="120" x2="884.3" y2="346.9" stroke="#2b5fc6" stroke-width="4.5" stroke-linecap="round"/><polygon points="900,360 876.9,353.5 889.4,338.5" fill="#2b5fc6"/>
+<line x1="612" y1="407" x2="879.6" y2="407.0" stroke="#2b5fc6" stroke-width="4.5" stroke-linecap="round"/><polygon points="900,407 878.1,416.8 878.1,397.2" fill="#2b5fc6"/>
+<line x1="612" y1="694" x2="884.3" y2="467.1" stroke="#2b5fc6" stroke-width="4.5" stroke-linecap="round"/><polygon points="900,454 889.4,475.5 876.9,460.5" fill="#2b5fc6"/>
+<text x="762" y="205" font-size="64" font-weight="bold" text-anchor="middle" fill="#14245a">+</text>
+<text x="735" y="372" font-size="64" font-weight="bold" text-anchor="middle" fill="#14245a">−</text>
+<text x="762" y="640" font-size="64" font-weight="bold" text-anchor="middle" fill="#14245a">−</text>
+</svg>
