@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1050" height="780" viewBox="0 0 1050 780" font-family="'Times New Roman', 'Liberation Serif', serif">
 <rect width="1050" height="780" fill="#ffffff"/>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b5fc6"/></marker></defs>
-<line x1="140" y1="670" x2="140" y2="72.59999999999991" stroke="#111111" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="140" y1="670" x2="140" y2="79.59999999999991" stroke="#111111" stroke-width="2.5" marker-end="url(#ah)"/>
 <line x1="140" y1="670" x2="945.6" y2="670" stroke="#111111" stroke-width="2.5" marker-end="url(#ah)"/>
-<text x="120" y="80.59999999999991" font-size="24" text-anchor="end" fill="#111111">Kr. pr.</text>
-<text x="120" y="108.59999999999991" font-size="24" text-anchor="end" fill="#111111">enhed</text>
-<text x="945.6" y="714" font-size="24" text-anchor="end" fill="#111111">Datacenter (Q)</text>
-<line x1="646.7" y1="418.7" x2="646.7" y2="670" stroke="#6ea7e7" stroke-width="2" stroke-dasharray="4 6"/>
-<line x1="393.3" y1="283.3" x2="393.3" y2="670" stroke="#2b5fc6" stroke-width="2" stroke-dasharray="4 6"/>
-<line x1="520.0" y1="351.0" x2="520.0" y2="670" stroke="#6ea7e7" stroke-width="2" stroke-dasharray="4 6"/>
-<line x1="162.8" y1="160.2" x2="900" y2="554.0" stroke="#14245a" stroke-width="3.5"/>
-<text x="912" y="563.0" font-size="26" font-weight="bold" fill="#111111">D</text>
-<line x1="140" y1="612.0" x2="900.0" y2="322.0" stroke="#6ea7e7" stroke-width="3.5"/>
-<text x="912.0" y="331.0" font-size="26" font-weight="bold" fill="#111111" text-anchor="start">S<tspan dy="8" font-size="17">priv</tspan></text>
-<line x1="140" y1="380.0" x2="793.6" y2="130.6" stroke="#2b5fc6" stroke-width="3.5"/>
-<text x="805.6" y="139.6" font-size="26" font-weight="bold" fill="#111111" text-anchor="start">S<tspan dy="8" font-size="17">priv+NE</tspan></text>
-<line x1="140" y1="496.0" x2="900.0" y2="206.0" stroke="#6ea7e7" stroke-width="3.5" stroke-dasharray="12 8"/>
-<text x="912.0" y="215.0" font-size="26" font-weight="bold" fill="#111111" text-anchor="start">S<tspan dy="8" font-size="17">priv+K</tspan></text>
-<line x1="748.0" y1="374.0" x2="748.0" y2="268.0" stroke="#2b5fc6" stroke-width="3" marker-end="url(#ab)"/>
-<text x="762.0" y="331.0" font-size="24" font-weight="bold" fill="#2b5fc6">K</text>
-<circle cx="646.7" cy="418.7" r="7" fill="#6ea7e7" stroke="#fff" stroke-width="2"/>
-<circle cx="393.3" cy="283.3" r="7" fill="#2b5fc6" stroke="#fff" stroke-width="2"/>
-<circle cx="520.0" cy="351.0" r="7" fill="#6ea7e7" stroke="#fff" stroke-width="2"/>
+<text x="120" y="87.59999999999991" font-size="24" text-anchor="end" fill="#111111">Kr. pr.</text>
+<text x="120" y="115.59999999999991" font-size="24" text-anchor="end" fill="#111111">enhed</text>
+<text x="945.6" y="756" font-size="24" text-anchor="end" fill="#111111">Datacenter (Q)</text>
+<line x1="646.7" y1="366.0" x2="646.7" y2="670" stroke="#6ea7e7" stroke-width="2" stroke-dasharray="4 6"/>
+<line x1="393.3" y1="254.0" x2="393.3" y2="670" stroke="#2b5fc6" stroke-width="2" stroke-dasharray="4 6"/>
+<line x1="520.0" y1="310.0" x2="520.0" y2="670" stroke="#6ea7e7" stroke-width="2" stroke-dasharray="4 6"/>
+<line x1="162.8" y1="152.1" x2="900" y2="478.0" stroke="#14245a" stroke-width="3.5"/>
+<text x="912" y="487.0" font-size="26" font-weight="bold" fill="#111111">D</text>
+<line x1="140" y1="526.0" x2="900.0" y2="286.0" stroke="#6ea7e7" stroke-width="3.5"/>
+<text x="912.0" y="295.0" font-size="26" font-weight="bold" fill="#111111" text-anchor="start">S<tspan dy="8" font-size="17">priv</tspan></text>
+<line x1="140" y1="334.0" x2="793.6" y2="127.6" stroke="#2b5fc6" stroke-width="3.5"/>
+<text x="805.6" y="136.6" font-size="26" font-weight="bold" fill="#111111" text-anchor="start">S<tspan dy="8" font-size="17">priv+NE</tspan></text>
+<line x1="140" y1="430.0" x2="900.0" y2="190.0" stroke="#6ea7e7" stroke-width="3.5" stroke-dasharray="12 8"/>
+<text x="912.0" y="199.0" font-size="26" font-weight="bold" fill="#111111" text-anchor="start">S<tspan dy="8" font-size="17">priv+K</tspan></text>
+<line x1="748.0" y1="328.0" x2="748.0" y2="242.0" stroke="#2b5fc6" stroke-width="3" marker-end="url(#ab)"/>
+<text x="762.0" y="295.0" font-size="24" font-weight="bold" fill="#2b5fc6">K</text>
+<circle cx="646.7" cy="366.0" r="7" fill="#6ea7e7" stroke="#fff" stroke-width="2"/>
+<circle cx="393.3" cy="254.0" r="7" fill="#2b5fc6" stroke="#fff" stroke-width="2"/>
+<circle cx="520.0" cy="310.0" r="7" fill="#6ea7e7" stroke="#fff" stroke-width="2"/>
 <text x="646.7" y="710.0" font-size="24" font-weight="normal" fill="#111111" text-anchor="middle">Q<tspan dy="8" font-size="16">priv</tspan></text>
 <text x="393.3" y="710.0" font-size="24" font-weight="normal" fill="#111111" text-anchor="middle">Q<tspan dy="8" font-size="16">priv+NE</tspan></text>
 <text x="520.0" y="710.0" font-size="24" font-weight="normal" fill="#111111" text-anchor="middle">Q<tspan dy="8" font-size="16">priv+K</tspan></text>
