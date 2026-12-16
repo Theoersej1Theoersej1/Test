@@ -1,0 +1,8 @@
+nr,dato,medie,type,dit_ark_Tinghoej_Neg_Nab_Str,vurdering,stoerrelse_relationel_til_landsby,stoerrelse_selvstaendig,nabogener_alligevel,kort_belaeg
+C38,01.05.2026,Information,reportage (primært Holbæk),1/0/1,størrelse i forhold til landsbyen,1,0,0,"Tinghøj-anlægget ""omkring syv gange større end byen""; ""passer slet ikke ind"""
+C39,01.05.2026,Jydske Vestkysten Varde,læserbrev,1/0/1,ikke størrelse (snæver regel): antal naboer og nærhed,0,0,0,"anden placering ""for at minimere antallet af berørte naboer""; tung industri op ad en landsby med 200 indbyggere"
+C40,04.05.2026,Information,leder (national energikritik),1/0/1,størrelse i forhold til landsbyen,1,0,0,"datacenter ""omkring syv gange større end landsbyen"""
+C47,19.05.2026,Jydske Vestkysten Varde,læserbrev,1/0/1,størrelse knyttet til nærmeste nabo,0,1,0,"1 km længde, 60 m bredde, 24 m højde, 34 m skorstene; ""Danmarks største datacenter som nærmeste nabo"""
+C78,15.08.2026,JydskeVestkysten,læserbrev,1/0/1,selvstændigt størrelsesargument,0,1,0,"nej til ""enhver størrelse"" og til ""gigantiske hyperscale-anlæg"" (nævner også placering)"
+C93,25.09.2026,Kristeligt Dagblad,nyhed (national),1/0/1,størrelse i forhold til landsbyen,1,0,0,"150 hektar nær en landsby med godt 200 mennesker; ""så stort et datacenter"" i netop deres lokalsamfund"
+C120,28.10.2026,Danmarks Radio,nyhed (national),1/0/1,størrelse i forhold til landsbyen + nabogener,1,0,1,"200 indbyggere og ""en ny nabo"" i form af 5 haller (500 m lange, 32 m høje); bannere om ny udsigt og til salg-skilte"
