@@ -38,26 +38,32 @@ Opgaven er et kvalitativt komparativt casestudie af tre cases, der kombinerer ko
 
 Alle projekter ligger i Varde Kommune og er behandlet af samme planmyndighed efter samme procedure og med samme fokus på borgerinddragelse (Varde Kommune 2023), og modstanden har været rettet mod samme byråd. Samme kommune gør det også sandsynligt, at lokalsamfundene ligner hinanden, hvilket er relevant, fordi ressourcer og netværk påvirker evnen til at mobilisere (McCarthy & Zald 1977; Marwell et al. 1988). Tabel 1 bekræfter, at forskellene er små.
 
-Projekterne forløb i overlappende perioder. Krageris blev kendt i sep. 2024 og Microsofts projekter i dec. 2025, men de seneste beslutninger faldt inden for én måned i okt.–nov. 2026 (Varde Kommune 2026a; b; c), og modstanden opgøres frem til dem. Borgerne kunne derfor mobilisere med samme nationale stemning, da datacentre i 2026 blev et stridsspørgsmål (TV 2 Øst 2026; Køge Kommune 2026; Danske Kommuner 2026; DR 2026a). Krageris' længere forløb håndteres med robusthedstest på samme stadie som Lunde og Tinghøj.
-
-Bygherrerne er atNorth (Krageris) og Microsoft (Lunde og Tinghøj), begge nordamerikanske [TJEK: atNorths ejerforhold] og med andre datacentre i Danmark (atNorth 2026a; Microsoft 2026a). Da Microsoft har opført datacentre i Høje-Taastrup, Køge og Roskilde uden nævneværdig modstand (Microsoft 2026b), synes ejerskab ikke at forklare forskellen.
-
-Alle tre er storskalaanlæg (Varde Kommune 2026e: 5), men Krageris er størst og har mødt mindst modstand. Arealet kan derfor ikke alene forklare variationen, men størrelsen kan virke som forstærker sammen med naboerne.
-
-**Tabel 1: Most similar systems design**
+**Tabel 1: Lokalsamfundenes karakteristika**
 
 | | Krageris | Lunde | Tinghøj |
 |---|---|---|---|
-| Kommune og procedure | Varde | Varde | Varde |
-| Kendt / seneste beslutning | Sep. 2024 / okt. 2026 | Dec. 2025 / nov. 2026 | Dec. 2025 / nov. 2026 |
-| Bygherre | atNorth | Microsoft | Microsoft |
-| Areal | Ca. 174 ha | Ca. 79 ha | Ca. 151 ha |
 | Beskæftigede | 60,1 % | 66,7 % | 58,8 % |
 | Erhvervsuddannede | 40,8 % | 39,4 % | 36,4 % |
 | Gns. alder | 46,5 | 42,9 | 45,5 |
 | Blå blok (KV25) | 67,4 % | 68,9 % | 70,3 % |
 
 *Kilde: Danmarks Statistik (2026a–d), opgjort 6.12.2026 for Ølgod, Lunde og Varde Sogn; blå blok er C, I, O, V og Æ i afstemningsområderne Ølgod, Lunde og Tinghøj.*
+
+Projekterne forløb i overlappende perioder. Krageris blev kendt i sep. 2024 og Microsofts projekter i dec. 2025, men de seneste beslutninger faldt inden for én måned i okt.–nov. 2026 (Varde Kommune 2026a; b; c), og modstanden opgøres frem til dem. Borgerne kunne derfor mobilisere med samme nationale stemning, da datacentre i 2026 blev et stridsspørgsmål (TV 2 Øst 2026; Køge Kommune 2026; Danske Kommuner 2026; DR 2026a). Krageris' længere forløb håndteres med robusthedstest på samme stadie som Lunde og Tinghøj.
+
+Bygherrerne er atNorth (Krageris) og Microsoft (Lunde og Tinghøj), begge nordamerikanske [TJEK: atNorths ejerforhold] og med andre datacentre i Danmark (atNorth 2026a; Microsoft 2026a). Da Microsoft har opført datacentre i Høje-Taastrup, Køge og Roskilde uden nævneværdig modstand (Microsoft 2026b), synes ejerskab ikke at forklare forskellen.
+
+Alle tre er storskalaanlæg (Varde Kommune 2026e: 5), men Krageris er størst og har mødt mindst modstand. Arealet kan derfor ikke alene forklare variationen, men størrelsen kan virke som forstærker sammen med naboerne.
+
+**Tabel 2: Most similar systems design**
+
+| | Krageris | Lunde | Tinghøj |
+|---|---|---|---|
+| Kommune og procedure | Varde | Varde | Varde |
+| Lokalsamfund (tabel 1) | Sammenlignelige | Sammenlignelige | Sammenlignelige |
+| Kendt / seneste beslutning | Sep. 2024 / okt. 2026 | Dec. 2025 / nov. 2026 | Dec. 2025 / nov. 2026 |
+| Bygherre | atNorth | Microsoft | Microsoft |
+| Areal | Ca. 174 ha | Ca. 79 ha | Ca. 151 ha |
 
 Tilbage står antallet af naboer og graden af lokale gevinster. Da de delvist varierer sammen, bygger testen på to parvise sammenligninger. Lunde og Tinghøj har samme bygherre, tidsforløb og gevinster, men forskelligt antal naboer, og isolerer H1. Krageris og Lunde har næsten samme antal naboer, men forskellige gevinster, og tester H2, dog med svagere kontrol, da de også adskiller sig på bygherre, tidsforløb og størrelse. Da sammenligningen ikke kan afgøre, om faktorerne virker hver for sig eller i samspil, suppleres den med observerbare implikationer (Beach & Pedersen 2019: 172–193).
 
@@ -80,7 +86,7 @@ Koncentrerede lokale gevinster (X2) har to dimensioner: kompensation, dvs. økon
 
 Først undersøges, om X1 og X2 varierer med Y som forventet. Derefter sandsynliggøres sammenhængen gennem én observerbar implikation (OI) for hver hypotese, dvs. et spor, vi forventer at finde, hvis hypotesen er sand. OI'erne vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). Begge OI'er har høj sikkerhed og lav unikhed og er dermed hoop-tests: Findes sporet ikke, svækkes hypotesen markant, men findes det, styrkes den kun svagt.
 
-**Tabel 2: Observerbare implikationer**
+**Tabel 3: Observerbare implikationer**
 
 | | Observerbar implikation | Hypotese | Sikkerhed / unikhed | Test |
 |---|---|---|---|---|
@@ -97,7 +103,7 @@ Begrundelserne er kodet åbent og derefter lukket efter kodebøgerne i bilag X: 
 
 ### 4.1 Lokal modstand (Y)
 
-**Tabel 3: Lokal modstand (placering på dimensionen 1–5)**
+**Tabel 4: Lokal modstand (placering på dimensionen 1–5)**
 
 | Dimension | Krageris | Lunde | Tinghøj |
 |---|---|---|---|
@@ -115,7 +121,7 @@ Tinghøj ligger højest på alle dimensioner, mest markant på underskrifter og 
 
 [Figur 2: Kort over adresser inden for 500 m, 1 km og 2 km]
 
-**Tabel 4: Naboer og modstand**
+**Tabel 5: Naboer og modstand**
 
 | | Krageris | Lunde | Tinghøj |
 |---|---|---|---|
@@ -126,7 +132,19 @@ Tinghøj ligger højest på alle dimensioner, mest markant på underskrifter og 
 
 *Kilde: Danmarks Adresseregister via OpenStreetMap.*
 
-Tinghøj skiller sig ud med 130 adresser inden for 500 m mod 12 ved Krageris og 13 ved Lunde, fordi nærzonen omfatter landsbyen. Da Tinghøj har mest modstand, støtter det H1, især i sammenligningen med Lunde, der ligner Tinghøj på alt andet end naboerne. Robusthedstestene giver dog et blandet billede. Inden for 1 km har Krageris flere naboer end Lunde, og inden for 2 km har Lunde flere end Tinghøj, selvom Tinghøj har langt mest modstand. Støtten til H1 forudsætter altså, at generne især rammer de nærmeste, hvilket begrunder 500 m-grænsen teoretisk, men også gør resultatet følsomt over for afstandsgrænsen.
+Tinghøj skiller sig ud med 130 adresser inden for 500 m mod 12 ved Krageris og 13 ved Lunde, fordi nærzonen omfatter landsbyen. Da Tinghøj har mest modstand, støtter det H1, især i sammenligningen med Lunde, der ligner Tinghøj på bygherre, tidsforløb og gevinster. Robusthedstestene giver dog et blandet billede. Inden for 1 km har Krageris flere naboer end Lunde, og inden for 2 km har Lunde flere end Tinghøj, selvom Tinghøj har langt mest modstand. Støtten til H1 forudsætter altså, at generne især rammer de nærmeste, hvilket begrunder 500 m-grænsen teoretisk, men også gør resultatet følsomt over for afstandsgrænsen.
+
+**Tabel 6: Negative høringssvar, der nævner nabogener**
+
+| | Krageris | Lunde | Tinghøj | Samlet |
+|---|---|---|---|---|
+| Negative høringssvar | 16 | 36 | 50 | 102 |
+| Heraf om nabogener | 9 | 27 | 36 | 72 |
+| Andel | 56 % | 75 % | 72 % | 71 % |
+
+*Kilde: Høringssvar fra Varde Kommune (2026a; b; c). Krageris: lokalplanhøringen.*
+
+OI1 er bestået, da nabogener nævnes i over halvdelen af de negative høringssvar i alle cases, fx at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). I Krageris er andelen dog kun 56 %, tæt på tærsklen. Nabogener er altså en central begrundelse for modstanden, men da sporet også kan skyldes andre forklaringer, styrker det kun H1 svagt.
 
 ### 4.3 Lokale gevinster (X2)
 
@@ -134,7 +152,7 @@ Tinghøj skiller sig ud med 130 adresser inden for 500 m mod 12 ved Krageris og 
 
 **Lunde og Tinghøj.** Microsoft nævnte ikke kompensation ved præsentationen i dec. 2025 (Microsoft 2025), og på borgermødet lød det: "Vi har ikke en kompensationspolitik. Det er ikke vores politik. Ellers ender vi med at have købt hele Varde Kommune" (Reintoft 2025). Microsoft lovede op til 1.400 arbejdspladser i spidsbelastningen og 500 løbende fordelt på selskabets tre projekter i regionen og "mulighed for at genanvende overskudsvarme" (Source Denmark 2025), men seks af otte varmeforsyningsselskaber anså Lunde og Tinghøj som en dårlig businesscase (Olifent 2026b). I sommeren 2026 krævede byrådet en redegørelse for kompensation til naboer inden for 500 m (Varde Kommune 2026b; c), og først i sep. 2026 åbnede Microsoft for "muligheden for at indgå skriftlige aftaler med berørte naboer" (Microsoft 2026c: 4). Lunde og Tinghøj har dermed lav grad af gevinster.
 
-**Tabel 5: Lokale gevinster og modstand**
+**Tabel 7: Lokale gevinster og modstand**
 
 | | Krageris | Lunde | Tinghøj |
 |---|---|---|---|
@@ -143,24 +161,31 @@ Tinghøj skiller sig ud med 130 adresser inden for 500 m mod 12 ved Krageris og 
 | X2: Lokale gevinster | Høj | Lav | Lav |
 | Y: Lokal modstand | Lav (7) | Middel (10) | Høj (20) |
 
-Krageris har flest gevinster og mindst modstand, hvilket stemmer med H2. Lunde, der har næsten samme antal naboer, men lave gevinster, har middel modstand. Forskellen er dog kun tre point, og kontrollen er svagere end mellem Lunde og Tinghøj, så sammenligningen støtter H2, men svagere end Lunde–Tinghøj støtter H1. Lunde og Tinghøj har samme gevinster, men forskellig modstand, hvilket peger på H1.
+Krageris har flest gevinster og mindst modstand, hvilket stemmer med H2. Lunde, der har næsten samme antal naboer, men lave gevinster, har middel modstand. Forskellen er dog kun tre point, og kontrollen er svagere end mellem Lunde og Tinghøj, så sammenligningen støtter H2, men svagere end Lunde–Tinghøj støtter H1.
 
-### 4.4 Observerbare implikationer
+**Tabel 8: Negative høringssvar, der nævner manglende lokale gevinster**
 
-**Tabel 6: Negative høringssvar, der nævner nabogener og manglende lokale gevinster**
-
-| | Hypotese | Krageris | Lunde | Tinghøj | Vurdering |
-|---|---|---|---|---|---|
-| OI1: Nabogener | H1 | 9 af 16 (56 %) | 27 af 36 (75 %) | 36 af 50 (72 %) | Bestået |
-| OI2: Manglende gevinster | H2 | 4 af 16 (25 %) | 19 af 36 (53 %) | 25 af 50 (50 %) | Bestået |
+| | Krageris | Lunde | Tinghøj | Samlet |
+|---|---|---|---|---|
+| Negative høringssvar | 16 | 36 | 50 | 102 |
+| Heraf om manglende gevinster | 4 | 19 | 25 | 48 |
+| Andel | 25 % | 53 % | 50 % | 47 % |
 
 *Kilde: Høringssvar fra Varde Kommune (2026a; b; c). Krageris: lokalplanhøringen.*
 
-**H1.** OI1 er bestået. Nabogener nævnes i 72 af de 102 negative høringssvar (71 %) og i over halvdelen i alle cases, fx at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). I Krageris er andelen dog kun 56 %, tæt på tærsklen. Testen viser, at nabogener er en central begrundelse for modstanden, men da sporet også kan skyldes andre forklaringer, styrker det kun H1 svagt.
+OI2 er bestået. Manglende gevinster nævnes i 53 % og 50 % af de negative svar i Lunde og Tinghøj mod 25 % i Krageris (31 % i idéhøringen), fx "Du kan få et datacenter lige uden for din grund og du får intet i kompensation til værditab af din bolig" (idéhøring Tinghøj, ID 30) og "Endelig mangler vi en klar snak om kompensation til de naboer, der bliver direkte berørt" (idéhøring Lunde, ID 11). I Krageris handler kritikken om naboer uden for 750 m-zonen. Tinghøj ligger dog præcis på tærsklen, og da kravet om kompensation udspringer af nabogenerne, styrker testen kun H2 svagt.
 
-**H2.** OI2 er også bestået. Manglende gevinster nævnes i 53 % og 50 % af de negative svar i Lunde og Tinghøj mod 25 % i Krageris (31 % i idéhøringen), fx "Du kan få et datacenter lige uden for din grund og du får intet i kompensation til værditab af din bolig" (idéhøring Tinghøj, ID 30) og "Endelig mangler vi en klar snak om kompensation til de naboer, der bliver direkte berørt" (idéhøring Lunde, ID 11). I Krageris handler kritikken om naboer uden for 750 m-zonen. Tinghøj ligger dog præcis på tærsklen, så testen er bestået med lille margin, og da kravet om kompensation udspringer af nabogenerne, styrker testen kun H2 svagt.
+### 4.4 Samlet
 
-Begge hypoteser overlever dermed deres hoop-tests. Testene skelner dog ikke mellem dem, så den relative styrke afgøres af de parvise sammenligninger, hvor H1 står stærkest.
+**Tabel 9: Niveauet af X'er og modstand**
+
+| | Krageris | Lunde | Tinghøj |
+|---|---|---|---|
+| X1: Naboer inden for 500 m | Få (12) | Få (13) | Mange (130) |
+| X2: Lokale gevinster | Høj | Lav | Lav |
+| Y: Lokal modstand | Lav (7) | Middel (10) | Høj (20) |
+
+Casenes placering stemmer med begge hypoteser, og begge består deres hoop-tests. Testene skelner dog ikke mellem hypoteserne, så deres relative styrke afgøres af de parvise sammenligninger. Her står H1 stærkest, fordi Lunde og Tinghøj har samme gevinster, men forskellige naboer, og ligger ti point fra hinanden, mens Krageris og Lunde har forskellige gevinster, men kun ligger tre point fra hinanden.
 
 ## 5. Diskussion
 
@@ -182,7 +207,7 @@ Et faktorielt surveyeksperiment kunne variere afstand og kompensation uafhængig
 
 Fundene kan samles i en forklarende typologi, der knytter kombinationer af de uafhængige variable til bestemte udfald (George & Bennett 2005; Elman 2005).
 
-**Tabel 7: Forklarende typologi**
+**Tabel 10: Forklarende typologi**
 
 | | Høj grad af lokale gevinster | Lav grad af lokale gevinster |
 |---|---|---|
