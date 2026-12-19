@@ -54,36 +54,45 @@ Når begge forklaringer varierer i samme retning som udfaldet, kan sammenligning
 
 ### 3.2 Operationalisering, data og analysestrategi
 
-Lokal modstand (Y) forstås som kollektiv handling fra borgere og lokale organisationer med det formål at forhindre eller væsentligt ændre et projekt (Stokes et al. 2023: 2). Målet er inspireret af litteraturen om vedvarende energianlæg (Stokes et al. 2023; Borch et al. 2023). Da modstand kan komme til udtryk gennem flere kanaler, måles den på fire dimensioner, der hver scores 1–5 og lægges sammen til et indeks fra 4 til 20 (4–9 lav, 10–14 middel, 15–20 høj).
+**Lokal modstand (Y).** Lokal modstand forstås som kollektiv handling fra borgere og lokale organisationer med det formål at forhindre eller væsentligt ændre et projekt (Stokes et al. 2023: 2). Målet er inspireret af litteraturen om vedvarende energianlæg (Stokes et al. 2023; Borch et al. 2023). Da modstand kan komme til udtryk gennem flere kanaler, måles den på fire dimensioner, der hver scores 1–5 (tabel 2) og lægges sammen til et indeks fra 4 til 20 (4–9 lav, 10–14 middel, 15–20 høj).
 
-Den første dimension er antallet af negative høringssvar fra de to idéhøringer, da et høringssvar er en formel modstandshandling, som alle kan foretage (Borch et al. 2023). Et svar kodes som negativt, når det afviser projektet, kræver ændringer eller vurderer det negativt. Skalaen er 1 = 0–10, 2 = 11–20, 3 = 21–30, 4 = 31–40 og 5 = over 40 svar, dvs. strengere end Borch et al. (2023: 5–7), fordi vi kun tæller negative svar.
+**Tabel 2: Dimensioner og skalaer for lokal modstand**
 
-Den anden dimension er underskriftsindsamlinger, da de er brugt som mål for lokal modstand mod vindmølleprojekter (Laursen 2019). Skalaen er 1 = ingen underskrifter, 2 = 1–49, 3 = 50–99, 4 = 100–149 og 5 = 150 eller flere, med tærskler ud fra Laursens indsamlinger på 83, 171 og 177 underskrifter. Data er indsamlinger med navngivne underskrifter, der er vedlagt høringssvar, lagt online eller omtalt i lokalpressen (søgt 9.12.2026). Findes flere, bruges den største, da de samme personer kan have skrevet under flere gange.
+| Dimension | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Negative høringssvar | 0–10 | 11–20 | 21–30 | 31–40 | Over 40 |
+| Underskrifter | Ingen | 1–49 | 50–99 | 100–149 | 150+ |
+| Medlemmer af Facebookgrupper | Ingen | 1–49 | 50–99 | 100–149 | 150+ |
+| Unikke negative artikler | 0–10 | 11–20 | 21–30 | 31–40 | Over 40 |
+
+Den første dimension er negative høringssvar fra de to idéhøringer, da et høringssvar er en formel modstandshandling, som alle kan foretage (Borch et al. 2023). Et svar kodes som negativt, når det afviser projektet, kræver ændringer eller vurderer det negativt. Tærsklerne er strengere end hos Borch et al. (2023: 5–7), fordi vi kun tæller negative svar.
+
+Den anden dimension er underskrifter, da underskriftsindsamlinger er brugt som mål for lokal modstand mod vindmølleprojekter (Laursen 2019). Tærsklerne bygger på Laursens indsamlinger med 83, 171 og 177 underskrifter. Data er indsamlinger med navngivne underskrifter, der er vedlagt høringssvar, lagt online eller omtalt i lokalpressen (søgt 9.12.2026). Findes flere, bruges den største, da de samme personer kan have skrevet under flere gange.
 
 Den tredje dimension er medlemmer af Facebookgrupper mod projektet, da sociale medier er en central arena for mobilisering (Borch et al. 2020). Skalaen er den samme som for underskrifter, da medlemskab kan ses som en moderne form for at skrive under mod projektet. Kun grupper, der i navn eller beskrivelse erklærer sig imod projektet, tælles. Grupperne er fundet med søgeordene i bilag X og opgjort 3.12.2026.
 
-Den fjerde dimension er antallet af unikke negative artikler, da medierne er en anden kanal for modstand end høringerne (Borch et al. 2023: 9). En artikel er negativ, når den udtrykker eller videreformidler modstand, og samme artikel i flere udgaver tæller én gang (ibid.: 7). Skalaen er som for høringssvar. Data er en Retriever-søgning (print og web) frem til 3.11.2026 med søgestrengen i bilag X.
+Den fjerde dimension er unikke negative artikler, da medierne er en anden kanal for modstand end høringerne (Borch et al. 2023: 9). En artikel er negativ, når den udtrykker eller videreformidler modstand, og samme artikel i flere udgaver tæller én gang (ibid.: 7). Data er en Retriever-søgning (print og web) frem til 3.11.2026 med søgestrengen i bilag X.
 
 Høringssvar og artikler er kodet uafhængigt af to kodere efter kriterierne ovenfor, hvorefter uenigheder er løst i fællesskab. Før uenighederne blev løst, var Cohens kappa 0,87 for høringssvar og 0,84 for artikler, svarende til næsten fuld enighed (Cohen 1960; Landis & Koch 1977). Det viser, at kodningen er pålidelig, men ikke, at søgningen har fundet alle relevante artikler.
 
 **Analysestrategi.** For hver hypotese undersøges først, om X varierer i den forventede retning. Da begge forklaringer kan forventes at bestå dette trin, sandsynliggøres sammenhængen derefter gennem observerbare implikationer (OI), dvs. spor, vi forventer at finde, hvis hypotesen er sand. De vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). Opgavens to OI'er er hoop-tests (høj sikkerhed, lav unikhed), der kan afkræfte en hypotese, men kun bekræfter svagt. Da begge hypoteser virker gennem negative eksternaliteter, er OI'erne fælles for dem.
 
-**H1: Antal naboer.** Antal naboer (X1) måles som adresser inden for 500 m af projektområdets grænse, svarende til Varde Kommunes afgrænsning af nærområdet ved storskalaanlæg (Varde Kommune 2026). Som robusthedstest opgøres også naboer inden for 1 km. Adresserne stammer fra Danmarks Adresseregister via OpenStreetMap. Der findes indledende støtte til hypotesen, hvis casen med færrest naboer har lavest modstand.
+**H1: Antal naboer (X1).** X1 måles som adresser inden for 500 m af projektområdets grænse, svarende til Varde Kommunes afgrænsning af nærområdet ved storskalaanlæg (Varde Kommune 2026). Som robusthedstest opgøres også naboer inden for 1 km. Adresserne stammer fra Danmarks Adresseregister via OpenStreetMap. Der findes indledende støtte til H1, hvis casen med færrest naboer har lavest modstand.
 
-Er H1 sand, forventes modstanden begrundet med gener ved egen bolig. Det giver to observerbare implikationer. OI1 er, at nabogener fremføres i over halvdelen af de negative høringssvar. OI2 er, at flere negative høringssvar og artikler fremfører nabogener i Tinghøj, hvor der er flest naboer, end i Lunde. Begge har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, men lav unikhed, fordi nabogener også følger af et stort anlæg. OI2 bruger desuden de samme data som Y og er derfor let at bestå, så vi rapporterer både antal og andel. Tabel 2 opsummerer de observerbare implikationer.
+Er H1 sand, forventes modstanden begrundet med gener ved egen bolig. Det giver to OI'er. OI1 er, at nabogener fremføres i over halvdelen af de negative høringssvar. OI2 er, at flere negative høringssvar og artikler fremfører nabogener i Tinghøj, hvor der er flest naboer, end i Lunde. Begge har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, men lav unikhed, fordi nabogener også følger af et stort anlæg. OI2 bruger desuden de samme data som Y og er derfor let at bestå, så vi rapporterer både antal og andel.
 
-**Tabel 2: Observerbare implikationer**
+**H2: Størrelse (X2).** X2 måles ved areal, antal datahaller og bygningshøjde i idéfasen og efter projektændringen i maj 2026 ud fra Microsofts anmodninger om lokalplan og kommunens sagsmateriale. Der findes indledende støtte til H2, hvis det største projekt har mødt mest modstand.
+
+Er H2 sand, giver et større anlæg flere gener, og også her forventes modstanden derfor begrundet med nabogener. OI1 og OI2 gælder dermed også for H2, og da sporet er det samme, kan testene ikke skelne mellem hypoteserne. Tabel 3 opsummerer de observerbare implikationer.
+
+**Tabel 3: Observerbare implikationer**
 
 | | Observerbar implikation | Hypotese | Sikkerhed / unikhed | Test |
 |---|---|---|---|---|
 | OI1 | Nabogener fremføres i over halvdelen af de negative høringssvar | H1 og H2 | Høj / lav | Hoop |
 | OI2 | Flere negative høringssvar og artikler fremfører nabogener i Tinghøj end i Lunde | H1 og H2 | Høj / lav | Hoop |
 
-**H2: Størrelse.** Størrelse (X2) måles ved areal, antal datahaller og bygningshøjde i idéfasen og efter projektændringen i maj 2026 ud fra Microsofts anmodninger om lokalplan og kommunens sagsmateriale. Der findes indledende støtte til hypotesen, hvis det største projekt har mødt mest modstand.
-
-Er H2 sand, giver et større anlæg flere gener, og også her forventes modstanden derfor begrundet med nabogener. OI1 og OI2 gælder dermed også for H2 (tabel 2), og da sporet er det samme, kan testene ikke skelne mellem hypoteserne.
-
-**Kodning.** Nabogener kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab. Størrelse kodes, når areal, højde, antal haller eller omfang bruges som argument ("kæmpe", "massivt"), men ikke ved neutral omtale af et "stort datacenter" eller ved "industriområde", som handler om arealanvendelse. [Kappa: XX. INDSÆT KUN, HVIS I HAR DOBBELTKODET. Ellers: Kodningen er foretaget af én koder.]
+**Kodning af begrundelser.** Nabogener kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab. Størrelse kodes for at undersøge, om den fremføres uafhængigt af nabogener, og kun når areal, højde, antal haller eller omfang bruges som argument ("kæmpe", "massivt"), ikke ved neutral omtale af et "stort datacenter" eller ved "industriområde", som handler om arealanvendelse. [Indsæt kappa, hvis begrundelserne er dobbeltkodet. Ellers: Kodningen er foretaget af én koder.]
 
 **Kildekritik.** Høringssvar og underskrifter er levn af modstanden og dermed gode mål for Y. Som beretninger om motiver er de svagere, fordi borgerne kan vælge de argumenter, der vejer tungest i planlægningen, især nabohensyn (Clausen 1986). Artikler følger nyhedskriterier og kan overbetone konflikt.
 
@@ -91,7 +100,7 @@ Er H2 sand, giver et større anlæg flere gener, og også her forventes modstand
 
 ### 4.1 Lokal modstand (Y)
 
-**Tabel 3: Lokal modstand (placering på dimensionen 1–5)**
+**Tabel 4: Lokal modstand (placering på dimensionen 1–5)**
 
 | Dimension | Tinghøj | Lunde |
 |---|---|---|
@@ -109,7 +118,7 @@ Tinghøj ligger højest på alle dimensioner, mest markant på underskrifter og 
 
 [Figur 1: Kort over adresser inden for 500 m og 1 km]
 
-**Tabel 4: Adresser omkring datacenterprojekterne**
+**Tabel 5: Adresser omkring datacenterprojekterne**
 
 | | Tinghøj | Lunde |
 |---|---|---|
@@ -122,7 +131,7 @@ Inden for 500 m har Tinghøj ti gange så mange adresser som Lunde, fordi nærzo
 
 ### 4.3 Størrelse (X2)
 
-**Tabel 5: Datacentrenes størrelse**
+**Tabel 6: Datacentrenes størrelse**
 
 | | Tinghøj | Lunde |
 |---|---|---|
@@ -136,18 +145,20 @@ Tinghøj er næsten dobbelt så stort som Lunde og havde i idéfasen, hvor høri
 
 ### 4.4 Process tracing
 
-Process tracingen undersøger, om nabogener fremføres i over halvdelen af de negative høringssvar (OI1), og om flere fremfører dem i Tinghøj end i Lunde (OI2). Tabel 6 opsummerer resultaterne.
+Process tracingen undersøger, om nabogener fremføres i over halvdelen af de negative høringssvar (OI1), og om flere fremfører dem i Tinghøj end i Lunde (OI2). Tabel 7 sammenholder forventningerne med resultaterne.
 
-**Tabel 6: Resultater af de observerbare implikationer**
+**Tabel 7: Resultater af de observerbare implikationer**
 
-| | Test | Resultat | Vurdering |
+| | Forventning | Resultat | Vurdering |
 |---|---|---|---|
-| OI1 (H1 og H2) | Hoop | 72 af 86 høringssvar (84 %) nævner nabogener | Bestået |
-| OI2 (H1 og H2) | Hoop | Høringssvar 47 mod 25; artikler 23 mod 16 | Bestået |
+| OI1 | Over halvdelen af de negative høringssvar nævner nabogener | 72 af 86 (84 %); Tinghøj 94 %, Lunde 69 % | Bestået |
+| OI2 | Flere nævner nabogener i Tinghøj end i Lunde | Høringssvar: 47 mod 25; artikler: 23 mod 16 | Bestået |
 
-**Den fælles mekanisme.** 72 af de 86 negative høringssvar nævner nabogener, 47 af 50 i Tinghøj og 25 af 36 i Lunde. Et svar fremhæver fx, at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). Størrelsen nævnes i 56 svar, men kun to gange uden nabogener. OI1 er bestået og sandsynliggør, at negative eksternaliteter er centrale for modstanden, men skelner ikke mellem hypoteserne. OI2 er også bestået, da flere fremfører nabogener i Tinghøj end i Lunde, både i høringssvar (47 mod 25) og artikler (23 mod 16). For høringssvarene er også andelen højere (94 mod 69 %), så forskellen skyldes ikke blot, at der kom flere svar fra Tinghøj, om end forskellen mindskes blandt de begrundede svar (100 mod 89 %), fordi flere Lunde-svar er korte "nej tak"-svar. For artiklerne er andelen lavere i Tinghøj (46 mod 57 %). Mekanismen varierer altså med X, men da begge X'er varierer, skelner OI2 heller ikke mellem hypoteserne.
+**OI1.** 72 af de 86 negative høringssvar nævner nabogener, 47 af 50 i Tinghøj og 25 af 36 i Lunde. Et svar fremhæver fx, at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). Størrelsen nævnes i 56 svar, men kun to gange uden nabogener. OI1 er dermed bestået i begge cases og sandsynliggør, at negative eksternaliteter er centrale for modstanden.
 
-**Samlet.** Begge hoop-tests er bestået. Negative eksternaliteter er centrale for modstanden og fremføres af flere i Tinghøj end i Lunde. Det sandsynliggør den mekanisme, begge hypoteser bygger på, men da sporet er det samme under begge, kan process tracingen ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
+**OI2.** Flere fremfører nabogener i Tinghøj end i Lunde, både i høringssvar (47 mod 25) og artikler (23 mod 16), så OI2 er også bestået. I høringssvarene er andelen også højere (94 mod 69 %), så forskellen skyldes ikke blot, at der kom flere svar fra Tinghøj. Forskellen mindskes dog blandt de begrundede svar (100 mod 89 %), fordi flere Lunde-svar er korte "nej tak"-svar, og i artiklerne er andelen lavere i Tinghøj (46 mod 57 %).
+
+**Samlet.** Begge hoop-tests er bestået. Den mekanisme, begge hypoteser bygger på, findes altså i casene og er stærkest i Tinghøj. Da sporet er det samme under begge hypoteser, kan process tracingen dog ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
 
 ## 5. Diskussion
 
@@ -165,7 +176,7 @@ Et faktorielt surveyeksperiment, som i modul 3, kunne variere afstand og større
 
 Fundene kan samles i en forklarende typologi (George & Bennett 2005: 233–263), hvor Krageris-projektet fra [Forfattere] (2026) inddrages som tredje case. Det har omtrent samme antal naboer som Lunde (12 inden for 500 m [TJEK]), men er det største anlæg (ca. 174 ha) og mødte lav modstand.
 
-**Tabel 7: Forklarende typologi**
+**Tabel 8: Forklarende typologi**
 
 | | Mindre anlæg (under 100 ha) | Meget stort anlæg (over 100 ha) |
 |---|---|---|
