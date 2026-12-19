@@ -54,14 +54,17 @@ Når begge forklaringer varierer i samme retning som udfaldet, kan sammenligning
 
 ### 3.2 Operationalisering, data og analysestrategi
 
-Lokal modstand (Y) forstås som kollektiv handling fra borgere og lokale organisationer med det formål at forhindre eller væsentligt ændre et projekt (Stokes et al. 2023: 2). Inspireret af litteraturen om VE-anlæg måles Y på fire dimensioner, der hver scores 1–5 og lægges sammen til et indeks fra 4 til 20 (4–9 lav, 10–14 middel, 15–20 høj):
+Lokal modstand (Y) forstås som kollektiv handling fra borgere og lokale organisationer med det formål at forhindre eller væsentligt ændre et projekt (Stokes et al. 2023: 2). Målet er inspireret af litteraturen om vedvarende energianlæg (Stokes et al. 2023; Borch et al. 2023). Da modstand kan komme til udtryk gennem flere kanaler, måles den på fire dimensioner, der hver scores 1–5 og lægges sammen til et indeks fra 4 til 20 (4–9 lav, 10–14 middel, 15–20 høj).
 
-1. *Negative høringssvar* fra idéhøringerne i foråret 2026, da et høringssvar er en formel modstandshandling, som alle kan foretage (Borch et al. 2023). Et svar er negativt, når det afviser projektet, kræver ændringer eller vurderer det negativt. Skalaen er 1 = 0–10, 2 = 11–20, 3 = 21–30, 4 = 31–40 og 5 = over 40 svar. Tærsklerne bygger på Borch et al. (2023: 5–7), men er strengere, fordi vi kun tæller negative svar.
-2. *Underskrifter* mod projektet (Laursen 2019): 1 = ingen, 2 = 1–49, 3 = 50–99, 4 = 100–149 og 5 = 150 eller flere. Data er indsamlinger vedlagt høringssvar, på online platforme og omtalt i lokalpressen. Findes flere, bruges den største, da samme personer kan have skrevet under flere gange.
-3. *Medlemmer af Facebookgrupper* mod projektet, da sociale medier er en central arena for mobilisering (Borch et al. 2020). Skalaen er som for underskrifter, da medlemskab er en moderne form for at skrive under. Kun grupper, der eksplicit er imod projektet, tælles, mens rene informationsgrupper udelades. Grupperne er opgjort 3. december 2026.
-4. *Unikke negative artikler*, da medierne er en anden kanal for modstand end høringerne (Borch et al. 2023: 9). En artikel er negativ, når den udtrykker eller videreformidler modstand, og samme artikel i flere udgaver tælles én gang. Skalaen er som for høringssvar (Stokes et al. 2023; Borch et al. 2023). Data er en Retriever-søgning (print og web) frem til 3. november 2026.
+Den første dimension er antallet af negative høringssvar fra de to idéhøringer, da et høringssvar er en formel modstandshandling, som alle kan foretage (Borch et al. 2023). Et svar kodes som negativt, når det afviser projektet, kræver ændringer eller vurderer det negativt. Skalaen er 1 = 0–10, 2 = 11–20, 3 = 21–30, 4 = 31–40 og 5 = over 40 svar, dvs. strengere end Borch et al. (2023: 5–7), fordi vi kun tæller negative svar.
 
-Høringssvar og artikler er kodet af to kodere uafhængigt med en Cohens kappa på hhv. 0,87 og 0,84, svarende til næsten fuld enighed (Landis & Koch 1977) [TJEK: kun hvis beregnet].
+Den anden dimension er underskriftsindsamlinger, da de er brugt som mål for lokal modstand mod vindmølleprojekter (Laursen 2019). Skalaen er 1 = ingen underskrifter, 2 = 1–49, 3 = 50–99, 4 = 100–149 og 5 = 150 eller flere, med tærskler ud fra Laursens indsamlinger på 83, 171 og 177 underskrifter. Data er indsamlinger med navngivne underskrifter, der er vedlagt høringssvar, lagt online eller omtalt i lokalpressen (søgt 9.12.2026). Findes flere, bruges den største, da de samme personer kan have skrevet under flere gange.
+
+Den tredje dimension er medlemmer af Facebookgrupper mod projektet, da sociale medier er en central arena for mobilisering (Borch et al. 2020). Skalaen er den samme som for underskrifter, da medlemskab kan ses som en moderne form for at skrive under mod projektet. Kun grupper, der i navn eller beskrivelse erklærer sig imod projektet, tælles. Grupperne er fundet med søgeordene i bilag X og opgjort 3.12.2026.
+
+Den fjerde dimension er antallet af unikke negative artikler, da medierne er en anden kanal for modstand end høringerne (Borch et al. 2023: 9). En artikel er negativ, når den udtrykker eller videreformidler modstand, og samme artikel i flere udgaver tæller én gang (ibid.: 7). Skalaen er som for høringssvar. Data er en Retriever-søgning (print og web) frem til 3.11.2026 med søgestrengen i bilag X.
+
+Høringssvar og artikler er kodet uafhængigt af to kodere efter kriterierne ovenfor, hvorefter uenigheder er løst i fællesskab. Før uenighederne blev løst, var Cohens kappa 0,87 for høringssvar og 0,84 for artikler, svarende til næsten fuld enighed (Cohen 1960; Landis & Koch 1977). Det viser, at kodningen er pålidelig, men ikke, at søgningen har fundet alle relevante artikler..
 
 Antal naboer (X1) måles som adresser inden for 500 m af projektområdets grænse, svarende til Varde Kommunes afgrænsning af nærområdet ved storskalaanlæg (Varde Kommune 2026 [TJEK]), og som robusthedstest inden for 1 km. Adresserne stammer fra Danmarks Adresseregister via OpenStreetMap. Størrelse (X2) måles ved areal, antal datahaller og bygningshøjde i idéfasen og efter projektændringen i maj 2026 ud fra Microsofts anmodninger om lokalplan og kommunens sagsmateriale. Begge er storskalaanlæg efter kommunens definition (Varde Kommune 2026e: 5).
 
@@ -186,6 +189,7 @@ Metodisk viser opgaven, at et tæt matchet par kan udelukke de fleste forklaring
 - Beach, D. & Pedersen, R. B. (2019). *Process-Tracing Methods* (2. udg.). University of Michigan Press.
 - Borch, K. et al. (2020; 2023) [fra jeres opgave].
 - Clausen, H. P. (1986). *Hvad er historie?* Jørgen Paludans Forlag.
+- Cohen, J. (1960). A coefficient of agreement for nominal scales. *Educational and Psychological Measurement*, 20(1), 37–46.
 - Danmarks Statistik (2026) [fra jeres opgave].
 - Dansk Sprognævn (2025); DR (2026) [fra jeres opgave].
 - [Forfattere] (2026). [Jeres opgave i valgfaget].
@@ -195,7 +199,7 @@ Metodisk viser opgaven, at et tæt matchet par kan udelukke de fleste forklaring
 - Information (2026). Danmark er et attraktivt land for store datacentre. Vi stiller ingen spørgsmål. *Information*, 4. maj (leder; trykt 5. maj som "Datacentrenes skyggeside").
 - Ingeniøren (2026). Ørsted advarer mod byggeriet af Microsofts datacenter: Olieledning løber gennem området. *Ingeniøren*, 7. juli.
 - Kristeligt Dagblad (2026). Flere datacentre på vej. Vestjylland skal trække det største læs. *Kristeligt Dagblad*, 25. september.
-- Landis, J. R. & Koch, G. G. (1977). The measurement of observer agreement for categorical data. *Biometrics*, 33(1), 159–174. [Kun hvis kappa bevares.]
+- Landis, J. R. & Koch, G. G. (1977). The measurement of observer agreement for categorical data. *Biometrics*, 33(1), 159–174.
 - Laursen (2019) [fra jeres opgave].
 - Marwell, G., Oliver, P. E. & Prahl, R. (1988). Social networks and collective action. *American Journal of Sociology*, 94(3), 502–534.
 - McCarthy, J. D. & Zald, M. N. (1977). Resource mobilization and social movements. *American Journal of Sociology*, 82(6), 1212–1241.
