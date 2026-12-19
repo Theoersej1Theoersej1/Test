@@ -104,12 +104,12 @@ Begrundelserne er kodet åbent og derefter lukket efter kodebøgerne i bilag X: 
 | Negative høringssvar | 16 (2) | 36 (4) | 50 (5) |
 | Underskrifter | 0 (1) | 0 (1) | 216 (5) |
 | Medlemmer af Facebookgruppe | 0 (1) | 0 (1) | 364 (5) |
-| Unikke negative artikler | 28 (3) | 28 (3) | 50 (5) |
-| **Samlet score** | **7 – lav** | **9 – lav** | **20 – høj** |
+| Unikke negative artikler | 28 (3) | 38 (4) | 64 (5) |
+| **Samlet score** | **7 – lav** | **10 – middel** | **20 – høj** |
 
 *Kilde: Varde Kommune (2026a; b; c), Facebook (3.12.2026), Retriever. Krageris: lokalplanhøringen.*
 
-Tinghøj ligger højest på alle dimensioner, mest markant på underskrifter og Facebook. 216 skrev under på en opfordring til byrådet om at "afvise planlægning på den foreslåede placering og i stedet anvise projektet til en mere velegnet lokation" (idéhøring Tinghøj, ID 41), og gruppen "Tinghøj siger nej tak til Datacenter" har 364 medlemmer. I Krageris og Lunde fandt vi hverken indsamlinger eller modstandsgrupper, kun informationsgrupper. Krageris' idéhøring gav 13 negative svar, så scoren er den samme i begge planfaser. Krageris og Lunde har dermed lav modstand, men Lunde ligger på grænsen til middel og over Krageris på høringssvar, mens Tinghøj har høj modstand.
+Tinghøj ligger højest på alle dimensioner, mest markant på underskrifter og Facebook. 216 skrev under på en opfordring til byrådet om at "afvise planlægning på den foreslåede placering og i stedet anvise projektet til en mere velegnet lokation" (idéhøring Tinghøj, ID 41), og gruppen "Tinghøj siger nej tak til Datacenter" har 364 medlemmer. I Krageris og Lunde fandt vi hverken indsamlinger eller modstandsgrupper, kun informationsgrupper. Krageris' idéhøring gav 13 negative svar, så scoren er den samme i begge planfaser. Krageris har dermed lav modstand og Tinghøj høj, mens Lunde har middel modstand, men ligger præcis på grænsen til lav. Forskellen til Krageris skyldes flere negative høringssvar og artikler.
 
 ### 4.2 Antal naboer (X1)
 
@@ -119,7 +119,7 @@ Tinghøj ligger højest på alle dimensioner, mest markant på underskrifter og 
 
 | | Krageris | Lunde | Tinghøj |
 |---|---|---|---|
-| Y: Lokal modstand | Lav (7) | Lav (9) | Høj (20) |
+| Y: Lokal modstand | Lav (7) | Middel (10) | Høj (20) |
 | Adresser inden for 500 m | 12 | 13 | 130 |
 | Adresser inden for 1 km | 45 | 32 | 150 |
 | Adresser inden for 2 km | 127 | 319 | 260 |
@@ -141,9 +141,9 @@ Tinghøj skiller sig ud med 130 adresser inden for 500 m mod 12 ved Krageris og 
 | Kompensation | Opkøb af naboejendomme; zone udvidet til 750 m | Afvist; mulighed for aftaler fra sep. 2026 | Som Lunde |
 | Positive eksternaliteter | Aftale om overskudsvarme; drivhuse | Lovet, men afvist af de fleste varmeværker | Som Lunde |
 | X2: Lokale gevinster | Høj | Lav | Lav |
-| Y: Lokal modstand | Lav (7) | Lav (9) | Høj (20) |
+| Y: Lokal modstand | Lav (7) | Middel (10) | Høj (20) |
 
-Krageris har flest gevinster og mindst modstand, hvilket stemmer med H2. Forskellen til Lunde, der har næsten samme antal naboer, er dog kun to point, og begge har lav modstand. Sammenligningen giver derfor kun svag støtte til H2. Lunde og Tinghøj har samme gevinster, men forskellig modstand, hvilket peger på H1.
+Krageris har flest gevinster og mindst modstand, hvilket stemmer med H2. Lunde, der har næsten samme antal naboer, men lave gevinster, har middel modstand. Forskellen er dog kun tre point, og kontrollen er svagere end mellem Lunde og Tinghøj, så sammenligningen støtter H2, men svagere end Lunde–Tinghøj støtter H1. Lunde og Tinghøj har samme gevinster, men forskellig modstand, hvilket peger på H1.
 
 ### 4.4 Observerbare implikationer
 
@@ -168,7 +168,7 @@ Begge hypoteser overlever dermed deres hoop-tests. Testene skelner dog ikke mell
 
 Designets styrke er, at kommune, procedure, tidsperiode og lokalsamfund er ens. Svagheden er, at X1 og X2 delvist varierer sammen: Krageris ligger gunstigt på begge og Tinghøj ugunstigt på begge. Den parvise logik løser det kun delvist. Lunde–Tinghøj er tæt kontrolleret, mens Krageris–Lunde også adskiller sig på bygherre, tidsforløb, størrelse og høringsfase. Krageris' længere forløb er den største trussel, men robusthedstestene viser både lav modstand og høje gevinster allerede på samme stadie som Lunde og Tinghøj.
 
-Målingen af Y er følsom. Lunde ligger på grænsen mellem lav og middel og kun to point over Krageris, og med fx 38 i stedet for 28 negative artikler ville Lunde score 10 (middel). Facebook-dimensionen tæller kun eksplicitte modstandsgrupper og kan undervurdere modstand, der udtrykkes i informationsgrupper, fx en Krageris-gruppe med 989 medlemmer. Indekset er dermed bedre til at skelne høj fra lav modstand end til at rangordne Krageris og Lunde.
+Målingen af Y er følsom. Lunde ligger præcis på grænsen mellem lav og middel og kun tre point over Krageris. Med 30 eller færre negative artikler i stedet for 38 ville Lunde score 9 (lav) og ligge i samme kategori som Krageris, og forskellen mellem dem hviler altså på kodningen af få artikler. Facebook-dimensionen tæller kun eksplicitte modstandsgrupper og kan undervurdere modstand, der udtrykkes i informationsgrupper, fx en Krageris-gruppe med 989 medlemmer. Indekset er dermed bedre til at skelne høj fra lav modstand end til at rangordne Krageris og Lunde.
 
 X1 er følsom over for afstandsgrænsen, og X1 og X2 er ikke uafhængige i Krageris. atNorths opkøb er kompensation, men fjerner også naboer med noget på spil, og op til 11 af de opkøbte ejendomme lå inden for 500 m [TJEK]. Krageris' få aktive naboer kan altså delvist skyldes H2's mekanisme. X2 er målt kvalitativt, hvilket giver risiko for subjektive vurderinger. Det har vi søgt at begrænse ved fælles og gennemsigtig fortolkning, så vurderingerne kan efterprøves.
 
@@ -186,14 +186,14 @@ Fundene kan samles i en forklarende typologi, der knytter kombinationer af de ua
 
 | | Høj grad af lokale gevinster | Lav grad af lokale gevinster |
 |---|---|---|
-| Få naboer | Krageris: lav (7) | Lunde: lav (9) |
+| Få naboer | Krageris: lav (7) | Lunde: middel (10) |
 | Mange naboer | Ingen case | Tinghøj: høj (20) |
 
-Typologien peger på, at antallet af naboer sætter udgangspunktet for modstanden, mens gevinster kan dæmpe den. Mange naboer og lave gevinster gav høj modstand. Med få naboer var modstanden lav både med og uden gevinster, men lidt højere uden. Gevinsternes betydning er derfor usikker, når der er få naboer. Den tomme celle er afgørende: Viser en case med mange naboer og høje gevinster lav modstand, har gevinster en selvstændig dæmpende effekt. Typologien er foreløbig og gælder cases, der ligner vores, dvs. store datacentre i det åbne land under danske planforhold med offentlige høringer.
+Typologien peger på, at antallet af naboer sætter udgangspunktet for modstanden, mens gevinster kan dæmpe den. Mange naboer og lave gevinster gav høj modstand. Med få naboer var modstanden lav med gevinster og middel uden. Gevinster ser altså ud til at dæmpe modstanden, men da forskellen er lille, er effekten usikker. Den tomme celle er afgørende: Viser en case med mange naboer og høje gevinster lav modstand, har gevinster en selvstændig dæmpende effekt. Typologien er foreløbig og gælder cases, der ligner vores, dvs. store datacentre i det åbne land under danske planforhold med offentlige høringer.
 
 ## 6. Konklusion
 
-Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Krageris, Lunde og Tinghøj. Tinghøj mødte høj modstand, Krageris og Lunde lav, Lunde dog på grænsen til middel. MSSD efterlader antallet af naboer og graden af lokale gevinster som forklaringer. H1 får den stærkeste støtte, fordi Tinghøj adskiller sig fra Lunde på naboerne, og nabogener nævnes i over halvdelen af de negative høringssvar i alle cases. H2 får svagere støtte på tværs af casene, men består sin hoop-test, da manglende gevinster kritiseres i Lunde og Tinghøj, hvor de mangler, og sjældnere i Krageris. Hoop-testene bekræfter dog kun svagt. Antallet af naboer er dermed den primære forklaring, mens lokale gevinster kan dæmpe modstanden.
+Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Krageris, Lunde og Tinghøj. Tinghøj mødte høj modstand, Lunde middel og Krageris lav, men Lunde ligger på grænsen til lav. MSSD efterlader antallet af naboer og graden af lokale gevinster som forklaringer. H1 får den stærkeste støtte, fordi Tinghøj adskiller sig fra Lunde på naboerne, og nabogener nævnes i over halvdelen af de negative høringssvar i alle cases. H2 får svagere støtte, fordi forskellen mellem Krageris og Lunde er lille og afhænger af målingen, men består sin hoop-test, da manglende gevinster kritiseres i Lunde og Tinghøj, hvor de mangler, og sjældnere i Krageris. Hoop-testene bekræfter dog kun svagt. Antallet af naboer er dermed den primære forklaring, mens lokale gevinster kan dæmpe modstanden.
 
 Metodisk viser opgaven, at et MSSD må suppleres med parvise sammenligninger og observerbare implikationer, når forklaringerne delvist varierer sammen, og at konklusionerne er følsomme over for målingen af Y og afstandsgrænsen.
 
