@@ -79,7 +79,7 @@ Høringssvar og artikler er kodet uafhængigt af to kodere efter kriterierne ove
 
 **H1: Antal naboer (X1).** X1 måles som adresser inden for 500 m af projektområdets grænse, svarende til Varde Kommunes afgrænsning af nærområdet ved storskalaanlæg (Varde Kommune 2026). Som robusthedstest opgøres også naboer inden for 1 km. Adresserne stammer fra Danmarks Adresseregister via OpenStreetMap. Der findes indledende støtte til H1, hvis casen med færrest naboer har lavest modstand.
 
-Er H1 sand, forventes modstanden begrundet med gener ved egen bolig. Det giver to OI'er. OI1 er, at nabogener fremføres i over halvdelen af de negative høringssvar. OI2 er, at flere negative høringssvar og artikler fremfører nabogener i Tinghøj, hvor der er flest naboer, end i Lunde. Begge har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, men lav unikhed, fordi nabogener også følger af et stort anlæg. OI2 bruger desuden de samme data som Y og er derfor let at bestå, så vi rapporterer både antal og andel.
+Er H1 sand, forventes modstanden begrundet med gener ved egen bolig. Det giver to OI'er. OI1 er, at nabogener fremføres i over halvdelen af de negative høringssvar, og OI2, at de fremføres i over halvdelen af de negative artikler. Begge har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, og fordi artiklerne videreformidler modstanden. For artiklerne er sikkerheden dog lidt lavere, da de følger nyhedskriterier. Unikheden er lav, fordi nabogener også følger af et stort anlæg. OI'erne bruger de samme dokumenter som Y, men måler indholdet frem for mængden.
 
 **H2: Størrelse (X2).** X2 måles ved areal, antal datahaller og bygningshøjde i idéfasen og efter projektændringen i maj 2026 ud fra Microsofts anmodninger om lokalplan og kommunens sagsmateriale. Der findes indledende støtte til H2, hvis det største projekt har mødt mest modstand.
 
@@ -90,9 +90,9 @@ Er H2 sand, giver et større anlæg flere gener, og også her forventes modstand
 | | Observerbar implikation | Hypotese | Sikkerhed / unikhed | Test |
 |---|---|---|---|---|
 | OI1 | Nabogener fremføres i over halvdelen af de negative høringssvar | H1 og H2 | Høj / lav | Hoop |
-| OI2 | Flere negative høringssvar og artikler fremfører nabogener i Tinghøj end i Lunde | H1 og H2 | Høj / lav | Hoop |
+| OI2 | Nabogener fremføres i over halvdelen af de negative artikler | H1 og H2 | Høj / lav | Hoop |
 
-**Kodning af begrundelser.** Nabogener kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab. Størrelse kodes for at undersøge, om den fremføres uafhængigt af nabogener, og kun når areal, højde, antal haller eller omfang bruges som argument ("kæmpe", "massivt"), ikke ved neutral omtale af et "stort datacenter" eller ved "industriområde", som handler om arealanvendelse. [Indsæt kappa, hvis begrundelserne er dobbeltkodet. Ellers: Kodningen er foretaget af én koder.]
+**Kodning af begrundelser.** I både høringssvar og artikler kodes nabogener ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab. Størrelse kodes for at undersøge, om den fremføres uafhængigt af nabogener, og kun når areal, højde, antal haller eller omfang bruges som argument ("kæmpe", "massivt"), ikke ved neutral omtale af et "stort datacenter" eller ved "industriområde", som handler om arealanvendelse. [Indsæt kappa, hvis begrundelserne er dobbeltkodet. Ellers: Kodningen er foretaget af én koder.]
 
 **Kildekritik.** Høringssvar og underskrifter er levn af modstanden og dermed gode mål for Y. Som beretninger om motiver er de svagere, fordi borgerne kan vælge de argumenter, der vejer tungest i planlægningen, især nabohensyn (Clausen 1986). Artikler følger nyhedskriterier og kan overbetone konflikt.
 
@@ -145,26 +145,28 @@ Tinghøj er næsten dobbelt så stort som Lunde og havde i idéfasen, hvor høri
 
 ### 4.4 Process tracing
 
-Process tracingen undersøger, om nabogener fremføres i over halvdelen af de negative høringssvar (OI1), og om flere fremfører dem i Tinghøj end i Lunde (OI2). Tabel 7 sammenholder forventningerne med resultaterne.
+Process tracingen undersøger, om nabogener fremføres i over halvdelen af de negative høringssvar (OI1) og af de negative artikler (OI2). Tabel 7 sammenholder forventningerne med resultaterne.
 
 **Tabel 7: Resultater af de observerbare implikationer**
 
 | | Forventning | Resultat | Vurdering |
 |---|---|---|---|
-| OI1 | Over halvdelen af de negative høringssvar nævner nabogener | 72 af 86 (84 %); Tinghøj 94 %, Lunde 69 % | Bestået |
-| OI2 | Flere nævner nabogener i Tinghøj end i Lunde | Høringssvar: 47 mod 25; artikler: 23 mod 16 | Bestået |
+| OI1 | Over halvdelen af de negative høringssvar nævner nabogener | 72 af 86 (84 %) | Bestået |
+| OI2 | Over halvdelen af de negative artikler nævner nabogener | 30 af 59 (51 %) | Snævert bestået |
 
-**OI1.** 72 af de 86 negative høringssvar nævner nabogener, 47 af 50 i Tinghøj og 25 af 36 i Lunde. Et svar fremhæver fx, at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). Størrelsen nævnes i 56 svar, men kun to gange uden nabogener. OI1 er dermed bestået i begge cases og sandsynliggør, at negative eksternaliteter er centrale for modstanden.
+*Note: Artikler, der omhandler begge projekter, tælles én gang.*
 
-**OI2.** Flere fremfører nabogener i Tinghøj end i Lunde, både i høringssvar (47 mod 25) og artikler (23 mod 16), så OI2 er også bestået. I høringssvarene er andelen også højere (94 mod 69 %), så forskellen skyldes ikke blot, at der kom flere svar fra Tinghøj. Forskellen mindskes dog blandt de begrundede svar (100 mod 89 %), fordi flere Lunde-svar er korte "nej tak"-svar, og i artiklerne er andelen lavere i Tinghøj (46 mod 57 %).
+**OI1.** 72 af de 86 negative høringssvar (84 %) nævner nabogener, og andelen er over halvdelen i begge cases. Et svar fremhæver fx, at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). Størrelsen nævnes i 56 svar, men kun to gange uden nabogener. OI1 er dermed bestået og sandsynliggør, at negative eksternaliteter er centrale for modstanden.
 
-**Samlet.** Begge hoop-tests er bestået. Den mekanisme, begge hypoteser bygger på, findes altså i casene og er stærkest i Tinghøj. Da sporet er det samme under begge hypoteser, kan process tracingen dog ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
+**OI2.** 30 af de 59 unikke negative artikler (51 %) nævner nabogener. OI2 er dermed bestået, men kun med én artikels margin, og i artiklerne om Tinghøj er andelen 46 %. Det kan skyldes, at artikler følger nyhedskriterier og også dækker andre sider af sagen. Testen styrker derfor kun svagt tiltroen til, at nabogener er centrale for modstanden.
+
+**Samlet.** Begge hoop-tests er bestået, OI2 dog snævert. Den mekanisme, begge hypoteser bygger på, findes altså i casene, men da sporet er det samme under begge hypoteser, kan process tracingen ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
 
 ## 5. Diskussion
 
 ### 5.1 Metodisk diskussion
 
-Designets styrke er den tætte kontrol, som sjældent opnås i observationelle studier. Prisen er, at to cases ikke kan skille forklaringer ad, der varierer i samme retning, og da begge OI'er er fælles hoop-tests, kan process tracingen heller ikke. OI2 deler desuden data med Y og er derfor let at bestå. Kun andelen i høringssvarene viser, at mekanismen varierer uafhængigt af mængden af modstand, og den forskel mindskes blandt de begrundede svar. Høringssvarene kan også undervurdere størrelsen som motiv, fordi en borger, der reelt er imod størrelsen, kan formulere det som et nabohensyn, der vejer tungere i planlægningen (Clausen 1986). Lundes placering på grænsen mellem lav og middel afhænger af artikelafgrænsningen, men forskellen til Tinghøj er stor uanset. [Kodning af én koder svækker reliabiliteten. SLET, HVIS I HAR DOBBELTKODET.]
+Designets styrke er den tætte kontrol, som sjældent opnås i observationelle studier. Prisen er, at to cases ikke kan skille forklaringer ad, der varierer i samme retning, og da begge OI'er er fælles hoop-tests, kan process tracingen heller ikke. OI2 er desuden kun snævert bestået, og da artikler følger nyhedskriterier, er de et svagere spor end høringssvarene. Høringssvarene kan også undervurdere størrelsen som motiv, fordi en borger, der reelt er imod størrelsen, kan formulere det som et nabohensyn, der vejer tungere i planlægningen (Clausen 1986). Lundes placering på grænsen mellem lav og middel afhænger af artikelafgrænsningen, men forskellen til Tinghøj er stor uanset. [Kodning af én koder svækker reliabiliteten. SLET, HVIS I HAR DOBBELTKODET.]
 
 Størrelse og naboer er heller ikke uafhængige, da et større område har en længere grænse. Var begge områder kvadratiske og boligtætheden ens, ville størrelsesforskellen alene give ca. 1,3 gange så mange adresser, mens den observerede forskel er ti gange. Forskellen i naboer skyldes altså primært placeringen. Tinghøjs nærhed til Varde by kan også have givet flere ressourcer og tættere netværk (McCarthy & Zald 1977), men hænger tæt sammen med antallet af naboer.
 
@@ -187,7 +189,7 @@ Et meget stort anlæg fører altså ikke i sig selv til høj modstand. Høj mods
 
 ## 6. Konklusion
 
-Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod Microsofts datacentre ved Tinghøj og Lunde. Tinghøj mødte høj og organiseret modstand, Lunde lav. Sammenligningen udelukker bygherre, tidspunkt, høringer, kompensation og lokale gevinster og efterlader antallet af naboer og anlæggets størrelse, som begge varierer i den forventede retning. Process tracingen viser, at nabogener er centrale for modstanden og fremføres af flere i Tinghøj, hvilket er foreneligt med begge hypoteser. Den kan derfor ikke skille dem ad. Typologien og byrådets senere begrundelse peger dog på, at antallet af naboer vejer tungest, da Krageris er det største anlæg, men mødte lav modstand, og Tinghøj blev droppet af hensyn til naboerne.
+Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod Microsofts datacentre ved Tinghøj og Lunde. Tinghøj mødte høj og organiseret modstand, Lunde lav. Sammenligningen udelukker bygherre, tidspunkt, høringer, kompensation og lokale gevinster og efterlader antallet af naboer og anlæggets størrelse, som begge varierer i den forventede retning. Process tracingen viser, at nabogener fremføres i over halvdelen af både de negative høringssvar og de negative artikler, hvilket er foreneligt med begge hypoteser. Den kan derfor ikke skille dem ad. Typologien og byrådets senere begrundelse peger dog på, at antallet af naboer vejer tungest, da Krageris er det største anlæg, men mødte lav modstand, og Tinghøj blev droppet af hensyn til naboerne.
 
 Metodisk viser opgaven, at et tæt matchet par kan udelukke de fleste forklaringer, men at hoop-tests ikke kan skelne mellem forklaringer, der virker gennem samme mekanisme. Det kræver spor, der kun forventes under én hypotese, eller cases, hvor faktorerne varierer uafhængigt.
 
