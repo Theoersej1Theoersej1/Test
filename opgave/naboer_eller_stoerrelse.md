@@ -136,7 +136,7 @@ Tabel 5 viser, at Tinghøj ligger højest på alle dimensioner og mest markant p
 
 Afsnittet undersøger, om casen med færrest naboer har mødt mindst modstand (H1). Figur 1 og tabel 6 viser adresserne inden for 500 m og 1 km.
 
-![Figur 1: Adresser inden for 500 m og 1 km af projektområderne](../figurer/figur1_kort_adresser.png)
+![Figur 1: Adresser inden for 500 m og 1 km af projektområderne (forskellig målestok)](../figurer/figur1_kort_adresser.png)
 
 **Tabel 6: Adresser omkring datacenterprojekterne**
 
