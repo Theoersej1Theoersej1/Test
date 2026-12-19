@@ -78,20 +78,18 @@ Koncentrerede lokale gevinster (X2) har to dimensioner: kompensation, dvs. økon
 
 ### 3.3 Analysestrategi og observerbare implikationer
 
-Først undersøges, om X1 og X2 varierer med Y som forventet. Derefter sandsynliggøres sammenhængen gennem observerbare implikationer (OI), dvs. spor, vi forventer at finde, hvis hypotesen er sand. OI'erne vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). En hoop-test kan afkræfte, men kun svagt bekræfte, mens en smoking gun-test kan bekræfte stærkt, men ikke afkræfte.
+Først undersøges, om X1 og X2 varierer med Y som forventet. Derefter sandsynliggøres sammenhængen gennem én observerbar implikation (OI) for hver hypotese, dvs. et spor, vi forventer at finde, hvis hypotesen er sand. OI'erne vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). Begge OI'er har høj sikkerhed og lav unikhed og er dermed hoop-tests: Findes sporet ikke, svækkes hypotesen markant, men findes det, styrkes den kun svagt.
 
 **Tabel 2: Observerbare implikationer**
 
 | | Observerbar implikation | Hypotese | Sikkerhed / unikhed | Test |
 |---|---|---|---|---|
-| OI1 | Nabogener nævnes i over halvdelen af de negative høringssvar i alle cases | H1 | Høj / lav | Hoop |
-| OI2 | Beslutningstagerne begrunder forskelsbehandlingen af Tinghøj og Lunde med naboerne | H1 | Lav / høj | Smoking gun |
-| OI3 | Manglende gevinster kritiseres oftere i de negative høringssvar i Lunde og Tinghøj end i Krageris | H2 | Høj / lav | Hoop |
-| OI4 | Lokale aktører begrunder støtte til projektet med dets gevinster | H2 | Lav / høj | Smoking gun |
+| OI1 | Mindst halvdelen af de negative høringssvar i hver case nævner nabogener | H1 | Høj / lav | Hoop |
+| OI2 | Mindst halvdelen af de negative høringssvar i Lunde og Tinghøj nævner manglende lokale gevinster, og andelen er lavere i Krageris | H2 | Høj / lav | Hoop |
 
-OI1 og OI3 har høj sikkerhed, fordi borgerne må forventes at nævne det, der driver deres modstand, men lav unikhed, fordi nabogener også ligger bag krav om kompensation. OI2 har høj unikhed, fordi beslutningen kunne være begrundet med andre planhensyn, men lav sikkerhed, fordi beslutninger ofte begrundes planfagligt. OI4 har høj unikhed, fordi H1 ikke forudsiger, at lokale aktører støtter projektet på grund af dets gevinster, men lav sikkerhed, fordi støtte ikke nødvendigvis udtrykkes i høringer.
+OI1 har høj sikkerhed, fordi borgerne må forventes at nævne nabogener, hvis det er generne, der driver modstanden. Unikheden er lav, fordi nabogener også nævnes, hvis modstanden skyldes andet, fx anlæggets størrelse, og fordi generne også ligger bag krav om kompensation. OI2 har høj sikkerhed, fordi manglende gevinster må forventes at blive kritiseret, hvor de mangler, hvis de har betydning for modstanden, mens færre bør nævne dem i Krageris, hvor gevinsterne er høje. Unikheden er lav, fordi krav om kompensation også udspringer af nabogenerne, og fordi kritik af gevinsterne kan skyldes generel skepsis over for projektet. Da begge OI'er er hoop-tests, kan de ikke skelne mellem hypoteserne. Det må de parvise sammenligninger gøre.
 
-Begrundelserne er kodet åbent og derefter lukket efter kodebøgerne i bilag X: nabogener (støj, lys, trafik, udsyn, værditab), manglende gevinster (kritik af manglende kompensation eller tvivl om overskudsvarme og arbejdspladser) og positive gevinster. Én koder har kodet alle svar efter en test på 20 svar med en Cohens kappa på 0,81 (nabogener) og 0,84 og 0,90 (gevinster).
+Begrundelserne er kodet åbent og derefter lukket efter kodebøgerne i bilag X: nabogener (støj, lys, trafik, udsyn, værditab) og manglende lokale gevinster (kritik af manglende kompensation eller tvivl om overskudsvarme og arbejdspladser). Én koder har kodet alle svar efter en test på 20 svar med en Cohens kappa på 0,81 (nabogener) og 0,84 (manglende gevinster).
 
 **Kildekritik.** Høringssvar og underskrifter er levn af modstanden og gode mål for Y, men svagere beretninger om motiver, fordi borgerne kan vælge de argumenter, der vejer tungest i planlægningen (Clausen 1986). Artikler følger nyhedskriterier og kan overbetone konflikt. X2 bygger delvist på bygherrernes egne udsagn, som har interesse i at fremstille projektet positivt, hvorfor vi også bruger pressen og kommunens krav.
 
@@ -149,20 +147,20 @@ Krageris har flest gevinster og mindst modstand, hvilket stemmer med H2. Forskel
 
 ### 4.4 Observerbare implikationer
 
-**Tabel 6: Resultater af de observerbare implikationer**
+**Tabel 6: Negative høringssvar, der nævner nabogener og manglende lokale gevinster**
 
-| | Hypotese | Test | Resultat | Vurdering |
-|---|---|---|---|---|
-| OI1 | H1 | Hoop | Nabogener i 72 af 102 negative svar (K 56 %, L 75 %, T 72 %) | Bestået |
-| OI2 | H1 | Smoking gun | Tinghøj droppes "særligt af hensyn til den nærmeste boligbebyggelse" | Bestået |
-| OI3 | H2 | Hoop | Manglende gevinster i 25 % (K) mod 53 % (L) og 50 % (T) | Bestået |
-| OI4 | H2 | Smoking gun | Positiv omtale af gevinster i 8 af 42 svar i Krageris, 0 i Lunde og Tinghøj | Bestået |
+| | Hypotese | Krageris | Lunde | Tinghøj | Vurdering |
+|---|---|---|---|---|---|
+| OI1: Nabogener | H1 | 9 af 16 (56 %) | 27 af 36 (75 %) | 36 af 50 (72 %) | Bestået |
+| OI2: Manglende gevinster | H2 | 4 af 16 (25 %) | 19 af 36 (53 %) | 25 af 50 (50 %) | Bestået |
 
-**H1.** OI1 er bestået, da nabogener nævnes i over halvdelen af de negative svar i alle cases, fx at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). I Krageris er andelen dog kun 56 %. OI2 er også bestået. Forligspartierne og Microsoft meddelte 3.12.2026, at Tinghøj droppes "særligt af hensyn til den nærmeste boligbebyggelse", mens Lunde fortsætter "med skærpet hensyn til den nærmeste boligbebyggelse" (GoVarde 2026). Nabosituationen ses altså som den afgørende forskel. Erklæringen ligger dog efter måleperioden og forklarer beslutningen frem for modstanden, og andre hensyn kan have spillet ind, fx Ørsteds advarsel om en olieledning gennem området ved Tinghøj (Ingeniøren 2026).
+*Kilde: Høringssvar fra Varde Kommune (2026a; b; c). Krageris: lokalplanhøringen.*
 
-**H2.** OI3 er bestået. Manglende gevinster kritiseres i 53 % og 50 % af de negative svar i Lunde og Tinghøj mod 25 % i Krageris (31 % i idéhøringen), fx "Du kan få et datacenter lige uden for din grund og du får intet i kompensation til værditab af din bolig" (idéhøring Tinghøj, ID 30) og "Endelig mangler vi en klar snak om kompensation til de naboer, der bliver direkte berørt" (idéhøring Lunde, ID 11). I Krageris handler kritikken om naboer uden for 750 m-zonen. Testen skelner dog ikke skarpt fra H1, fordi kravet om kompensation udspringer af nabogenerne. OI4 er bestået. Kun i Krageris omtales gevinsterne positivt, og det sker af lokale aktører, der støtter projektet. Ølgod Tekniske Værker skriver: "Vi er medspillere! Vi vil kunne udnytte dele af overskudsvarmen fra atNorth" (lokalplanhøring Krageris, ID 5), og Ølgod Fjernvarmeselskab kalder overskudsvarmen "en væsentlig fordel" (ibid., ID 42). Det svarer til Wilsons forventning om, at koncentrerede gevinster skaber grupper for projektet. Kravet om sektorkobling i Lunde peger i samme retning (GoVarde 2026).
+**H1.** OI1 er bestået. Nabogener nævnes i 72 af de 102 negative høringssvar (71 %) og i over halvdelen i alle cases, fx at "der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning" (idéhøring Tinghøj, ID 46). I Krageris er andelen dog kun 56 %, tæt på tærsklen. Testen viser, at nabogener er en central begrundelse for modstanden, men da sporet også kan skyldes andre forklaringer, styrker det kun H1 svagt.
 
-Begge hypoteser består dermed deres tests. H1's støtte er dog stærkest, fordi den både bygger på den tæt kontrollerede Lunde–Tinghøj-sammenligning og en smoking gun, mens H2's støtte især kommer fra høringssvarene.
+**H2.** OI2 er også bestået. Manglende gevinster nævnes i 53 % og 50 % af de negative svar i Lunde og Tinghøj mod 25 % i Krageris (31 % i idéhøringen), fx "Du kan få et datacenter lige uden for din grund og du får intet i kompensation til værditab af din bolig" (idéhøring Tinghøj, ID 30) og "Endelig mangler vi en klar snak om kompensation til de naboer, der bliver direkte berørt" (idéhøring Lunde, ID 11). I Krageris handler kritikken om naboer uden for 750 m-zonen. Tinghøj ligger dog præcis på tærsklen, så testen er bestået med lille margin, og da kravet om kompensation udspringer af nabogenerne, styrker testen kun H2 svagt.
+
+Begge hypoteser overlever dermed deres hoop-tests. Testene skelner dog ikke mellem dem, så den relative styrke afgøres af de parvise sammenligninger, hvor H1 står stærkest.
 
 ## 5. Diskussion
 
@@ -173,6 +171,8 @@ Designets styrke er, at kommune, procedure, tidsperiode og lokalsamfund er ens. 
 Målingen af Y er følsom. Lunde ligger på grænsen mellem lav og middel og kun to point over Krageris, og med fx 38 i stedet for 28 negative artikler ville Lunde score 10 (middel). Facebook-dimensionen tæller kun eksplicitte modstandsgrupper og kan undervurdere modstand, der udtrykkes i informationsgrupper, fx en Krageris-gruppe med 989 medlemmer. Indekset er dermed bedre til at skelne høj fra lav modstand end til at rangordne Krageris og Lunde.
 
 X1 er følsom over for afstandsgrænsen, og X1 og X2 er ikke uafhængige i Krageris. atNorths opkøb er kompensation, men fjerner også naboer med noget på spil, og op til 11 af de opkøbte ejendomme lå inden for 500 m [TJEK]. Krageris' få aktive naboer kan altså delvist skyldes H2's mekanisme. X2 er målt kvalitativt, hvilket giver risiko for subjektive vurderinger. Det har vi søgt at begrænse ved fælles og gennemsigtig fortolkning, så vurderingerne kan efterprøves.
+
+Udviklingen efter måleperioden peger i samme retning. Tinghøj droppes "særligt af hensyn til den nærmeste boligbebyggelse", mens Lunde fortsætter "med skærpet hensyn til den nærmeste boligbebyggelse" og krav om sektorkobling (GoVarde 2026). Erklæringen indgår ikke i testene, fordi den ligger efter måleperioden og forklarer beslutningen frem for modstanden, og fordi andre hensyn kan have spillet ind, fx en olieledning gennem området ved Tinghøj (Ingeniøren 2026).
 
 To alternative forklaringer kan ikke alene forklare forskellen. Mæthed efter Krageris kan ikke forklare forskellen mellem Lunde og Tinghøj, der blev præsenteret samme dag, og kun 3 af 86 negative høringssvar i de to cases forholder sig til antallet af datacentre. Størrelsen kan ikke alene forklare variationen, da Krageris er størst, men den kan virke som forstærker sammen med naboerne.
 
@@ -193,7 +193,7 @@ Typologien peger på, at antallet af naboer sætter udgangspunktet for modstande
 
 ## 6. Konklusion
 
-Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Krageris, Lunde og Tinghøj. Tinghøj mødte høj modstand, Krageris og Lunde lav, Lunde dog på grænsen til middel. MSSD efterlader antallet af naboer og graden af lokale gevinster som forklaringer. H1 får den stærkeste støtte: Tinghøj adskiller sig fra Lunde på naboerne, nabogener er en central begrundelse i høringssvarene, og Tinghøj blev droppet af hensyn til den nærmeste boligbebyggelse. H2 får svagere støtte på tværs af casene, men høringssvarene viser, at manglende gevinster kritiseres, hvor de mangler, og at gevinster skaber opbakning, hvor de findes. Antallet af naboer er dermed den primære forklaring, mens lokale gevinster kan dæmpe modstanden.
+Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Krageris, Lunde og Tinghøj. Tinghøj mødte høj modstand, Krageris og Lunde lav, Lunde dog på grænsen til middel. MSSD efterlader antallet af naboer og graden af lokale gevinster som forklaringer. H1 får den stærkeste støtte, fordi Tinghøj adskiller sig fra Lunde på naboerne, og nabogener nævnes i over halvdelen af de negative høringssvar i alle cases. H2 får svagere støtte på tværs af casene, men består sin hoop-test, da manglende gevinster kritiseres i Lunde og Tinghøj, hvor de mangler, og sjældnere i Krageris. Hoop-testene bekræfter dog kun svagt. Antallet af naboer er dermed den primære forklaring, mens lokale gevinster kan dæmpe modstanden.
 
 Metodisk viser opgaven, at et MSSD må suppleres med parvise sammenligninger og observerbare implikationer, når forklaringerne delvist varierer sammen, og at konklusionerne er følsomme over for målingen af Y og afstandsgrænsen.
 
