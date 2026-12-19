@@ -66,11 +66,11 @@ Den fjerde dimension er antallet af unikke negative artikler, da medierne er en 
 
 Høringssvar og artikler er kodet uafhængigt af to kodere efter kriterierne ovenfor, hvorefter uenigheder er løst i fællesskab. Før uenighederne blev løst, var Cohens kappa 0,87 for høringssvar og 0,84 for artikler, svarende til næsten fuld enighed (Cohen 1960; Landis & Koch 1977). Det viser, at kodningen er pålidelig, men ikke, at søgningen har fundet alle relevante artikler.
 
-**Analysestrategi.** For hver hypotese undersøges først, om X varierer i den forventede retning. Da begge forklaringer kan forventes at bestå dette trin, sandsynliggøres sammenhængen derefter gennem observerbare implikationer (OI), dvs. spor, vi forventer at finde, hvis hypotesen er sand. De vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). Begge OI'er er hoop-tests (høj sikkerhed, lav unikhed), der kan afkræfte en hypotese, men kun bekræfter svagt. Da begge hypoteser virker gennem negative eksternaliteter, er OI1 og OI2 fælles for dem.
+**Analysestrategi.** For hver hypotese undersøges først, om X varierer i den forventede retning. Da begge forklaringer kan forventes at bestå dette trin, sandsynliggøres sammenhængen derefter gennem observerbare implikationer (OI), dvs. spor, vi forventer at finde, hvis hypotesen er sand. De vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). Opgavens to OI'er er hoop-tests (høj sikkerhed, lav unikhed), der kan afkræfte en hypotese, men kun bekræfter svagt. Da begge hypoteser virker gennem negative eksternaliteter, er OI'erne fælles for dem.
 
 **H1: Antal naboer.** Antal naboer (X1) måles som adresser inden for 500 m af projektområdets grænse, svarende til Varde Kommunes afgrænsning af nærområdet ved storskalaanlæg (Varde Kommune 2026). Som robusthedstest opgøres også naboer inden for 1 km. Adresserne stammer fra Danmarks Adresseregister via OpenStreetMap. Der findes indledende støtte til hypotesen, hvis casen med færrest naboer har lavest modstand.
 
-Er H1 sand, forventes modstanden begrundet med gener ved egen bolig (tabel 2). OI1 og OI2 har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, men lav unikhed, fordi nabogener også følger af et stort anlæg. OI2 bruger desuden de samme data som Y og er derfor let at bestå, så vi rapporterer både antal og andel.
+Er H1 sand, forventes modstanden begrundet med gener ved egen bolig. Det giver to observerbare implikationer. OI1 er, at nabogener fremføres i over halvdelen af de negative høringssvar. OI2 er, at flere negative høringssvar og artikler fremfører nabogener i Tinghøj, hvor der er flest naboer, end i Lunde. Begge har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, men lav unikhed, fordi nabogener også følger af et stort anlæg. OI2 bruger desuden de samme data som Y og er derfor let at bestå, så vi rapporterer både antal og andel. Tabel 2 opsummerer de observerbare implikationer.
 
 **Tabel 2: Observerbare implikationer**
 
@@ -135,6 +135,8 @@ Inden for 500 m har Tinghøj ti gange så mange adresser som Lunde, fordi nærzo
 Tinghøj er næsten dobbelt så stort som Lunde og havde i idéfasen, hvor høringssvarene blev afgivet, op til seks datahaller mod fire. Højden er derimod ens efter projektændringen, så størrelsesforskellen ligger i areal og antal haller. X2 varierer altså også i den forventede retning, hvilket støtter H2. Process tracingen skal vise, om den fælles mekanisme findes i casene.
 
 ### 4.4 Process tracing
+
+Process tracingen undersøger, om nabogener fremføres i over halvdelen af de negative høringssvar (OI1), og om flere fremfører dem i Tinghøj end i Lunde (OI2). Tabel 6 opsummerer resultaterne.
 
 **Tabel 6: Resultater af de observerbare implikationer**
 
