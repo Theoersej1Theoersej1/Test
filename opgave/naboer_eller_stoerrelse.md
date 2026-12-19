@@ -66,21 +66,31 @@ Den fjerde dimension er antallet af unikke negative artikler, da medierne er en 
 
 Høringssvar og artikler er kodet uafhængigt af to kodere efter kriterierne ovenfor, hvorefter uenigheder er løst i fællesskab. Før uenighederne blev løst, var Cohens kappa 0,87 for høringssvar og 0,84 for artikler, svarende til næsten fuld enighed (Cohen 1960; Landis & Koch 1977). Det viser, at kodningen er pålidelig, men ikke, at søgningen har fundet alle relevante artikler..
 
-Antal naboer (X1) måles som adresser inden for 500 m af projektområdets grænse, svarende til Varde Kommunes afgrænsning af nærområdet ved storskalaanlæg (Varde Kommune 2026 [TJEK]), og som robusthedstest inden for 1 km. Adresserne stammer fra Danmarks Adresseregister via OpenStreetMap. Størrelse (X2) måles ved areal, antal datahaller og bygningshøjde i idéfasen og efter projektændringen i maj 2026 ud fra Microsofts anmodninger om lokalplan og kommunens sagsmateriale. Begge er storskalaanlæg efter kommunens definition (Varde Kommune 2026e: 5).
+**Analysestrategi.** For hver hypotese undersøges først, om X varierer i den forventede retning. Da begge forklaringer kan forventes at bestå dette trin, sandsynliggøres sammenhængen derefter gennem observerbare implikationer (OI), dvs. spor, vi forventer at finde, hvis hypotesen er sand. De vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). En hoop-test (høj sikkerhed, lav unikhed) kan afkræfte en hypotese, men bekræfter kun svagt. En smoking gun-test (lav sikkerhed, høj unikhed) kan bekræfte stærkt, men et negativt resultat afkræfter ikke. Da begge hypoteser virker gennem negative eksternaliteter, er OI1 og OI2 fælles, mens OI3 skal skelne mellem dem, og OI4 undersøger samspillet.
 
-**Analysestrategi.** Først undersøges, om X varierer i den forventede retning. Da begge forklaringer kan forventes at bestå dette trin, sandsynliggøres sammenhængen derefter gennem observerbare implikationer (OI), dvs. spor, vi forventer at finde, hvis hypotesen er sand. De vurderes på sikkerhed (hvor nødvendigt er sporet, hvis hypotesen er sand?) og unikhed (hvor usandsynligt er sporet, hvis hypotesen er forkert?) (Beach & Pedersen 2019: 172–193). En hoop-test (høj sikkerhed, lav unikhed) kan afkræfte en hypotese, men bekræfter kun svagt. En smoking gun-test (lav sikkerhed, høj unikhed) kan bekræfte stærkt, men et negativt resultat afkræfter ikke. Da begge hypoteser virker gennem negative eksternaliteter, er OI1 og OI2 fælles, mens OI3 skal skelne mellem dem, og OI4 undersøger samspillet (tabel 2).
+**H1: Antal naboer.** Antal naboer (X1) måles som adresser inden for 500 m af projektområdets grænse, svarende til Varde Kommunes afgrænsning af nærområdet ved storskalaanlæg (Varde Kommune 2026). Som robusthedstest opgøres også naboer inden for 1 km. Adresserne stammer fra Danmarks Adresseregister via OpenStreetMap. Der findes indledende støtte til hypotesen, hvis casen med færrest naboer har lavest modstand.
 
-**Tabel 2: Observerbare implikationer**
+Er H1 sand, forventes modstanden begrundet med gener ved egen bolig (tabel 2). OI1 og OI2 har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, men lav unikhed, fordi nabogener også følger af et stort anlæg. OI2 bruger desuden de samme data som Y og er derfor let at bestå, så vi rapporterer både antal og andel. OI3a har høj unikhed, fordi både naboer og størrelse var legitime planhensyn. Lægger beslutningstagerne eksplicit naboerne til grund, peger det på, at netop de skabte den modstand, der pressede beslutningen frem. Sikkerheden er lav, fordi beslutninger ofte begrundes vagt eller planfagligt.
 
-| | Observerbar implikation | Hypotese | Sikkerhed / unikhed | Test |
-|---|---|---|---|---|
-| OI1 | Nabogener fremføres i over halvdelen af de negative høringssvar | H1 og H2 | Høj / lav | Hoop |
-| OI2 | Flere negative høringssvar og artikler fremfører nabogener i Tinghøj end i Lunde | H1 og H2 | Høj / lav | Hoop |
-| OI3a | Beslutningen om at droppe Tinghøj begrundes med naboerne | H1 | Lav / høj | Smoking gun |
-| OI3b | Beslutningen begrundes med anlæggets størrelse | H2 | Lav / høj | Smoking gun |
-| OI4 | Størrelsen fremstilles i forhold til landsbyen og naboerne og sjældent alene | Samspil | Lav / høj | Smoking gun |
+**Tabel 2: Observerbare implikationer for H1**
 
-OI1 og OI2 har høj sikkerhed, fordi borgerne må forventes at nævne det, der får dem til at gøre modstand, men lav unikhed, fordi nabogener følger af både mange naboer og et stort anlæg. OI2 bruger desuden de samme data som Y og er derfor let at bestå, så vi rapporterer både antal og andel. OI3 har høj unikhed, fordi både naboer og størrelse var legitime planhensyn. Lægger beslutningstagerne eksplicit én faktor til grund, peger det på, at netop den skabte den modstand, der pressede beslutningen frem. Sikkerheden er lav, fordi beslutninger ofte begrundes vagt eller planfagligt, og er begrundelsen vag, kan ingen af hypoteserne afvises. OI4 har høj unikhed, fordi hverken en ren nabo- eller størrelsesforklaring forudsiger, at størrelsen sættes i forhold til landsbyen, men lav sikkerhed, fordi samspillet ikke behøver at blive formuleret.
+| | Observerbar implikation | Sikkerhed / unikhed | Test |
+|---|---|---|---|
+| OI1 | Nabogener fremføres i over halvdelen af de negative høringssvar | Høj / lav | Hoop |
+| OI2 | Flere negative høringssvar og artikler fremfører nabogener i Tinghøj end i Lunde | Høj / lav | Hoop |
+| OI3a | Beslutningen om at droppe Tinghøj begrundes med naboerne | Lav / høj | Smoking gun |
+
+**H2: Størrelse.** Størrelse (X2) måles ved areal, antal datahaller og bygningshøjde i idéfasen og efter projektændringen i maj 2026 ud fra Microsofts anmodninger om lokalplan og kommunens sagsmateriale. Der findes indledende støtte til hypotesen, hvis det største projekt har mødt mest modstand.
+
+Da H2 virker gennem de samme eksternaliteter, gælder OI1 og OI2 også her og kan ikke skelne mellem hypoteserne (tabel 3). Det kan OI3b, der følger samme logik som OI3a: Begrundes beslutningen med størrelsen, bekræfter det H2 stærkt, men er begrundelsen vag, kan H2 ikke afvises. OI4 undersøger samspillet og har høj unikhed, fordi hverken en ren nabo- eller størrelsesforklaring forudsiger, at størrelsen sættes i forhold til landsbyen, men lav sikkerhed, fordi samspillet ikke behøver at blive formuleret.
+
+**Tabel 3: Observerbare implikationer for H2**
+
+| | Observerbar implikation | Sikkerhed / unikhed | Test |
+|---|---|---|---|
+| OI1–OI2 | Som for H1 | Høj / lav | Hoop |
+| OI3b | Beslutningen begrundes med anlæggets størrelse | Lav / høj | Smoking gun |
+| OI4 | Størrelsen fremstilles i forhold til landsbyen og naboerne og sjældent alene (samspil) | Lav / høj | Smoking gun |
 
 **Kodning.** Nabogener kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab. Størrelse kodes, når areal, højde, antal haller eller omfang bruges som argument ("kæmpe", "massivt"), men ikke ved neutral omtale af et "stort datacenter" eller ved "industriområde", som handler om arealanvendelse. Størrelsen er relationel, når den sættes i forhold til landsbyen, beboerne eller afstanden til boliger. For krav om en anden placering kodes desuden, om de begrundes med naboer, størrelse eller begge. [Kappa: XX. INDSÆT KUN, HVIS I HAR DOBBELTKODET. Ellers: Kodningen er foretaget af én koder.]
 
@@ -90,7 +100,7 @@ OI1 og OI2 har høj sikkerhed, fordi borgerne må forventes at nævne det, der f
 
 ### 4.1 Lokal modstand (Y)
 
-**Tabel 3: Lokal modstand (placering på dimensionen 1–5)**
+**Tabel 4: Lokal modstand (placering på dimensionen 1–5)**
 
 | Dimension | Tinghøj | Lunde |
 |---|---|---|
@@ -108,7 +118,7 @@ Tinghøj ligger højest på alle dimensioner, mest markant på underskrifter og 
 
 [Figur 1: Kort over adresser inden for 500 m og 1 km]
 
-**Tabel 4: Adresser omkring datacenterprojekterne**
+**Tabel 5: Adresser omkring datacenterprojekterne**
 
 | | Tinghøj | Lunde |
 |---|---|---|
@@ -121,7 +131,7 @@ Inden for 500 m har Tinghøj ti gange så mange adresser som Lunde, fordi nærzo
 
 ### 4.3 Størrelse (X2)
 
-**Tabel 5: Datacentrenes størrelse**
+**Tabel 6: Datacentrenes størrelse**
 
 | | Tinghøj | Lunde |
 |---|---|---|
@@ -135,7 +145,7 @@ Tinghøj er næsten dobbelt så stort som Lunde og havde i idéfasen, hvor høri
 
 ### 4.4 Process tracing
 
-**Tabel 6: Resultater af de observerbare implikationer**
+**Tabel 7: Resultater af de observerbare implikationer**
 
 | | Test | Resultat | Vurdering |
 |---|---|---|---|
@@ -167,7 +177,7 @@ Et faktorielt surveyeksperiment, som i modul 3, kunne variere afstand og større
 
 Fundene kan samles i en forklarende typologi (George & Bennett 2005: 233–263), hvor Krageris-projektet fra [Forfattere] (2026) inddrages som tredje case. Det har omtrent samme antal naboer som Lunde (12 inden for 500 m [TJEK]), men er det største anlæg (ca. 174 ha) og mødte lav modstand.
 
-**Tabel 7: Forklarende typologi**
+**Tabel 8: Forklarende typologi**
 
 | | Mindre anlæg (under 100 ha) | Meget stort anlæg (over 100 ha) |
 |---|---|---|
