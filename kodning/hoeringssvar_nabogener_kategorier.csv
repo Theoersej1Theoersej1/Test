@@ -1,0 +1,87 @@
+case,id,nabogener,Støj,Lys,Trafik,Udsyn,Værditab,note
+Tinghøj,1,1,1,1,1,1,1,
+Tinghøj,2,1,1,0,1,1,1,
+Tinghøj,3,1,1,1,1,1,0,
+Tinghøj,4,1,1,1,0,1,0,
+Tinghøj,8,1,1,1,0,1,1,
+Tinghøj,9,1,1,0,0,0,0,
+Tinghøj,10,1,1,1,0,1,0,
+Tinghøj,11,0,0,0,0,0,0,"Skat, job, el- og vandforbrug"
+Tinghøj,12,1,0,1,0,0,1,
+Tinghøj,13,1,1,1,0,1,1,
+Tinghøj,14,1,0,1,0,0,0,
+Tinghøj,15,0,0,0,0,0,0,Natur og lokalsamfund
+Tinghøj,16,1,1,1,1,1,1,
+Tinghøj,17,1,1,1,1,1,1,
+Tinghøj,18,1,1,1,0,1,1,
+Tinghøj,19,1,1,1,0,0,0,
+Tinghøj,22,1,1,1,1,1,1,
+Tinghøj,23,0,0,0,0,0,0,Planproces og opkøb af jord
+Tinghøj,24,1,1,1,1,0,1,
+Tinghøj,25,1,1,1,0,0,0,
+Tinghøj,26,1,1,1,1,1,1,
+Tinghøj,27,1,1,1,1,1,1,
+Tinghøj,28,1,1,0,1,0,0,
+Tinghøj,29,1,1,0,1,0,0,
+Tinghøj,30,1,1,1,1,1,1,
+Tinghøj,31,1,1,1,1,1,1,
+Tinghøj,32,1,1,1,1,0,0,
+Tinghøj,34,1,1,1,1,1,1,
+Tinghøj,35,1,1,1,1,0,0,
+Tinghøj,36,1,1,1,1,1,1,
+Tinghøj,37,1,1,1,1,1,1,
+Tinghøj,38,1,1,1,0,1,0,
+Tinghøj,39,1,0,0,1,0,0,
+Tinghøj,40,1,0,1,1,0,1,
+Tinghøj,41,1,1,1,1,1,1,
+Tinghøj,42,1,1,1,1,1,0,
+Tinghøj,43,1,1,1,0,1,1,
+Tinghøj,44,1,1,0,0,0,0,
+Tinghøj,45,1,0,1,1,0,1,
+Tinghøj,46,1,1,1,1,1,1,
+Tinghøj,47,1,1,1,1,0,1,
+Tinghøj,48,1,1,1,1,0,0,
+Tinghøj,50,1,1,1,0,0,1,
+Tinghøj,51,1,1,1,1,1,1,
+Tinghøj,52,1,1,1,1,1,1,
+Tinghøj,53,1,1,0,0,1,1,
+Tinghøj,54,1,1,0,1,1,0,
+Tinghøj,55,1,1,1,1,1,1,
+Tinghøj,56,1,1,1,1,0,1,
+Tinghøj,57,1,1,1,0,0,1,
+Lunde,2,1,1,1,1,1,1,
+Lunde,3,1,1,1,1,0,1,
+Lunde,4,0,0,0,0,0,0,Kun “nej tak”
+Lunde,5,0,0,0,0,0,0,Kun “nej tak”
+Lunde,6,0,0,0,0,0,0,Bilag ikke tilgængeligt
+Lunde,7,1,1,1,0,0,1,
+Lunde,8,1,1,0,0,0,1,
+Lunde,10,0,0,0,0,0,0,Kun “nej tak”
+Lunde,11,1,1,1,1,1,1,
+Lunde,12,0,0,0,0,0,0,Placering og natur
+Lunde,13,1,1,1,0,0,0,
+Lunde,14,0,0,0,0,0,0,Amerikansk ejerskab og job
+Lunde,16,1,1,1,1,0,0,
+Lunde,17,1,0,1,0,0,0,
+Lunde,18,1,0,1,0,0,0,
+Lunde,20,1,0,0,1,0,1,
+Lunde,21,1,1,1,0,0,0,
+Lunde,22,1,1,1,0,1,1,
+Lunde,23,0,0,0,0,0,0,Kun “gener” generelt
+Lunde,24,1,1,1,0,0,0,
+Lunde,25,0,0,0,0,0,0,Boykot af USA og natur
+Lunde,26,0,0,0,0,0,0,Amerikansk ejerskab
+Lunde,27,1,1,0,0,1,1,
+Lunde,29,1,0,1,0,0,0,
+Lunde,30,0,0,0,0,0,0,Kun nærhed og størrelse
+Lunde,31,1,1,1,1,0,0,
+Lunde,33,1,1,1,0,0,1,
+Lunde,34,1,1,0,1,0,0,
+Lunde,35,1,0,0,0,0,1,Værditab kun indirekte (køb i området “kan smides ud af vinduet”)
+Lunde,36,1,1,1,0,0,1,
+Lunde,37,1,1,1,1,1,1,
+Lunde,38,1,1,1,1,1,1,
+Lunde,39,1,0,0,0,1,1,
+Lunde,40,0,0,0,0,0,0,Kun “nej tak”
+Lunde,42,1,1,1,0,0,0,
+Lunde,43,1,1,1,0,1,1,
