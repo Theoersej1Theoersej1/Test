@@ -1,14 +1,13 @@
 # Naboer og/eller størrelse?
-
 ## 1. Indledning
 
-I 2025 blev “jernmarker”, et negativt ord for store solcelleparker, kåret som årets ord (Dansk Sprognævn 2025), og i 2026 er datacentre blevet kaldt de nye jernmarker (Horsager 2026). Behovet for datacentre vokser med digitaliseringen og kunstig intelligens, og regeringen vil med en ny strategi gøre nye datacentre mere danske af hensyn til Danmarks suverænitet (Ritzau 2026). Flere kommuner har dog sat projekter i bero eller vil droppe dem efter lokal modstand, bl.a. Tårnby og Holbæk (Wowk 2026; Rasmussen 2026). For beslutningstagere er det derfor relevant at forstå, hvad der driver modstanden. Forskningen i lokal modstand har hidtil især handlet om vedvarende energi (Borch et al. 2023; Stokes et al. 2023), og opgaven bidrager empirisk ved at undersøge modstand mod datacentre, der endnu er et nyt område.
+I 2025 blev “jernmarker”, et negativt ord for store solcelleparker, kåret som årets ord (Dansk Sprognævn 2025), og i 2026 er datacentre blevet kaldt de nye jernmarker (Horsager 2026). Behovet for datacentre vokser med digitaliseringen og kunstig intelligens, og regeringen vil med en ny strategi gøre nye datacentre mere danske af hensyn til Danmarks suverænitet (Ritzau 2026). Flere kommuner har dog sat projekter på pause og, og 11 ud af 23 projekter er blevet sat på pause i det nye år (Wowk 2026; Rasmussen 2026). For beslutningstagere er det derfor relevant at forstå, hvad der driver modstanden. Forskningen i lokal modstand har hidtil handlet om vedvarende energi (Borch et al. 2023; Stokes et al. 2023), og opgaven bidrager empirisk ved at undersøge modstand mod datacentre, der endnu er et nyt område.
 
-To datacenterprojekter i Varde Kommune er oplagte at undersøge. Den 11. december 2025 søgte Microsoft om lokalplaner for datacentre ved landsbyerne Tinghøj og Lunde (Microsoft 2025a; 2025b). Projekterne ligger ca. 14 km fra hinanden, har samme bygherre og har forløbet samtidig, men projektet ved Tinghøj er næsten dobbelt så stort og har langt flere naboer. Begge projekter blev sat i bero i efteråret 2026 (Varde Kommune u.å.), men medieomtalen tyder på, at det især er datacentret ved Tinghøj, der har mødt massiv modstand (Jenvall & Juul 2026). Det leder til følgende forskningsspørgsmål:
+To datacenterprojekter i Varde Kommune er oplagte at undersøge. Den 11. december 2025 præsenterede Microsoft to datacentre ved landsbyerne Tinghøj og Lunde (Microsoft 2025a; 2025b). Projekterne ligger ca. 14 km fra hinanden, har samme bygherre og har forløbet samtidig, og selvom begge projekter blev sat i bero i efteråret 2026 (Varde Kommune u.å.), tyder medieomtalen på, at det især er datacentret ved Tinghøj, der har mødt massiv modstand (Jenvall & Juul 2026). Det leder til følgende forskningsspørgsmål:
 
 > *Hvad kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde?*
 
-Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb og ikke en gennemsnitlig effekt (Beach & Pedersen 2016: 1–9). Med udgangspunkt i rational choice opstilles to hypoteser om, hvordan antallet af naboer og datacentrets størrelse påvirker modstanden. Efter en kortlægning af modstanden undersøger et most similar systems design (MSSD), om naboer og størrelse samvarierer med den som forventet. Derefter undersøger process tracing, om borgernes egne begrundelser for modstanden passer med hypoteserne. Begge hypoteser virker gennem negative eksternaliteter som støj, lys og trafik, så har de drevet modstanden, må borgerne forventes at begrunde den med netop dem. Findes det spor i høringssvar og artikler, styrker det tiltroen til en reel påvirkning. Diskussionen vurderer fundenes holdbarhed og samler dem i en forklarende typologi.
+Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb (Beach & Pedersen 2016: 1–9). Med udgangspunkt i rational choice opstilles to hypoteser om, hvordan antallet af naboer og datacentrets størrelse påvirker modstanden. Efter en kortlægning af modstanden undersøger et most similar systems design (MSSD), om naboer og størrelse samvarierer med den lokale modstand som forventet. Derefter undersøges det gennem process tracing, om borgernes egne begrundelser for modstanden passer med hypoteserne. Begge hypoteser virker gennem negative eksternaliteter som støj, lys og trafik, så har de drevet variation i modstanden, må borgerne forventes at begrunde den med netop dem. Diskussionen vurderer sluttelig fundenes holdbarhed og samler dem i en forklarende typologi.
 
 ## 2. Teori
 
@@ -20,55 +19,61 @@ Om det kollektive handlingsproblem overvindes, afhænger ifølge Wilson (1995: 3
 
 > ***H1:** Jo flere naboer der bor tæt på datacentret, desto højere grad af lokal modstand.*
 
-Eksternaliteterne afhænger også af anlæggets størrelse. Et større anlæg giver mere støj og trafik og en mere dominerende bygningsmasse og kan opleves som en omdannelse af landskab og bystruktur. Jo større de negative eksternaliteter er, desto større er omkostningen for den enkelte, og desto stærkere er incitamentet til at gøre modstand. Det leder til den anden hypotese:
+Eksternaliteterne afhænger også af anlæggets størrelse, da et større anlæg giver mere støj, lys og trafik. Jo større de negative eksternaliteter er, desto større er omkostningen for den enkelte, og desto stærkere er incitamentet til at gøre modstand. Det leder til den anden hypotese:
 
 > ***H2:** Jo større datacentret er, desto højere grad af lokal modstand.*
 
-H1 og H2 er altså to udgaver af én overordnet eksternalitetsforklaring: Modstand opstår, når negative eksternaliteter giver lokale borgere koncentrerede omkostninger. H1 handler om, hvor mange der bærer dem, og H2 om, hvor store de er. De udelukker ikke hinanden, da et stort anlæg tæt på mange naboer kan skabe mere modstand end hver faktor for sig.
+H1 og H2 er altså to udgaver af én overordnet eksternalitetsforklaring. Modstand opstår, når negative eksternaliteter giver lokale borgere koncentrerede omkostninger. H1 handler om, hvor mange der bærer dem, og H2 om, hvor store de er. De udelukker ikke hinanden, da et stort anlæg tæt på mange naboer kan skabe mere modstand end hver faktor for sig.
 
 ## 3. Metode
 
 ### 3.1 Forskningsdesign
 
-Opgaven er et kvalitativt komparativt casestudie, der kombinerer et most similar systems design (MSSD) med process tracing. MSSD bygger på Mills forskelsmetode: Når to cases ligner hinanden mest muligt på kontrolvariablene, men varierer på den afhængige variabel, kan de forhold, der er ens, udelukkes som forklaring på forskellen i udfaldet (Przeworski & Teune 1970; Andersen & Skaaning 2025). Tinghøj og Lunde er usædvanligt tæt matchede, fordi mange forhold ikke blot ligner hinanden, men er de samme.
+Opgaven er et kvalitativt komparativt casestudie, der kombinerer et most similar systems design (MSSD) med process tracing. MSSD bygger på Mills forskelsmetode: Når to cases ligner hinanden mest muligt på kontrolvariablene, men varierer på den afhængige variabel, kan de forhold, der er ens, udelukkes som forklaring på forskellen i udfaldet (Przeworski & Teune 1970; Andersen & Skaaning 2025). Tinghøj og Lunde er særdeles velegnede, da mange variable eksplicit er ens.
 
 Begge projekter ligger i Varde Kommune, er behandlet efter samme procedure og har mødt samme byråd. Den fælles kommune gør det også sandsynligt, at lokalsamfundene ligner hinanden, hvilket er relevant, fordi ressourcer og netværk påvirker evnen til at mobilisere (McCarthy & Zald 1977). Tabel 1 sammenligner dertil lokalsamfundene på centrale variable.
 
 **Tabel 1:** Lokalsamfundenes karakteristika
 
-|                   | **Tinghøj** | **Lunde** |
-|-------------------|-------------|-----------|
-| Beskæftigede      | 58,8 %      | 66,7 %    |
-| Erhvervsuddannede | 36,4 %      | 39,4 %    |
-| Gns. alder        | 45,5        | 42,9      |
-| Blå blok (KV25)   | 70,3 %      | 68,9 %    |
+|  | **Tinghøj** | **Lunde** |
+|---|---|---|
+| Beskæftigede | 58,8 % | 66,7 % |
+| Erhvervsuddannede | 36,4 % | 39,4 % |
+| Gns. alder | 45,5 | 42,9 |
+| Blå blok (KV25) | 70,3 % | 68,9 % |
 
 *Kilde:* Danmarks Statistik (2026) for Varde Sogn (Tinghøj) og Lunde Sogn. Blå blok er stemmer på C, I, O, V og Æ ved kommunalvalget 2025 i afstemningsområderne Tinghøj og Lunde.
 
 Forskellene er begrænsede, og lokalsamfundene antages derfor at have haft omtrent samme forudsætninger for at mobilisere sig, hvilket styrker designet.
 
-At begge projekter har samme bygherre, er en yderligere styrke. Der findes ingen lovbestemt kompensationsordning for naboer til datacentre, så kompensationen afhænger af bygherren (Varde Kommune u.å.). Microsoft afviste i begge cases at kompensere naboerne (Reintoft 2025; 2026) og tilbød først i september 2026, efter krav fra byrådet, en frivillig nabostøtteordning for ejendomme inden for 500 m af byggefeltet (Microsoft 2026). Kompensationen, som kan dæmpe modstanden, var dermed den samme i begge cases, og den fælles bygherre betyder, at Microsofts ejerskab ikke kan forklare forskellen i modstand.
+At begge projekter har samme bygherre, er en yderligere styrke. Der findes ingen lovbestemt kompensationsordning for naboer til datacentre, så kompensationen afhænger af bygherren (Varde Kommune u.å.). Microsoft afviste indledningsvis i begge cases at kompensere naboerne (Reintoft 2025; 2026), men tilbød i september 2026 en frivillig nabostøtteordning for ejendomme inden for 500 m af byggefeltet (Microsoft 2026). Kompensationen, der kan influere modstanden, var dermed den samme i begge cases, og den fælles bygherre betyder, at Microsofts ejerskab ikke kan forklare forskellen i modstand.
 
-Endelig har projekterne haft samme tidsforløb, da ansøgningerne blev indsendt samme dag i december 2025. Det er relevant, fordi datacentre i 2026 blev et nationalt stridsspørgsmål (Horsager 2026), så borgerne i begge cases mobiliserede i samme nationale stemning. Tabel 2 opsummerer designet.
+Endelig har projekterne haft samme tidsforløb, da ansøgningerne blev indsendt samme dag i december 2025 og løbende blev behandlet samtidig. Det er relevant, fordi datacentre i 2026 blev et nationalt stridsspørgsmål (Horsager 2026), så borgerne i begge cases kunne mobilisere i samme nationale stemning. Tabel 2 opsummerer designet.
 
 **Tabel 2:** Most similar systems design
 
-|                             | **Tinghøj**     | **Lunde**       |
-|-----------------------------|-----------------|-----------------|
-| Kommune                     | Varde           | Varde           |
-| Bygherre                    | Microsoft       | Microsoft       |
-| Opstart                     | Dec. 2025       | Dec. 2025       |
-| Kompensationsgrad           | Ens             | Ens             |
-| Lokalsamfund                | Sammenlignelige | Sammenlignelige |
-| Naboer inden for 500 m (X1) | 130             | 13              |
-| Areal (X2)                  | 151 ha          | 79 ha           |
-| Lokal modstand (Y)          | Høj             | Lav             |
+|  | **Tinghøj** | **Lunde** |
+|---|---|---|
+| Kommune | Varde | Varde |
+| Bygherre | Microsoft | Microsoft |
+| Opstart | Dec. 2025 | Dec. 2025 |
+| Kompensationsgrad | Ens | Ens |
+| Lokalsamfund | Sammenlignelige | Sammenlignelige |
 
-Designet holder dermed kontrolvariablene konstante, og tilbage står variationen i antallet af naboer (X1) og anlæggets størrelse (X2). Da X1 og X2 varierer i samme retning som udfaldet, kan sammenligningen dog ikke afgøre, om det er den ene, den anden eller de to i samspil, der skaber forskellen (Andersen & Skaaning 2025). Designet suppleres derfor med process tracing.
+Designet holder dermed kontrolvariablene konstante, og tilbage står en eventuel variation i antallet af naboer (X1) og anlæggets størrelse (X2), der kan have skabt variation i lokal modstand. 
 
-### 3.2 Operationalisering og data
+### 3.2 Operationalisering og datagrundlag
 
 Lokal modstand (Y) forstås med udgangspunkt i litteraturen om vedvarende energi som kollektiv handling fra borgere og lokale organisationer, der søger at forhindre eller væsentligt ændre et projekt (Stokes et al. 2023; Borch et al. 2023). Da modstanden kan komme til udtryk gennem flere kanaler, måles den på fire dimensioner, der hver scores 1–5 og lægges sammen til et additivt indeks fra 4 til 20 (4–9 lav, 10–14 middel, 15–20 høj). Tabel 3 viser skalaerne.
+
+**Tabel 3:** Dimensioner og skalaer for lokal modstand
+
+| **Dimension** | **1** | **2** | **3** | **4** | **5** |
+|---|---|---|---|---|---|
+| Negative høringssvar | 0–10 | 11–20 | 21–30 | 31–40 | 41+ |
+| Underskrifter | Ingen | 1–49 | 50–99 | 100–149 | 150+ |
+| Medlemmer af Facebookgrupper | Ingen | 1–49 | 50–99 | 100–149 | 150+ |
+| Unikke negative artikler | 0–10 | 11–20 | 21–30 | 31–40 | 41+ |
 
 Den første dimension er antallet af negative høringssvar fra de to idéhøringer, da et høringssvar er en formel modstandshandling, som alle kan foretage (Borch et al. 2023). Et svar er negativt, når det afviser projektet, kræver ændringer eller vurderer det negativt.
 
@@ -76,45 +81,33 @@ Den anden dimension er underskriftsindsamlinger, der er brugt som mål for lokal
 
 Den tredje dimension er medlemmer af Facebookgrupper mod projektet, da sociale medier er en central arena for mobilisering (Borch et al. 2020). Skalaen er den samme som for underskrifter, da et medlemskab kan ses som en moderne form for at skrive under. Kun grupper, der i navn eller beskrivelse erklærer sig imod projektet, tælles med. Grupperne er fundet med søgeordene i bilag 1 og opgjort 3.12.2026.
 
-Den fjerde dimension er antallet af unikke negative artikler, da medierne er en anden kanal for modstand end høringerne (Borch et al. 2023: 9). En artikel er negativ, når den udtrykker eller videreformidler modstand, og samme artikel i flere udgaver tæller én gang (ibid.: 7). Skalaen er den samme som for høringssvar. Data stammer fra en Retriever-søgning frem til 3.11.2026 med søgestrengen i bilag 1.
+Den fjerde dimension er antallet af unikke negative artikler, da medierne er en anden kanal for modstand end høringerne (Borch et al. 2023: 9). En artikel er negativ, når den udtrykker eller videreformidler modstand, og samme artikel i flere udgaver tæller én gang (ibid.: 7). Skalaen er den samme som for høringssvar. Data stammer fra en Retriever-søgning fra 3.11.2020–3.11.2026 med søgestrengen i bilag 1.
 
-To kodere har uafhængigt af hinanden kodet, om høringssvar og artikler er negative, hvorefter uenigheder er løst i fællesskab. Inden da var Cohens kappa 0,87 for høringssvar og 0,84 for artikler, svarende til næsten fuld enighed (Cohen 1960; Landis & Koch 1977). Inter-koder-reliabiliteten er dermed høj, men kappa siger intet om, hvorvidt søgningen har fundet alle relevante artikler, hvilket søgestrengen dog vurderes at gøre (bilag 1).
+To kodere har uafhængigt af hinanden kodet, om høringssvar og artikler er negative, hvorefter uenigheder er løst i fællesskab. Inden da var Cohens kappa 0,87 for høringssvar og 0,84 for artikler, svarende til næsten fuld enighed (Cohen 1960; Landis & Koch 1977). Inter-koder-reliabiliteten er dermed høj og giver tiltro til, at vurderingen er konsistent og kan gentages af andre.
 
-**Tabel 3:** Dimensioner og skalaer for lokal modstand
-
-| **Dimension**                | **1** | **2** | **3** | **4**   | **5** |
-|------------------------------|-------|-------|-------|---------|-------|
-| Negative høringssvar         | 0–10  | 11–20 | 21–30 | 31–40   | 41+   |
-| Underskrifter                | Ingen | 1–49  | 50–99 | 100–149 | 150+  |
-| Medlemmer af Facebookgrupper | Ingen | 1–49  | 50–99 | 100–149 | 150+  |
-| Unikke negative artikler     | 0–10  | 11–20 | 21–30 | 31–40   | 41+   |
-
-Naboer (X1) operationaliseres som adresser inden for 500 m af projektområdets grænse. Afgrænsningen er inspireret af Varde Kommunes definition af nærområdet ved storskalaanlæg (Varde Kommune 2026a). Som robusthedstest opgøres også adresser inden for 1 km. Der er indledende støtte til H1, hvis casen med færrest naboer har lavest modstand.
+Naboer (X1) operationaliseres som adresser inden for 500 m af projektområdets grænse. Afgrænsningen er fastlagt ud fra Varde Kommunes definition af nærområdet ved storskalaanlæg (Varde Kommune 2026a). Som robusthedstest opgøres også adresser inden for 1 km. Der er indledende støtte til H1, hvis casen med færrest naboer har lavest modstand.
 
 Størrelse (X2) operationaliseres ved areal, antal datahaller og bygningshøjde i ansøgningerne fra december 2025. Der er indledende støtte til H2, hvis det største projekt har mødt mest modstand.
 
 ### 3.3 Analysestrategi og process tracing
 
-Process tracing er en metode til at studere kausale mekanismer inden for en case, dvs. den proces, hvorigennem X frembringer Y, ved at lede efter de spor, mekanismen må efterlade (Beach & Pedersen 2019). Formålet er at styrke den kausale slutning fra MSSD’et, der kun viser samvariation. Fordi H1 og H2 virker gennem samme mekanisme, testes den overordnede eksternalitetsforklaring og ikke hypoteserne hver for sig.
+Analysen har to trin: MSSD’et undersøger, om X1 og X2 varierer i den forventede retning, og process tracingen, om samvariationen afspejler en kausal sammenhæng. Process tracing er en metode til at studere kausale mekanismer inden for en case, dvs. den proces, hvorigennem X frembringer Y, ved at lede efter de spor, mekanismen må efterlade (Beach & Pedersen 2019). Formålet er at styrke den kausale slutning, da MSSD’et kun viser samvariation.
 
-Process tracingen er en plausibility probe, dvs. en indledende undersøgelse af, om forklaringen er plausibel nok til at fortjene mere omfattende test (George & Bennett 2005: 75). Den kan ikke bevise forklaringen, men positive fund øger tiltroen til den. Sporene formuleres som observerbare implikationer (OI), der vurderes på sikkerhed, dvs. hvor nødvendigt sporet er, hvis forklaringen er sand, og unikhed, dvs. hvor usandsynligt det er, hvis forklaringen er forkert (Beach & Pedersen 2019: 172–193).
+Process tracingen er en plausibility probe, dvs. en indledende undersøgelse af, om forklaringen er plausibel nok til at fortjene mere omfattende test (George & Bennett 2005: 75). Den kan ikke bevise forklaringen, men positive fund øger tiltroen til den. Sporet formuleres som en observerbar implikation (OI), der vurderes på sikkerhed, dvs. hvor nødvendigt sporet er, hvis forklaringen er sand, og unikhed, dvs. hvor usandsynligt det er, hvis forklaringen er forkert (Beach & Pedersen 2019: 172–193).
 
-OI1 er, at negative eksternaliteter, dvs. gener som støj, lys og trafik, fremføres i over halvdelen af de negative høringssvar og artikler. Sikkerheden er høj, for har eksternaliteterne skabt modstanden, må borgerne forventes at begrunde den med dem. Unikheden er lav, da generne er relevante argumenter i en planproces og kan fremføres, selv om modstanden har andre årsager. OI1 er derfor en hoop-test, der kun styrker forklaringen lidt, hvis den bestås, men svækker den markant, hvis den fejler.
+OI’en er, at negative eksternaliteter, dvs. gener som støj, lys og trafik, fremføres i over halvdelen af de negative høringssvar og artikler og i en større andel i Tinghøj end i Lunde. Sikkerheden er høj, for har eksternaliteterne skabt variationen i modstanden, må borgerne begrunde modstanden med dem, og eksternaliteterne må fylde mest, hvor flest bærer de største gener. Ved Lunde bor der få naboer, så her må en større del af modstanderne forventes at have andre motiver. Unikheden er også høj, for var modstanden drevet af forhold, der ikke afhænger af naboer og størrelse, fx modvilje mod amerikanske techselskaber, ville generne næppe både dominere begrundelserne og fylde mest i Tinghøj.
 
-OI2 er, at negative eksternaliteter nævnes i en større andel af de negative høringssvar og artikler i Tinghøj end i Lunde, da flere her bærer større gener. Unikheden er høj, for var modstanden drevet af forhold, der ikke afhænger af naboer og størrelse, fx modvilje mod amerikanske techselskaber, burde generne fylde nogenlunde lige meget i begge cases. Sikkerheden er lav, da generne også kan drive modstanden i Lunde, så forskellen kun viser sig i antallet af modstandere. OI2 er derfor en smoking gun-test, der styrker forklaringen markant, hvis sporet findes, men ikke afkræfter den, hvis det mangler. Tabel 4 opsummerer OI’erne.
+OI’en er derfor en dobbelt afgørende test (doubly decisive), der bekræfter forklaringen, hvis den bestås, og afkræfter den, hvis den fejler. Sådanne test er sjældne, men kan opnås ved at kombinere flere test (Collier 2011: 827). Her kombineres et nødvendigt spor (generne dominerer begrundelserne) med et unikt spor (generne fylder mest i Tinghøj).
 
-**Tabel 4:** Observerbare implikationer
+Ifølge teorien er det altså forskellen i, hvor mange der oplever de negative eksternaliteter (H1), og hvor store de er (H2), der skaber variationen i modstanden. Begge virker gennem de samme gener og efterlader derfor de samme spor. Består forklaringen testen, styrker det tiltroen til, at eksternaliteterne har skabt variationen, men ikke til den ene hypotese frem for den anden. Tabel 4 opsummerer OI’en.
 
-|     | **Observerbar implikation**                                                                | **Hypotese** | **Sikkerhed / unikhed** | **Test**    |
-|-------|---------------------------------|-----------|--------------|---------|
-| OI1 | Negative eksternaliteter fremføres i over halvdelen af de negative høringssvar og artikler | H1 og H2     | Høj / lav               | Hoop        |
-| OI2 | En større andel nævner negative eksternaliteter i Tinghøj end i Lunde                      | H1 og H2     | Lav / høj               | Smoking gun |
+**Tabel 4:** Observerbar implikation
+
+|  | **Observerbar implikation** | **Hypotese** | **Sikkerhed / unikhed** | **Test** |
+|---|---|---|---|---|
+| OI | Negative eksternaliteter fremføres i over halvdelen af de negative høringssvar og artikler og i en større andel i Tinghøj end i Lunde | H1 og H2 | Høj / høj | Dobbelt afgørende |
 
 Negative eksternaliteter kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab efter en lukket kodebog, der er udviklet ud fra en indledende åben kodning (bilag 2). Alle negative høringssvar inkl. vedhæftede bilag og artikler er kodet af én koder (AI), og høringssvarene er kodet to gange med samme resultat. Med én koder kan inter-koder-reliabiliteten ikke beregnes, men grænsetilfælde er afgjort efter faste regler (bilag 2).
-
-## 
-
-## 
 
 ## 4. Analyse
 
@@ -122,13 +115,13 @@ Negative eksternaliteter kodes ved omtale af støj, lys, trafik, udsyn fra egen 
 
 **Tabel 5:** Lokal modstand (placering på dimensionen 1–5)
 
-| **Dimension**                | **Tinghøj**  | **Lunde**   |
-|------------------------------|--------------|-------------|
-| Negative høringssvar         | 50 (5)       | 36 (4)      |
-| Underskrifter                | 216 (5)      | 0 (1)       |
-| Medlemmer af Facebookgrupper | 364 (5)      | 0 (1)       |
-| Unikke negative artikler     | 50 (5)       | 28 (3)      |
-| **Samlet score**             | **20 – høj** | **9 – lav** |
+| **Dimension** | **Tinghøj** | **Lunde** |
+|---|---|---|
+| Negative høringssvar | 50 (5) | 36 (4) |
+| Underskrifter | 216 (5) | 0 (1) |
+| Medlemmer af Facebookgrupper | 364 (5) | 0 (1) |
+| Unikke negative artikler | 50 (5) | 28 (3) |
+| Samlet score | 20 – høj | 9 – lav |
 
 *Kilde:* Idéhøringerne (Varde Kommune 2026b; 2026c), Facebook (3.12.2026) og Retriever.
 
@@ -146,10 +139,10 @@ Figur 1 og tabel 6 viser adresserne inden for 500 m og 1 km af de to projektomr�
 
 **Tabel 6:** Adresser omkring datacenterprojekterne
 
-|                 | **Tinghøj** | **Lunde** |
-|-----------------|-------------|-----------|
-| Inden for 500 m | 130         | 13        |
-| Inden for 1 km  | 150         | 32        |
+|  | **Tinghøj** | **Lunde** |
+|---|---|---|
+| Inden for 500 m | 130 | 13 |
+| Inden for 1 km | 150 | 32 |
 
 *Kilde:* Danmarks Adresseregister via OpenStreetMap (OpenStreetMap-bidragydere 2026).
 
@@ -157,111 +150,62 @@ Inden for 500 m har Tinghøj ti gange så mange adresser som Lunde. Resultatet e
 
 ### 4.3 Størrelse (X2)
 
+Tabel 7 viser anlæggenes areal, antal datahaller og højde.
+
 **Tabel 7:** Datacentrenes størrelse ved ansøgningen
 
-|                                                    | **Tinghøj**    | **Lunde**      |
-|------------------------------------|------------------|------------------|
-| Areal                                              | 151,4 ha       | 78,6 ha        |
-| Datahaller                                         | 6              | 4              |
+|  | **Tinghøj** | **Lunde** |
+|---|---|---|
+| Areal | 151,4 ha | 78,6 ha |
+| Datahaller | 6 | 4 |
 | Højde (bygning / inkl. tekniske anlæg / skorstene) | 20 / 30 / 40 m | 20 / 30 / 40 m |
 
 *Kilde:* Microsoft (2025a; 2025b).
 
-Tabel 7 viser, at Tinghøj er næsten dobbelt så stort som Lunde og har seks datahaller mod Lundes fire. Højden er derimod ens, så størrelsesforskellen ligger i areal og antal haller. Det største projekt har dermed mødt mest modstand, hvilket giver indledende støtte til H2.
+Tinghøj er næsten dobbelt så stort som Lunde og har seks datahaller mod Lundes fire. Højden er derimod ens, så størrelsesforskellen ligger i areal og antal haller. Det største projekt har dermed mødt mest modstand, hvilket giver indledende støtte til H2.
 
 ### 4.4 Process tracing
 
-Process tracingen tester med OI1 og OI2 den overordnede eksternalitetsforklaring, dvs. om samvariationen i afsnit 4.2 og 4.3 afspejler en reel påvirkning gennem negative eksternaliteter.
+Process tracingen tester den overordnede eksternalitetsforklaring, dvs. om samvariationen i afsnit 4.2 og 4.3 afspejler en reel påvirkning gennem negative eksternaliteter.
 
-#### OI1 (hoop-test): Negative eksternaliteter i over halvdelen af de negative høringssvar og artikler
+#### Første del: Negative eksternaliteter i over halvdelen af de negative høringssvar og artikler
 
 **Tabel 8:** Negative høringssvar og artikler, der nævner negative eksternaliteter
 
-<table>
-<colgroup>
-<col style="width: 37%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-<col style="width: 20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th><strong>Tinghøj</strong></th>
-<th><strong>Lunde</strong></th>
-<th><strong>Samlet</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Negative høringssvar</td>
-<td>50</td>
-<td>36</td>
-<td>86</td>
-</tr>
-<tr class="even">
-<td><blockquote>
-<p>Heraf med negative eksternaliteter</p>
-</blockquote></td>
-<td>47</td>
-<td>25</td>
-<td>72</td>
-</tr>
-<tr class="odd">
-<td><blockquote>
-<p>Andel</p>
-</blockquote></td>
-<td>94 %</td>
-<td>69 %</td>
-<td>84 %</td>
-</tr>
-<tr class="even">
-<td>Negative artikler</td>
-<td>50</td>
-<td>28</td>
-<td>59</td>
-</tr>
-<tr class="odd">
-<td><blockquote>
-<p>Heraf med negative eksternaliteter</p>
-</blockquote></td>
-<td>25</td>
-<td>16</td>
-<td>32</td>
-</tr>
-<tr class="even">
-<td><blockquote>
-<p>Andel</p>
-</blockquote></td>
-<td>50 %</td>
-<td>57 %</td>
-<td>54 %</td>
-</tr>
-</tbody>
-</table>
+|  | **Tinghøj** | **Lunde** | **Samlet** |
+|---|---|---|---|
+| Negative høringssvar | 50 | 36 | 86 |
+| Heraf med negative eksternaliteter | 47 | 25 | 72 |
+| Andel | 94 % | 69 % | 84 % |
+| Negative artikler | 50 | 28 | 59 |
+| Heraf med negative eksternaliteter | 25 | 16 | 32 |
+| Andel | 50 % | 57 % | 54 % |
 
 *Kilde:* Idéhøringerne (Varde Kommune 2026b; 2026c) og Retriever. Note: 19 artikler omhandler begge projekter og tælles i begge cases, men kun én gang i “Samlet”.
 
-Tabel 8 viser, at 84 % af de negative høringssvar og 54 % af de negative artikler nævner negative eksternaliteter, i alt 104 af 145 (72 %). Hoop-testen er dermed bestået. Et høringssvar fra Tinghøj fremhæver fx, at “der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning” (idéhøring Tinghøj, ID 46), og en nabo i Lunde skriver, at “Ejendommene bliver usælgelige på grund af trafik, støj, lys og udsigt til kæmpe bygninger” (idéhøring Lunde, ID 37).
+Tabel 8 viser, at 84 % af de negative høringssvar og 54 % af de negative artikler nævner negative eksternaliteter, i alt 104 af 145 (72 %), så første del er opfyldt. Et høringssvar fra Tinghøj fremhæver fx, at “der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning” (idéhøring Tinghøj, ID 46), og en nabo i Lunde skriver, at “Ejendommene bliver usælgelige på grund af trafik, støj, lys og udsigt til kæmpe bygninger” (idéhøring Lunde, ID 37).
 
-#### OI2 (smoking gun-test): En større andel nævner negative eksternaliteter i Tinghøj end i Lunde
+#### Anden del: En større andel nævner negative eksternaliteter i Tinghøj end i Lunde
 
-OI2 sammenligner casene. I Tinghøj nævner 72 % af de negative høringssvar og artikler negative eksternaliteter mod 64 % i Lunde, så smoking gun-testen er bestået. Forskellen skyldes høringssvarene (94 mod 69 %), der er borgernes egne begrundelser, mens artiklerne, der formidles af journalister, viser det modsatte (50 mod 57 %).
+I Tinghøj nævner 72 % af de negative høringssvar og artikler negative eksternaliteter mod 64 % i Lunde, så også anden del er opfyldt. Forskellen skyldes høringssvarene (94 mod 69 %), der er borgernes egne begrundelser, mens artiklerne, der formidles af journalister, viser det modsatte (50 mod 57 %).
 
 #### Samlet
 
-Tabel 9 opsummerer resultaterne af process tracingen.
+Tabel 9 opsummerer resultatet af process tracingen.
 
-**Tabel 9:** Resultater af de observerbare implikationer
+**Tabel 9:** Resultat af den observerbare implikation
 
-|     | **Test**    | **Resultat**                                      | **Vurdering** |
-|-------|---------|---------------------------------------|------------------|
-| OI1 | Hoop        | 104 af 145 (72 %) nævner negative eksternaliteter | Bestået       |
-| OI2 | Smoking gun | Tinghøj 72 % mod Lunde 64 %                       | Bestået       |
+|  | **Krav** | **Resultat** | **Vurdering** |
+|---|---|---|---|
+| Første del | Over halvdelen nævner negative eksternaliteter | 104 af 145 (72 %) | Opfyldt |
+| Anden del | Større andel i Tinghøj end i Lunde | 72 % mod 64 % | Opfyldt |
+| Samlet | Dobbelt afgørende test | Begge dele opfyldt | Bestået |
 
-Eksternalitetsforklaringen har dermed bestået både en hoop-test og en smoking gun-test, hvilket øger tiltroen til, at samvariationen ikke blot er et sammenfald. Da sporet er det samme under begge hypoteser, kan process tracingen dog ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
+Eksternalitetsforklaringen har dermed bestået en dobbelt afgørende test, hvilket styrker tiltroen til, at samvariationen afspejler en reel påvirkning. Bekræftelsen er dog ikke endelig, da forskellen mellem casene er moderat og kun ses i høringssvarene. Process tracingen kan heller ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen, da sporet er det samme under begge hypoteser.
 
 ## 5. Diskussion
+
+Diskussionen vurderer først, om fundene holder metodisk (5.1), derefter deres bredere relevans (5.2) og til sidst andre metodiske greb (5.3).
 
 ### 5.1 Metodisk diskussion
 
@@ -269,9 +213,9 @@ Opgavens største styrke er designet. Tinghøj og Lunde ligner ikke blot hinande
 
 Målingsvaliditeten kan også diskuteres. Målingen af Y styrkes af, at den bygger på litteraturen om modstand mod vedvarende energi (Borch et al. 2023; Stokes et al. 2023) og indfanger både formelle og uformelle kanaler. Resultatet er desuden robust, da Tinghøj ligger højest på alle fire dimensioner, så rangordningen ikke afhænger af, hvordan dimensionerne vægtes. Afgrænsningen af naboer er inspireret af Varde Kommunes egen afgrænsning af nærområdet, og robusthedstesten ved 1 km giver samme mønster. Størrelsen er målt på både areal, antal datahaller og højde og hviler dermed ikke på ét enkelt mål. Målingerne af Y, X1 og X2 vurderes derfor at være valide.
 
-Process tracingen styrker desuden tiltroen til en reel påvirkning, da eksternalitetsforklaringen både har overlevet en hoop-test, der kunne have afkræftet den, og bestået en smoking gun-test. Forskellen i OI2 er dog moderat og drives af høringssvarene, så bekræftelsen er ikke afgørende. Som plausibility probe viser undersøgelsen, at forklaringen er plausibel og fortjener mere omfattende test, mens ingen af hypoteserne kan afvises.
+Process tracingen styrker desuden tiltroen til en reel påvirkning, da eksternalitetsforklaringen har bestået en dobbelt afgørende test, som den også kunne have fejlet. Forskellen mellem casene er dog moderat og drives af høringssvarene, så bekræftelsen er ikke endelig. Som plausibility probe viser undersøgelsen, at forklaringen er plausibel og fortjener mere omfattende test, mens ingen af hypoteserne kan afvises.
 
-Efter måleperioden meddelte forligspartierne i december 2026, at de og Microsoft er enige om at droppe planlægningen ved Tinghøj “særligt af hensyn til den nærmeste boligbebyggelse”, mens den fortsætter i Lunde (GoVarde 2026). Erklæringen forklarer beslutningen og ikke modstanden, men kan læses som beslutningstagernes vurdering af, hvad modstanden handlede om. Den peger på de eksternaliteter, process tracingen fandt, men skiller ikke hypoteserne ad.
+Udviklingen efter måleperioden understøtter desuden analysen. Forligspartierne meddelte i december 2026, at de og Microsoft er enige om at droppe planlægningen ved Tinghøj “særligt af hensyn til den nærmeste boligbebyggelse”, mens den fortsætter i Lunde (GoVarde 2026). Erklæringen forklarer beslutningen og ikke modstanden, men kan læses som beslutningstagernes vurdering af, hvad modstanden handlede om. Den peger på de eksternaliteter, process tracingen fandt, men skiller ikke hypoteserne ad.
 
 ### 5.2 Bredere relevans
 
@@ -279,10 +223,10 @@ Konklusionerne bygger på to cases, og det må derfor diskuteres, hvor langt de 
 
 **Tabel 10:** Forklarende typologi
 
-|                  | **Mindre anlæg**             | **Stort anlæg**              |
-|-------------------|---------------------------|---------------------------|
-| **Mange naboer** | Middel modstand (ingen case) | Høj modstand (Tinghøj)       |
-| **Få naboer**    | Lav modstand (Lunde)         | Middel modstand (ingen case) |
+|  | **Mindre anlæg** | **Stort anlæg** |
+|---|---|---|
+| Mange naboer | Middel modstand (ingen case) | Høj modstand (Tinghøj) |
+| Få naboer | Lav modstand (Lunde) | Middel modstand (ingen case) |
 
 *Note:* Udfaldet i de tomme celler er en teoretisk forventning, hvis både H1 og H2 holder.
 
@@ -296,7 +240,7 @@ Hvilke andre metodiske greb der er relevante, afhænger af formålet. Er formål
 
 ## 6. Konklusion
 
-Opgaven har undersøgt, hvorfor Tinghøj mødte høj og Lunde lav lokal modstand. Da kommune, bygherre, tidsforløb og kompensation er de samme, og lokalsamfundene er sammenlignelige, står antallet af naboer og størrelsen tilbage som forklaringer. Tinghøj har ti gange så mange adresser inden for 500 m og er næsten dobbelt så stort, så begge hypoteser får indledende støtte. Process tracingen viser, at eksternalitetsforklaringen består både en hoop-test og en smoking gun-test, hvilket sandsynliggør, at samvariationen afspejler en reel påvirkning. Da begge hypoteser virker gennem de samme gener, kan opgaven dog ikke afgøre, hvilken faktor der vejer tungest. Forskellen kan derfor forklares med, at Tinghøj både har flere naboer og et større anlæg, mens fremtidig forskning må undersøge, om én af faktorerne alene kan skabe variation i lokal modstand.
+Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde, hvor Tinghøj mødte høj modstand og Lunde lav. Da kommune, bygherre, tidsforløb og kompensation er de samme, og lokalsamfundene er sammenlignelige, står antallet af naboer og størrelsen tilbage som forklaringer. Tinghøj har ti gange så mange adresser inden for 500 m og er næsten dobbelt så stort, så begge hypoteser får indledende støtte. Process tracingen viser, at eksternalitetsforklaringen består en dobbelt afgørende test, hvilket sandsynliggør, at samvariationen afspejler en reel påvirkning. Da begge hypoteser virker gennem de samme gener, kan opgaven dog ikke afgøre, hvilken faktor der vejer tungest. Forskellen kan derfor forklares med, at Tinghøj både har flere naboer og et større anlæg, mens fremtidig forskning må undersøge, om én af faktorerne alene kan skabe variation i lokal modstand.
 
 ## Litteraturliste
 
@@ -313,6 +257,8 @@ Borch, K., Munk, A. K. & Dahlgaard, V. (2020). Mapping wind-power controversies 
 Bugge, C. B. (2026). Amerikanske tech-firmaer står bag mere end hvert fjerde private datacenter i Danmark. Altinget, 6. marts. https://www.altinget.dk/forsyning/artikel/amerikanske-tech-firmaer-staar-bag-mere-end-hvert-fjerde-private-datacenter-i-danmark
 
 Cohen, J. (1960). A coefficient of agreement for nominal scales. Educational and Psychological Measurement, 20(1), 37–46.
+
+Collier, D. (2011). Understanding process tracing. PS: Political Science & Politics, 44(4), 823–830. https://doi.org/10.1017/S1049096511001429
 
 Danmarks Statistik (2025). Hver femte ældre arbejder ugentligt frivilligt. Nyt fra Danmarks Statistik, nr. 337, 1. december. https://www.dst.dk/da/Statistik/nyheder-analyser-publ/nyt/NytHtml?cid=51842
 
