@@ -95,19 +95,19 @@ Analysen har to trin: MSSD’et undersøger, om X1 og X2 varierer i den forvente
 
 Process tracingen er en plausibility probe, dvs. en indledende undersøgelse af, om forklaringen er plausibel nok til at fortjene mere omfattende test (George & Bennett 2005: 75). Sporene formuleres som observerbare implikationer (OI), der vurderes på sikkerhed, dvs. hvor nødvendigt sporet er, hvis forklaringen er sand, og unikhed, dvs. hvor usandsynligt det er, hvis forklaringen er forkert (Beach & Pedersen 2019: 172–193). Da en enkelt test sjældent har både høj sikkerhed og høj unikhed, kombineres en hoop-test og en smoking gun-test (Collier 2011: 827). Sporene søges i de negative høringssvar, da borgerne her frit kan fremføre deres egne vurderinger, mens artikler formidles af journalister.
 
-OI1 er, at negative eksternaliteter, dvs. gener som støj, lys og trafik, fremføres i over halvdelen af de negative høringssvar i Tinghøj. OI1 testes i Tinghøj, hvor X1, X2 og Y er høje, så mekanismen må kunne ses der. Sikkerheden er høj, for har generne drevet modstanden, må borgerne begrunde den med dem. Unikheden er lav, da generne er relevante argumenter i en planproces, uanset hvad der driver modstanden. OI1 er derfor en hoop-test.
+OI1 er, at negative eksternaliteter fremføres i over halvdelen af de negative høringssvar i Tinghøj. Et svar fremfører negative eksternaliteter, når det nævner gener som støj, lys, trafik, udsyn fra egen ejendom eller værditab. OI1 testes i Tinghøj, hvor X1, X2 og Y er høje, så mekanismen må kunne ses der. Sikkerheden er høj, for har generne drevet modstanden, må borgerne begrunde den med dem. Unikheden er lav, da generne er relevante argumenter i en planproces, uanset hvad der driver modstanden. OI1 er derfor en hoop-test.
 
-OI2 er, at krav om omplacering af hensyn til de negative eksternaliteter, dvs. begrundet med naboerne eller størrelsen, fylder langt mere i de negative høringssvar i Tinghøj end i Lunde. Borgere med koncentrerede omkostninger har et stærkt incitament til at mobilisere (Wilson 1995: 331–336), og det mest direkte middel er at få anlægget flyttet væk fra dem. Sikkerheden er middel, da borgerne med gener ikke nødvendigvis ræsonnerer sig frem til en omplacering, men lige så vel kan kræve projektet stoppet. Unikheden er høj, for et krav om omplacering accepterer projektet et andet sted og viser, at problemet er placeringen. Modstand mod datacentre generelt eller udenlandske techvirksomheder giver nemlig ingen grund til omplacering, og begrundelsen med naboerne eller størrelsen udelukker planhensyn som landzone og naturværdier. OI2 er dermed unik for eksternalitetsforklaringen og en smoking gun-test. Tilsammen udgør OI1 og OI2 en dobbelt afgørende test: OI1 skal bestås, for at forklaringen overlever, og OI2 er usandsynlig, hvis forklaringen er forkert.
+OI2 er, at krav om omplacering af hensyn til de negative eksternaliteter fylder langt mere i de negative høringssvar i Tinghøj end i Lunde. Et svar kodes som et sådant krav, når det kræver eller foreslår datacentret placeret et andet sted og i samme afsnit begrunder det med naboerne, fx nærheden til boliger, eller med størrelsen, fx højde eller areal. Det er de to kilder til eksternaliteterne, som X1 og X2 måler: hvor mange der rammes, og hvor store generne er. Borgere med koncentrerede omkostninger har et stærkt incitament til at mobilisere (Wilson 1995: 331–336), og det mest direkte middel er at få anlægget flyttet væk fra dem. Sikkerheden er middel, da borgerne med gener ikke nødvendigvis ræsonnerer sig frem til en omplacering, men lige så vel kan kræve projektet stoppet. Unikheden er høj, for et krav om omplacering accepterer projektet et andet sted og viser, at problemet er placeringen. Modstand mod datacentre generelt eller udenlandske techvirksomheder giver nemlig ingen grund til omplacering, og krav, der kun begrundes med planhensyn som landzone eller naturværdier, tælles ikke med. OI2 er dermed en smoking gun-test. Tilsammen udgør OI1 og OI2 en dobbelt afgørende test: OI1 skal bestås, for at forklaringen overlever, og OI2 er usandsynlig, hvis forklaringen er forkert.
 
 **Tabel 4:** Observerbare implikationer
 
 |  | **Observerbar implikation** | **Sikkerhed / unikhed** | **Test** |
 |---|---|---|---|
 | OI1 | Negative eksternaliteter fremføres i over halvdelen af de negative høringssvar i Tinghøj | Høj / lav | Hoop |
-| OI2 | Krav om omplacering af hensyn til naboer eller størrelse fylder langt mere i Tinghøj end i Lunde | Middel / høj | Smoking gun |
+| OI2 | Krav om omplacering af hensyn til negative eksternaliteter fylder langt mere i Tinghøj end i Lunde | Middel / høj | Smoking gun |
 | Samlet | OI1 og OI2 tilsammen | Høj / høj | Dobbelt afgørende |
 
-Negative eksternaliteter kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab. Krav om omplacering kodes, når et høringssvar kræver eller foreslår en anden placering og i samme afsnit begrunder det med naboerne eller størrelsen. Kodningen følger en lukket kodebog, der er udviklet ud fra en indledende åben kodning (bilag 2). Begge dele er kodet af én koder (AI), så inter-koder-reliabiliteten kan ikke beregnes, men grænsetilfælde er afgjort efter faste regler (bilag 2).
+Kodningen følger en lukket kodebog, der er udviklet ud fra en indledende åben kodning, og grænsetilfælde er afgjort efter faste regler (bilag 2). Den er foretaget af én koder (AI), så inter-koder-reliabiliteten kan ikke beregnes.
 
 ## 4. Analyse
 
@@ -166,13 +166,13 @@ Tinghøj er næsten dobbelt så stort som Lunde og har seks datahaller mod Lunde
 
 ### 4.4 Process tracing
 
-Process tracingen tester med OI1 og OI2 den overordnede eksternalitetsforklaring, dvs. om samvariationen i afsnit 4.2 og 4.3 afspejler en reel påvirkning gennem negative eksternaliteter.
+Process tracingen tester, om samvariationen i afsnit 4.2 og 4.3 afspejler en påvirkning gennem negative eksternaliteter.
 
 #### OI1 (hoop-test): Negative eksternaliteter i over halvdelen af de negative høringssvar i Tinghøj
 
 47 af de 50 negative høringssvar i Tinghøj (94 %) nævner negative eksternaliteter, så hoop-testen er bestået. Et høringssvar fremhæver fx, at “der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning” (idéhøring Tinghøj, ID 46).
 
-#### OI2 (smoking gun-test): Krav om omplacering af hensyn til naboer eller størrelse fylder langt mere i Tinghøj end i Lunde
+#### OI2 (smoking gun-test): Krav om omplacering af hensyn til negative eksternaliteter fylder langt mere i Tinghøj end i Lunde
 
 22 af Tinghøjs 50 negative høringssvar (44 %) kræver datacentret omplaceret af hensyn til naboerne eller størrelsen mod 1 af Lundes 36 (3 %), så smoking gun-testen er bestået. Et svar spørger fx: “Hvorfor overvejes det overhovedet at placere så stort et byggeri op og ned ad en landsby? Burde denne type byggeri ikke ligge i et dedikeret industriområde?” (idéhøring Tinghøj, ID 37). Kravene forklarer desuden hele forskellen i antallet af negative høringssvar, for uden dem har Tinghøj 28 og Lunde 35. Skyldtes forskellen blot en bedre organiseret modstand, burde Tinghøj også have flere af de øvrige svar. Forskellen holder også, når alle krav om omplacering tælles med (58 mod 11 %).
 
