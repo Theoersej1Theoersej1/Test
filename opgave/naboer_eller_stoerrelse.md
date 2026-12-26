@@ -8,7 +8,7 @@ To datacenterprojekter i Varde Kommune er oplagte at undersøge. Den 11. decembe
 
 > *Hvad kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde?*
 
-Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb og ikke en gennemsnitlig effekt (Beach & Pedersen 2016: 1–9). Opgaven opstiller først to hypoteser om antallet af naboer og datacentrets størrelse. Et most similar systems design (MSSD) viser derefter, om forklaringerne samvarierer med modstanden, mens process tracing undersøger, om den mekanisme, der forbinder dem med modstanden, kan spores i casene, da samvariation ikke i sig selv viser en påvirkning. Diskussionen vurderer fundenes holdbarhed og samler dem i en forklarende typologi.
+Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb og ikke en gennemsnitlig effekt (Beach & Pedersen 2016: 1–9). Med udgangspunkt i rational choice opstilles to hypoteser om, hvordan antallet af naboer og datacentrets størrelse påvirker modstanden. Analysen kortlægger først modstanden og undersøger derefter i et most similar systems design (MSSD), om casenes placering på de uafhængige variable stemmer med deres placering på den afhængige variabel. En sådan samvariation viser dog ikke, at forklaringerne har påvirket modstanden, og da begge varierer i samme retning, kan den heller ikke skille dem ad. Derfor suppleres sammenligningen med process tracing, der undersøger processen inden for casene. Ifølge teorien virker begge forklaringer gennem negative eksternaliteter som støj, lys og trafik. Har de drevet modstanden, må borgerne forventes at begrunde den med netop dem. Findes dette spor i høringssvar og artikler, og fylder det mest i Tinghøj, styrker det tiltroen til, at samvariationen afspejler en reel påvirkning. Diskussionen vurderer fundenes holdbarhed og samler dem i en forklarende typologi.
 
 ## 2. Teori
 
@@ -64,7 +64,7 @@ Endelig har projekterne haft samme tidsforløb, da ansøgningerne blev indsendt 
 | Areal (X2)                  | 151 ha          | 79 ha           |
 | Lokal modstand (Y)          | Høj             | Lav             |
 
-Designet holder dermed kontrolvariablene konstante, og tilbage står variationen i antallet af naboer (X1) og anlæggets størrelse (X2). Samvariation viser dog ikke i sig selv kausalitet, og når X1 og X2 varierer i samme retning som udfaldet, kan sammenligningen heller ikke afgøre, om det er den ene, den anden eller de to i samspil, der skaber forskellen (Andersen & Skaaning 2025). Designet suppleres derfor med process tracing (afsnit 3.3), og fundene samles i en forklarende typologi i diskussionen.
+Designet holder dermed kontrolvariablene konstante, og tilbage står variationen i antallet af naboer (X1) og anlæggets størrelse (X2). Da X1 og X2 varierer i samme retning som udfaldet, kan sammenligningen dog ikke afgøre, om det er den ene, den anden eller de to i samspil, der skaber forskellen (Andersen & Skaaning 2025). Designet suppleres derfor med process tracing.
 
 ### 3.2 Operationalisering og data
 
@@ -95,7 +95,7 @@ Størrelse (X2) operationaliseres ved areal, antal datahaller og bygningshøjde 
 
 ### 3.3 Analysestrategi og process tracing
 
-Analysen har to trin: MSSD’et undersøger, om X1 og X2 varierer i den forventede retning, og process tracingen, om samvariationen afspejler en kausal sammenhæng. Process tracing er en metode til at studere kausale mekanismer inden for en case, dvs. den proces, hvorigennem X frembringer Y, ved at lede efter de spor, mekanismen må efterlade (Beach & Pedersen 2019). Formålet er at styrke den kausale slutning, da MSSD’et kun viser samvariation. Fordi H1 og H2 virker gennem samme mekanisme, testes den overordnede eksternalitetsforklaring og ikke hypoteserne hver for sig.
+Process tracing er en metode til at studere kausale mekanismer inden for en case, dvs. den proces, hvorigennem X frembringer Y, ved at lede efter de spor, mekanismen må efterlade (Beach & Pedersen 2019). Formålet er at styrke den kausale slutning fra MSSD’et, der kun viser samvariation. Fordi H1 og H2 virker gennem samme mekanisme, testes den overordnede eksternalitetsforklaring og ikke hypoteserne hver for sig.
 
 Process tracingen er en plausibility probe, dvs. en indledende undersøgelse af, om forklaringen er plausibel nok til at fortjene mere omfattende test (George & Bennett 2005: 75). Den kan ikke bevise forklaringen, men positive fund øger tiltroen til den. Sporene formuleres som observerbare implikationer (OI), der vurderes på sikkerhed, dvs. hvor nødvendigt sporet er, hvis forklaringen er sand, og unikhed, dvs. hvor usandsynligt det er, hvis forklaringen er forkert (Beach & Pedersen 2019: 172–193).
 
@@ -157,8 +157,6 @@ Inden for 500 m har Tinghøj ti gange så mange adresser som Lunde. Resultatet e
 
 ### 4.3 Størrelse (X2)
 
-Tabel 7 viser anlæggenes areal, antal datahaller og højde.
-
 **Tabel 7:** Datacentrenes størrelse ved ansøgningen
 
 |                                                    | **Tinghøj**    | **Lunde**      |
@@ -169,7 +167,7 @@ Tabel 7 viser anlæggenes areal, antal datahaller og højde.
 
 *Kilde:* Microsoft (2025a; 2025b).
 
-Tinghøj er næsten dobbelt så stort som Lunde og har seks datahaller mod Lundes fire. Højden er derimod ens, så størrelsesforskellen ligger i areal og antal haller. Det største projekt har dermed mødt mest modstand, hvilket giver indledende støtte til H2.
+Tabel 7 viser, at Tinghøj er næsten dobbelt så stort som Lunde og har seks datahaller mod Lundes fire. Højden er derimod ens, så størrelsesforskellen ligger i areal og antal haller. Det største projekt har dermed mødt mest modstand, hvilket giver indledende støtte til H2.
 
 ### 4.4 Process tracing
 
@@ -265,8 +263,6 @@ Eksternalitetsforklaringen har dermed bestået både en hoop-test og en smoking 
 
 ## 5. Diskussion
 
-Diskussionen vurderer først, om fundene holder metodisk (5.1), derefter deres bredere relevans (5.2) og til sidst andre metodiske greb (5.3).
-
 ### 5.1 Metodisk diskussion
 
 Opgavens største styrke er designet. Tinghøj og Lunde ligner ikke blot hinanden, men deler kommune, bygherre, tidsforløb, høringer og kompensationsordning. Den grad af kontrol opnås sjældent i observationelle studier og styrker den interne validitet, dvs. tiltroen til, at forskellen i modstand skyldes de forhold, der varierer: antallet af naboer og størrelsen. Man kan indvende, at lokalsamfundene kan adskille sig på ressourcer og netværk, der påvirker evnen til at mobilisere (McCarthy & Zald 1977), men tabel 1 viste, at forskellene er begrænsede.
@@ -275,7 +271,7 @@ Målingsvaliditeten kan også diskuteres. Målingen af Y styrkes af, at den bygg
 
 Process tracingen styrker desuden tiltroen til en reel påvirkning, da eksternalitetsforklaringen både har overlevet en hoop-test, der kunne have afkræftet den, og bestået en smoking gun-test. Forskellen i OI2 er dog moderat og drives af høringssvarene, så bekræftelsen er ikke afgørende. Som plausibility probe viser undersøgelsen, at forklaringen er plausibel og fortjener mere omfattende test, mens ingen af hypoteserne kan afvises.
 
-Udviklingen efter måleperioden understøtter desuden analysen. Forligspartierne meddelte i december 2026, at de og Microsoft er enige om at droppe planlægningen ved Tinghøj “særligt af hensyn til den nærmeste boligbebyggelse”, mens den fortsætter i Lunde (GoVarde 2026). Erklæringen forklarer beslutningen og ikke modstanden, men kan læses som beslutningstagernes vurdering af, hvad modstanden handlede om. Den peger på de eksternaliteter, process tracingen fandt, men skiller ikke hypoteserne ad.
+Efter måleperioden meddelte forligspartierne i december 2026, at de og Microsoft er enige om at droppe planlægningen ved Tinghøj “særligt af hensyn til den nærmeste boligbebyggelse”, mens den fortsætter i Lunde (GoVarde 2026). Erklæringen forklarer beslutningen og ikke modstanden, men kan læses som beslutningstagernes vurdering af, hvad modstanden handlede om. Den peger på de eksternaliteter, process tracingen fandt, men skiller ikke hypoteserne ad.
 
 ### 5.2 Bredere relevans
 
@@ -300,7 +296,7 @@ Hvilke andre metodiske greb der er relevante, afhænger af formålet. Er formål
 
 ## 6. Konklusion
 
-Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde, hvor Tinghøj mødte høj modstand og Lunde lav. Da kommune, bygherre, tidsforløb og kompensation er de samme, og lokalsamfundene er sammenlignelige, står antallet af naboer og størrelsen tilbage som forklaringer. Tinghøj har ti gange så mange adresser inden for 500 m og er næsten dobbelt så stort, så begge hypoteser får indledende støtte. Process tracingen viser, at eksternalitetsforklaringen består både en hoop-test og en smoking gun-test, hvilket sandsynliggør, at samvariationen afspejler en reel påvirkning. Da begge hypoteser virker gennem de samme gener, kan opgaven dog ikke afgøre, hvilken faktor der vejer tungest. Forskellen kan derfor forklares med, at Tinghøj både har flere naboer og et større anlæg, mens fremtidig forskning må undersøge, om én af faktorerne alene kan skabe variation i lokal modstand.
+Opgaven har undersøgt, hvorfor Tinghøj mødte høj og Lunde lav lokal modstand. Da kommune, bygherre, tidsforløb og kompensation er de samme, og lokalsamfundene er sammenlignelige, står antallet af naboer og størrelsen tilbage som forklaringer. Tinghøj har ti gange så mange adresser inden for 500 m og er næsten dobbelt så stort, så begge hypoteser får indledende støtte. Process tracingen viser, at eksternalitetsforklaringen består både en hoop-test og en smoking gun-test, hvilket sandsynliggør, at samvariationen afspejler en reel påvirkning. Da begge hypoteser virker gennem de samme gener, kan opgaven dog ikke afgøre, hvilken faktor der vejer tungest. Forskellen kan derfor forklares med, at Tinghøj både har flere naboer og et større anlæg, mens fremtidig forskning må undersøge, om én af faktorerne alene kan skabe variation i lokal modstand.
 
 ## Litteraturliste
 
