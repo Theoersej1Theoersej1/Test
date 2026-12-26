@@ -8,7 +8,7 @@ To datacenterprojekter i Varde Kommune er oplagte at undersøge. Den 11. decembe
 
 > *Hvad kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde?*
 
-Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb og ikke en gennemsnitlig effekt (Beach & Pedersen 2016: 1–9). Opgaven opstiller to hypoteser om naboer og størrelse og tester dem i et most similar systems design (MSSD). Da et MSSD kun viser samvariation, suppleres det med process tracing, der undersøger, om borgerne begrunder modstanden med de negative eksternaliteter, som begge hypoteser virker igennem. Findes det spor, styrker det tiltroen til en reel påvirkning. Diskussionen vurderer fundenes holdbarhed og samler dem i en forklarende typologi.
+Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb og ikke en gennemsnitlig effekt (Beach & Pedersen 2016: 1–9). Med udgangspunkt i rational choice opstilles to hypoteser om, hvordan antallet af naboer og datacentrets størrelse påvirker modstanden. Efter en kortlægning af modstanden undersøger et most similar systems design (MSSD), om naboer og størrelse samvarierer med den som forventet. Da samvariation ikke i sig selv viser en påvirkning, suppleres sammenligningen med process tracing inden for casene. Begge hypoteser virker gennem negative eksternaliteter som støj, lys og trafik, så har de drevet modstanden, må borgerne forventes at begrunde den med netop dem. Findes det spor i høringssvar og artikler, styrker det tiltroen til en reel påvirkning. Diskussionen vurderer fundenes holdbarhed og samler dem i en forklarende typologi.
 
 ## 2. Teori
 
