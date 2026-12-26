@@ -97,7 +97,7 @@ Process tracingen er en plausibility probe, dvs. en indledende undersøgelse af,
 
 OI1 er, at negative eksternaliteter fremføres i over halvdelen af de negative høringssvar i Tinghøj. Et svar fremfører negative eksternaliteter, når det nævner gener som støj, lys, trafik, udsyn fra egen ejendom eller værditab. OI1 testes i Tinghøj, hvor X1, X2 og Y er høje, så mekanismen må kunne ses der. Sikkerheden er høj, for har generne drevet modstanden, må borgerne begrunde den med dem. Unikheden er lav, da generne er relevante argumenter i en planproces, uanset hvad der driver modstanden. OI1 er derfor en hoop-test.
 
-OI2 er, at krav om omplacering af hensyn til de negative eksternaliteter fylder langt mere i de negative høringssvar i Tinghøj end i Lunde. Et svar kodes som et sådant krav, når det kræver eller foreslår datacentret placeret et andet sted og i samme afsnit begrunder det med naboerne, fx nærheden til boliger, eller med størrelsen, fx højde eller areal. Det er de to kilder til eksternaliteterne, som X1 og X2 måler: hvor mange der rammes, og hvor store generne er. Borgere med koncentrerede omkostninger har et stærkt incitament til at mobilisere (Wilson 1995: 331–336), og det mest direkte middel er at få anlægget flyttet væk fra dem. Sikkerheden er middel, da borgerne med gener ikke nødvendigvis ræsonnerer sig frem til en omplacering, men lige så vel kan kræve projektet stoppet. Unikheden er høj, for et krav om omplacering accepterer projektet et andet sted og viser, at problemet er placeringen. Modstand mod datacentre generelt eller udenlandske techvirksomheder giver nemlig ingen grund til omplacering, og krav, der kun begrundes med planhensyn som landzone eller naturværdier, tælles ikke med. OI2 er dermed en smoking gun-test. Tilsammen udgør OI1 og OI2 en dobbelt afgørende test: OI1 skal bestås, for at forklaringen overlever, og OI2 er usandsynlig, hvis forklaringen er forkert.
+OI2 er, at krav om omplacering af hensyn til de negative eksternaliteter, dvs. begrundet med naboerne eller størrelsen, fylder langt mere i de negative høringssvar i Tinghøj end i Lunde. Borgere med koncentrerede omkostninger har et stærkt incitament til at mobilisere (Wilson 1995: 331–336), og det mest direkte middel er at få anlægget flyttet væk fra dem. Sikkerheden er middel, da borgerne med gener ikke nødvendigvis ræsonnerer sig frem til en omplacering, men lige så vel kan kræve projektet stoppet. Unikheden er høj, for et krav om omplacering accepterer projektet et andet sted og viser, at problemet er placeringen. Modstand mod datacentre generelt eller udenlandske techvirksomheder giver nemlig ingen grund til omplacering. OI2 er dermed unik for eksternalitetsforklaringen og en smoking gun-test. Resultaterne tolkes samlet: Fejler OI1, afkræftes forklaringen uanset OI2. Bestås kun OI1, er forklaringen relevant, men ikke bekræftet. Bestås begge, bekræftes forklaringen, og alternativerne svækkes betydeligt, så slutningen nærmer sig en dobbelt afgørende test (Collier 2011: 825–827).
 
 **Tabel 4:** Observerbare implikationer
 
@@ -105,7 +105,6 @@ OI2 er, at krav om omplacering af hensyn til de negative eksternaliteter fylder 
 |---|---|---|---|
 | OI1 | Negative eksternaliteter fremføres i over halvdelen af de negative høringssvar i Tinghøj | Høj / lav | Hoop |
 | OI2 | Krav om omplacering af hensyn til negative eksternaliteter fylder langt mere i Tinghøj end i Lunde | Middel / høj | Smoking gun |
-| Samlet | OI1 og OI2 tilsammen | Høj / høj | Dobbelt afgørende |
 
 Kodningen følger en lukket kodebog, der er udviklet ud fra en indledende åben kodning, og grænsetilfælde er afgjort efter faste regler (bilag 2). Den er foretaget af én koder (AI), så inter-koder-reliabiliteten kan ikke beregnes.
 
@@ -185,7 +184,7 @@ Process tracingen tester, om samvariationen i afsnit 4.2 og 4.3 afspejler en på
 | OI1 | Hoop | 47 af 50 (94 %) i Tinghøj nævner negative eksternaliteter | Bestået |
 | OI2 | Smoking gun | Tinghøj 44 % mod Lunde 3 % | Bestået |
 
-Eksternalitetsforklaringen har dermed bestået en dobbelt afgørende test. Kravene begrundes oftest med naboerne, men størrelsen nævnes næsten altid sammen med nærheden, fx i citatet ovenfor, så process tracingen kan ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
+Eksternalitetsforklaringen har dermed bestået begge test. Kravene begrundes oftest med naboerne, men størrelsen nævnes næsten altid sammen med nærheden, fx i citatet ovenfor, så process tracingen kan ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
 
 ## 5. Diskussion
 
@@ -197,7 +196,7 @@ Opgavens største styrke er designet. Tinghøj og Lunde ligner ikke blot hinande
 
 Målingsvaliditeten kan også diskuteres. Målingen af Y styrkes af, at den bygger på litteraturen om modstand mod vedvarende energi (Borch et al. 2023; Stokes et al. 2023) og indfanger både formelle og uformelle kanaler. Resultatet er desuden robust, da Tinghøj ligger højest på alle fire dimensioner, så rangordningen ikke afhænger af, hvordan dimensionerne vægtes. Afgrænsningen af naboer er inspireret af Varde Kommunes egen afgrænsning af nærområdet, og robusthedstesten ved 1 km giver samme mønster. Størrelsen er målt på både areal, antal datahaller og højde og hviler dermed ikke på ét enkelt mål. Målingerne af Y, X1 og X2 vurderes derfor at være valide.
 
-Process tracingen styrker desuden tiltroen til en reel påvirkning, da eksternalitetsforklaringen har bestået både en hoop-test og en smoking gun-test, der tilsammen er dobbelt afgørende. Sporene er dog kodet af én koder, så bekræftelsen er ikke endelig. Som plausibility probe viser undersøgelsen, at forklaringen er plausibel og fortjener mere omfattende test, mens ingen af hypoteserne kan afvises.
+Process tracingen styrker desuden tiltroen til en reel påvirkning, da eksternalitetsforklaringen har bestået både en hoop-test og en smoking gun-test, der tilsammen nærmer sig en dobbelt afgørende test. Sporene er dog kodet af én koder, så bekræftelsen er ikke endelig. Som plausibility probe viser undersøgelsen, at forklaringen er plausibel og fortjener mere omfattende test, mens ingen af hypoteserne kan afvises.
 
 Udviklingen efter måleperioden understøtter desuden analysen. Forligspartierne meddelte i december 2026, at de og Microsoft er enige om at droppe planlægningen ved Tinghøj “særligt af hensyn til den nærmeste boligbebyggelse”, mens den fortsætter i Lunde (GoVarde 2026). Erklæringen forklarer beslutningen og ikke modstanden, men kan læses som beslutningstagernes vurdering af, hvad modstanden handlede om. Den peger på de eksternaliteter, process tracingen fandt, men skiller ikke hypoteserne ad.
 
