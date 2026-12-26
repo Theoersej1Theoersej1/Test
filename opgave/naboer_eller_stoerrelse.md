@@ -1,7 +1,7 @@
 # Naboer og/eller størrelse?
 ## 1. Indledning
 
-I 2025 blev “jernmarker”, et negativt ord for store solcelleparker, kåret som årets ord (Dansk Sprognævn 2025), og i 2026 er datacentre blevet kaldt de nye jernmarker (Horsager 2026). Behovet for datacentre vokser med digitaliseringen og kunstig intelligens, og regeringen vil med en ny strategi gøre nye datacentre mere danske af hensyn til Danmarks suverænitet (Ritzau 2026). Flere kommuner har dog sat projekter i bero eller vil droppe dem efter lokal modstand, bl.a. Tårnby og Holbæk (Wowk 2026; Rasmussen 2026). For beslutningstagere er det derfor relevant at forstå, hvad der driver modstanden. Forskningen i lokal modstand har hidtil handlet om vedvarende energi (Borch et al. 2023; Stokes et al. 2023), og opgaven bidrager empirisk ved at undersøge modstand mod datacentre, der endnu er et nyt område.
+I 2025 blev “jernmarker”, et negativt ord for store solcelleparker, kåret som årets ord (Dansk Sprognævn 2025), og i 2026 er datacentre blevet kaldt de nye jernmarker (Horsager 2026). Behovet for datacentre vokser med digitaliseringen og kunstig intelligens, og regeringen vil med en ny strategi gøre nye datacentre mere danske af hensyn til Danmarks suverænitet (Ritzau 2026). Alligevel er 11 ud af 23 projekter blevet sat på pause i det nye år ([\[forfatter år\]]{.mark}). For beslutningstagere er det derfor relevant at forstå, hvad der driver modstanden. Forskningen i lokal modstand har hidtil handlet om vedvarende energi (Borch et al. 2023; Stokes et al. 2023), og opgaven bidrager empirisk ved at undersøge modstand mod datacentre, der endnu er et nyt område.
 
 To datacenterprojekter i Varde Kommune er oplagte at undersøge. Den 11. december 2025 præsenterede Microsoft to datacentre ved landsbyerne Tinghøj og Lunde (Microsoft 2025a; 2025b). Projekterne ligger ca. 14 km fra hinanden, har samme bygherre og har forløbet samtidig, og selvom begge projekter blev sat i bero i efteråret 2026 (Varde Kommune u.å.), tyder medieomtalen på, at det især er datacentret ved Tinghøj, der har mødt massiv modstand (Jenvall & Juul 2026). Det leder til følgende forskningsspørgsmål:
 
@@ -259,6 +259,8 @@ Horsager, J. (2026). Analyse: Datacentre bliver de nye jernmarker. ITWatch, 20. 
 
 Jenvall, L. & Juul, T. W. (2026). Oprøret ulmer: Over hele landet siger lokale nej til datacentre. DR, 28. oktober. https://www.dr.dk/nyheder/indland/oproeret-ulmer-over-hele-landet-siger-lokale-nej-til-datacentre
 
+[\[Forfatter\] (\[år\])]{.mark}. Datacentre sat på pause: Vidtgående forslag skal få byggeriet i gang igen. Jyllands-Posten, [\[dato\]]{.mark}. https://jyllands-posten.dk/indland/ECE19867909/datacentre-sat-paa-pause-vidtgaaende-forslag-skal-faa-byggeriet-i-gang-igen/
+
 Landis, J. R. & Koch, G. G. (1977). The measurement of observer agreement for categorical data. Biometrics, 33(1), 159–174.
 
 Laursen (2019) [\[fuld reference indsættes\]]{.mark}.
@@ -278,8 +280,6 @@ Olson, M. (1965). The Logic of Collective Action. Harvard University Press.
 OpenStreetMap-bidragydere (2026). OpenStreetMap \[adressedata\]. Hentet [\[dato\]]{.mark}. https://www.openstreetmap.org
 
 Przeworski, A. & Teune, H. (1970). The Logic of Comparative Social Inquiry. Wiley.
-
-Rasmussen, R. S. Q. (2026). Borgerprotester blev hørt – endnu en kommune vil droppe datacenter. DR, 29. oktober. https://www.dr.dk/nyheder/indland/borgerprotester-blev-hoert-endnu-en-kommune-vil-droppe-datacenter
 
 Reintoft, H. (2025). Microsoft med kategorisk og kold afvisning: Betaler ikke erstatning til ramte naboer. JydskeVestkysten, 16. december. https://jv.dk/varde/microsoft-med-kategorisk-og-kold-afvisning-betaler-ikke-erstatning-til-ramte-naboer
 
@@ -302,8 +302,6 @@ Varde Kommune (2026d). Datacenter: Microsoft ændrer antal og højde på haller 
 Varde Kommune (2026e). Datacenter: Microsoft ændrer antal og højde på haller \[nyhedsbrev om datacenter ved Lunde\], maj. https://vardekommune.dk/wp-content/uploads/2026/05/email-187788999853606781-1779171032.pdf
 
 Wilson, J. Q. (1995). Political Organizations. Princeton University Press.
-
-Wowk, N. P. (2026). Naboer er bekymrede for datacenter: Nu sætter kommunen projektet i bero. DR, 4. november. https://www.dr.dk/nyheder/indland/naboer-er-bekymrede-datacenter-nu-saetter-kommunen-projektet-i-bero
 
 ## Bilag 1: Søgeord
 
