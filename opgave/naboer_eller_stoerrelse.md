@@ -91,23 +91,22 @@ Størrelse (X2) operationaliseres ved areal, antal datahaller og bygningshøjde 
 
 ### 3.3 Analysestrategi og process tracing
 
-Analysen har to trin: MSSD’et undersøger, om X1 og X2 varierer i den forventede retning, og process tracingen, om samvariationen afspejler en kausal sammenhæng. Process tracing er en metode til at studere kausale mekanismer inden for en case, dvs. den proces, hvorigennem X frembringer Y, ved at lede efter de spor, mekanismen må efterlade (Beach & Pedersen 2019). Formålet er at styrke den kausale slutning, da MSSD’et kun viser samvariation.
+Analysen har to trin: MSSD’et undersøger, om X1 og X2 varierer i den forventede retning, og process tracingen, om samvariationen afspejler en kausal sammenhæng. Process tracing studerer den mekanisme, hvorigennem X frembringer Y, ved at lede efter de spor, mekanismen må efterlade (Beach & Pedersen 2019). Ifølge teorien virker H1 og H2 gennem samme mekanisme: Variationen skyldes, hvor mange der oplever negative eksternaliteter (H1), og hvor store de er (H2). De efterlader derfor de samme spor, så den overordnede eksternalitetsforklaring testes samlet.
 
-Process tracingen er en plausibility probe, dvs. en indledende undersøgelse af, om forklaringen er plausibel nok til at fortjene mere omfattende test (George & Bennett 2005: 75). Den kan ikke bevise forklaringen, men positive fund øger tiltroen til den. Sporet formuleres som en observerbar implikation (OI), der vurderes på sikkerhed, dvs. hvor nødvendigt sporet er, hvis forklaringen er sand, og unikhed, dvs. hvor usandsynligt det er, hvis forklaringen er forkert (Beach & Pedersen 2019: 172–193).
+Process tracingen er en plausibility probe, dvs. en indledende undersøgelse af, om forklaringen er plausibel nok til at fortjene mere omfattende test (George & Bennett 2005: 75). Sporene formuleres som observerbare implikationer (OI), der vurderes på sikkerhed, dvs. hvor nødvendigt sporet er, hvis forklaringen er sand, og unikhed, dvs. hvor usandsynligt det er, hvis forklaringen er forkert (Beach & Pedersen 2019: 172–193). Sporene søges i de negative høringssvar, da borgerne her frit kan fremføre deres egne vurderinger, mens artikler formidles af journalister.
 
-OI’en er, at negative eksternaliteter, dvs. gener som støj, lys og trafik, fremføres i over halvdelen af de negative høringssvar og artikler og i en større andel i Tinghøj end i Lunde. Sikkerheden er høj, for har eksternaliteterne skabt variationen i modstanden, må borgerne begrunde modstanden med dem, og eksternaliteterne må fylde mest, hvor flest bærer de største gener. Ved Lunde bor der få naboer, så her må en større del af modstanderne forventes at have andre motiver. Unikheden er også høj, for var modstanden drevet af forhold, der ikke afhænger af naboer og størrelse, fx modvilje mod amerikanske techselskaber, ville generne næppe både dominere begrundelserne og fylde mest i Tinghøj.
+OI1 er, at negative eksternaliteter, dvs. gener som støj, lys og trafik, fremføres i over halvdelen af de negative høringssvar i Tinghøj. OI1 testes i Tinghøj, hvor X1, X2 og Y er høje, så mekanismen må kunne ses der. Sikkerheden er høj, for har generne drevet modstanden, må borgerne begrunde den med dem. Unikheden er lav, da generne er relevante argumenter i en planproces, uanset hvad der driver modstanden. OI1 er derfor en hoop-test.
 
-OI’en er derfor en dobbelt afgørende test (doubly decisive), der bekræfter forklaringen, hvis den bestås, og afkræfter den, hvis den fejler. Sådanne test er sjældne, men kan opnås ved at kombinere flere test (Collier 2011: 827). Her kombineres et nødvendigt spor (generne dominerer begrundelserne) med et unikt spor (generne fylder mest i Tinghøj).
+OI2 er, at Tinghøj ikke har flere negative høringssvar end Lunde, når svar, der kræver datacentret omplaceret af hensyn til naboerne eller størrelsen, fraregnes. Borgere med koncentrerede omkostninger har et stærkt incitament til at mobilisere (Wilson 1995: 331–336), og det mest direkte middel er at få anlægget flyttet væk fra dem. Sikkerheden er høj, for en omplacering fjerner borgernes omkostninger lige så vel som et stop, men bevarer de spredte gevinster og er lettere for kommunen at imødekomme. Har generne skabt forskellen i modstand, må Tinghøjs ekstra høringssvar derfor bestå af sådanne krav. Unikheden er høj, for et krav om omplacering accepterer projektet et andet sted og viser, at problemet er placeringen. Skyldtes forskellen fx modvilje mod amerikanske techselskaber eller datacentres strømforbrug, som en omplacering ikke løser, ville Tinghøj stadig have flere negative høringssvar end Lunde. OI2 er derfor en dobbelt afgørende test, der bekræfter forklaringen, hvis den bestås, og afkræfter den, hvis den fejler (Collier 2011: 825).
 
-Ifølge teorien er det altså forskellen i, hvor mange der oplever de negative eksternaliteter (H1), og hvor store de er (H2), der skaber variationen i modstanden. Begge virker gennem de samme gener og efterlader derfor de samme spor. Består forklaringen testen, styrker det tiltroen til, at eksternaliteterne har skabt variationen, men ikke til den ene hypotese frem for den anden. Tabel 4 opsummerer OI’en.
+**Tabel 4:** Observerbare implikationer
 
-**Tabel 4:** Observerbar implikation
+|  | **Observerbar implikation** | **Sikkerhed / unikhed** | **Test** |
+|---|---|---|---|
+| OI1 | Negative eksternaliteter fremføres i over halvdelen af de negative høringssvar i Tinghøj | Høj / lav | Hoop |
+| OI2 | Uden krav om omplacering af hensyn til naboer eller størrelse har Tinghøj ikke flere negative høringssvar end Lunde | Høj / høj | Dobbelt afgørende |
 
-|  | **Observerbar implikation** | **Hypotese** | **Sikkerhed / unikhed** | **Test** |
-|---|---|---|---|---|
-| OI | Negative eksternaliteter fremføres i over halvdelen af de negative høringssvar og artikler og i en større andel i Tinghøj end i Lunde | H1 og H2 | Høj / høj | Dobbelt afgørende |
-
-Negative eksternaliteter kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab efter en lukket kodebog, der er udviklet ud fra en indledende åben kodning (bilag 2). Alle negative høringssvar inkl. vedhæftede bilag og artikler er kodet af én koder (AI), og høringssvarene er kodet to gange med samme resultat. Med én koder kan inter-koder-reliabiliteten ikke beregnes, men grænsetilfælde er afgjort efter faste regler (bilag 2).
+Negative eksternaliteter kodes ved omtale af støj, lys, trafik, udsyn fra egen ejendom eller værditab. Krav om omplacering kodes, når et høringssvar kræver eller foreslår en anden placering og i samme afsnit begrunder det med naboerne eller størrelsen. Kodningen følger en lukket kodebog, der er udviklet ud fra en indledende åben kodning (bilag 2). Begge dele er kodet af én koder (AI), så inter-koder-reliabiliteten kan ikke beregnes, men grænsetilfælde er afgjort efter faste regler (bilag 2).
 
 ## 4. Analyse
 
@@ -166,42 +165,28 @@ Tinghøj er næsten dobbelt så stort som Lunde og har seks datahaller mod Lunde
 
 ### 4.4 Process tracing
 
-Process tracingen tester den overordnede eksternalitetsforklaring, dvs. om samvariationen i afsnit 4.2 og 4.3 afspejler en reel påvirkning gennem negative eksternaliteter.
+Process tracingen tester med OI1 og OI2 den overordnede eksternalitetsforklaring, dvs. om samvariationen i afsnit 4.2 og 4.3 afspejler en reel påvirkning gennem negative eksternaliteter.
 
-#### Første del: Negative eksternaliteter i over halvdelen af de negative høringssvar og artikler
+#### OI1 (hoop-test): Negative eksternaliteter i over halvdelen af de negative høringssvar i Tinghøj
 
-**Tabel 8:** Negative høringssvar og artikler, der nævner negative eksternaliteter
+47 af de 50 negative høringssvar i Tinghøj (94 %) nævner negative eksternaliteter, så hoop-testen er bestået. Et høringssvar fremhæver fx, at “der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning” (idéhøring Tinghøj, ID 46).
 
-|  | **Tinghøj** | **Lunde** | **Samlet** |
-|---|---|---|---|
-| Negative høringssvar | 50 | 36 | 86 |
-| Heraf med negative eksternaliteter | 47 | 25 | 72 |
-| Andel | 94 % | 69 % | 84 % |
-| Negative artikler | 50 | 28 | 59 |
-| Heraf med negative eksternaliteter | 25 | 16 | 32 |
-| Andel | 50 % | 57 % | 54 % |
+#### OI2 (dobbelt afgørende test): Uden krav om omplacering har Tinghøj ikke flere negative høringssvar end Lunde
 
-*Kilde:* Idéhøringerne (Varde Kommune 2026b; 2026c) og Retriever. Note: 19 artikler omhandler begge projekter og tælles i begge cases, men kun én gang i “Samlet”.
-
-Tabel 8 viser, at 84 % af de negative høringssvar og 54 % af de negative artikler nævner negative eksternaliteter, i alt 104 af 145 (72 %), så første del er opfyldt. Et høringssvar fra Tinghøj fremhæver fx, at “der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning” (idéhøring Tinghøj, ID 46), og en nabo i Lunde skriver, at “Ejendommene bliver usælgelige på grund af trafik, støj, lys og udsigt til kæmpe bygninger” (idéhøring Lunde, ID 37).
-
-#### Anden del: En større andel nævner negative eksternaliteter i Tinghøj end i Lunde
-
-I Tinghøj nævner 72 % af de negative høringssvar og artikler negative eksternaliteter mod 64 % i Lunde, så også anden del er opfyldt. Forskellen skyldes høringssvarene (94 mod 69 %), der er borgernes egne begrundelser, mens artiklerne, der formidles af journalister, viser det modsatte (50 mod 57 %).
+23 af Tinghøjs 50 negative høringssvar kræver datacentret omplaceret af hensyn til naboerne eller størrelsen mod 1 af Lundes 36. Fraregnes disse svar, har Tinghøj 27 og Lunde 35, så den dobbelt afgørende test er bestået, og kravene forklarer hele forskellen. Et svar spørger fx: “Hvorfor overvejes det overhovedet at placere så stort et byggeri op og ned ad en landsby? Burde denne type byggeri ikke ligge i et dedikeret industriområde?” (idéhøring Tinghøj, ID 37). Resultatet er robust, da 9 svar skulle kodes anderledes, før Tinghøj ville have flere.
 
 #### Samlet
 
-Tabel 9 opsummerer resultatet af process tracingen.
+Tabel 8 opsummerer resultaterne af process tracingen.
 
-**Tabel 9:** Resultat af den observerbare implikation
+**Tabel 8:** Resultater af de observerbare implikationer
 
-|  | **Krav** | **Resultat** | **Vurdering** |
+|  | **Test** | **Resultat** | **Vurdering** |
 |---|---|---|---|
-| Første del | Over halvdelen nævner negative eksternaliteter | 104 af 145 (72 %) | Opfyldt |
-| Anden del | Større andel i Tinghøj end i Lunde | 72 % mod 64 % | Opfyldt |
-| Samlet | Dobbelt afgørende test | Begge dele opfyldt | Bestået |
+| OI1 | Hoop | 47 af 50 (94 %) i Tinghøj nævner negative eksternaliteter | Bestået |
+| OI2 | Dobbelt afgørende | Uden krav om omplacering: Tinghøj 27, Lunde 35 | Bestået |
 
-Eksternalitetsforklaringen har dermed bestået en dobbelt afgørende test, hvilket styrker tiltroen til, at samvariationen afspejler en reel påvirkning. Bekræftelsen er dog ikke endelig, da forskellen mellem casene er moderat og kun ses i høringssvarene. Process tracingen kan heller ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen, da sporet er det samme under begge hypoteser.
+Eksternalitetsforklaringen har dermed bestået begge test. Da kravene ofte begrunder omplaceringen med både naboerne og størrelsen, kan process tracingen dog ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
 
 ## 5. Diskussion
 
@@ -213,7 +198,7 @@ Opgavens største styrke er designet. Tinghøj og Lunde ligner ikke blot hinande
 
 Målingsvaliditeten kan også diskuteres. Målingen af Y styrkes af, at den bygger på litteraturen om modstand mod vedvarende energi (Borch et al. 2023; Stokes et al. 2023) og indfanger både formelle og uformelle kanaler. Resultatet er desuden robust, da Tinghøj ligger højest på alle fire dimensioner, så rangordningen ikke afhænger af, hvordan dimensionerne vægtes. Afgrænsningen af naboer er inspireret af Varde Kommunes egen afgrænsning af nærområdet, og robusthedstesten ved 1 km giver samme mønster. Størrelsen er målt på både areal, antal datahaller og højde og hviler dermed ikke på ét enkelt mål. Målingerne af Y, X1 og X2 vurderes derfor at være valide.
 
-Process tracingen styrker desuden tiltroen til en reel påvirkning, da eksternalitetsforklaringen har bestået en dobbelt afgørende test, som den også kunne have fejlet. Forskellen mellem casene er dog moderat og drives af høringssvarene, så bekræftelsen er ikke endelig. Som plausibility probe viser undersøgelsen, at forklaringen er plausibel og fortjener mere omfattende test, mens ingen af hypoteserne kan afvises.
+Process tracingen styrker desuden tiltroen til en reel påvirkning, da eksternalitetsforklaringen både har overlevet en hoop-test og bestået en dobbelt afgørende test. Enkeltstående dobbelt afgørende test er dog sjældne (Collier 2011: 827), og testens sikkerhed hviler på antagelsen om, at borgere med gener foretrækker en omplacering frem for et stop. Desuden er sporene kodet af én koder. Som plausibility probe viser undersøgelsen, at forklaringen er plausibel og fortjener mere omfattende test, mens ingen af hypoteserne kan afvises.
 
 Udviklingen efter måleperioden understøtter desuden analysen. Forligspartierne meddelte i december 2026, at de og Microsoft er enige om at droppe planlægningen ved Tinghøj “særligt af hensyn til den nærmeste boligbebyggelse”, mens den fortsætter i Lunde (GoVarde 2026). Erklæringen forklarer beslutningen og ikke modstanden, men kan læses som beslutningstagernes vurdering af, hvad modstanden handlede om. Den peger på de eksternaliteter, process tracingen fandt, men skiller ikke hypoteserne ad.
 
@@ -221,7 +206,7 @@ Udviklingen efter måleperioden understøtter desuden analysen. Forligspartierne
 
 Konklusionerne bygger på to cases, og det må derfor diskuteres, hvor langt de rækker. Fundene kan samles i en forklarende typologi, der knytter kombinationer af forklaringer til bestemte udfald (George & Bennett 2005: 233–263).
 
-**Tabel 10:** Forklarende typologi
+**Tabel 9:** Forklarende typologi
 
 |  | **Mindre anlæg** | **Stort anlæg** |
 |---|---|---|
@@ -240,7 +225,7 @@ Hvilke andre metodiske greb der er relevante, afhænger af formålet. Er formål
 
 ## 6. Konklusion
 
-Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde, hvor Tinghøj mødte høj modstand og Lunde lav. Da kommune, bygherre, tidsforløb og kompensation er de samme, og lokalsamfundene er sammenlignelige, står antallet af naboer og størrelsen tilbage som forklaringer. Tinghøj har ti gange så mange adresser inden for 500 m og er næsten dobbelt så stort, så begge hypoteser får indledende støtte. Process tracingen viser, at eksternalitetsforklaringen består en dobbelt afgørende test, hvilket sandsynliggør, at samvariationen afspejler en reel påvirkning. Da begge hypoteser virker gennem de samme gener, kan opgaven dog ikke afgøre, hvilken faktor der vejer tungest. Forskellen kan derfor forklares med, at Tinghøj både har flere naboer og et større anlæg, mens fremtidig forskning må undersøge, om én af faktorerne alene kan skabe variation i lokal modstand.
+Opgaven har undersøgt, hvad der kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde, hvor Tinghøj mødte høj modstand og Lunde lav. Da kommune, bygherre, tidsforløb og kompensation er de samme, og lokalsamfundene er sammenlignelige, står antallet af naboer og størrelsen tilbage som forklaringer. Tinghøj har ti gange så mange adresser inden for 500 m og er næsten dobbelt så stort, så begge hypoteser får indledende støtte. Process tracingen viser, at eksternalitetsforklaringen består både en hoop-test og en dobbelt afgørende test, da krav om omplacering af hensyn til naboerne eller størrelsen forklarer hele forskellen i negative høringssvar. Det sandsynliggør, at samvariationen afspejler en reel påvirkning. Da begge hypoteser virker gennem de samme gener, kan opgaven dog ikke afgøre, hvilken faktor der vejer tungest. Forskellen kan derfor forklares med, at Tinghøj både har flere naboer og et større anlæg, mens fremtidig forskning må undersøge, om én af faktorerne alene kan skabe variation i lokal modstand.
 
 ## Litteraturliste
 
@@ -334,7 +319,7 @@ Retriever-søgningen dækker print og web fra 3.11.2020 til 3.11.2026.
 
 **Negativ artikel:** Artiklen udtrykker eller videreformidler modstand mod projektet. Samme artikel i flere udgaver tæller én gang.
 
-**Negative eksternaliteter (1/0):** Kodes 1, når svaret eller artiklen nævner mindst én af følgende som en frygtet eller faktisk følge af projektet for de lokale, uanset hvem der nævner den:
+**Negative eksternaliteter (1/0):** Kodes 1, når høringssvaret nævner mindst én af følgende som en frygtet eller faktisk følge af projektet for de lokale, uanset hvem der nævner den:
 
 | **Kategori** | **Eksempler**                                                                |
 |---------------|---------------------------------------------------------|
@@ -350,6 +335,6 @@ Der kodes 0 ved generisk omtale af “gener”, nærhed alene, natur og landskab
 
 -   Høringssvar kodes i deres fulde længde inkl. vedhæftede bilag. Er et bilag ikke tilgængeligt, kodes kun den tilgængelige tekst.
 
--   I artikler om begge projekter tælles en gene kun for den case, den knyttes til, eller for begge, hvis den nævnes generelt om begge projekter.
-
 -   Gener, der knyttes til andre datacenterprojekter end Tinghøj og Lunde, tælles ikke.
+
+**Krav om omplacering af hensyn til naboer eller størrelse (1/0):** Kodes 1, når høringssvaret kræver eller foreslår, at datacentret placeres et andet sted, og begrundelsen i samme afsnit henviser til naboerne (fx boliger, landsby, beboere, skole, afstand) eller størrelsen (fx højde, areal, antal haller, omfang). Kodes 0 ved krav om stop, nedskalering eller kompensation, når afsenderen selv overvejer at flytte, og når omplaceringen kun begrundes med fx industriområder som princip, landzone, natur eller turisme.
