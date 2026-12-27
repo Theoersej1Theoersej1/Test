@@ -1,13 +1,13 @@
 # Naboer og/eller størrelse?
 ## 1. Indledning
 
-I 2025 blev “jernmarker”, et negativt ord for store solcelleparker, kåret som årets ord (Dansk Sprognævn 2025), og i 2026 er datacentre blevet kaldt de nye jernmarker (Horsager 2026). Behovet for datacentre vokser med digitaliseringen og kunstig intelligens, og regeringen vil med en ny strategi gøre nye datacentre mere danske af hensyn til Danmarks suverænitet (Ritzau 2026). Alligevel er 11 ud af 23 projekter blevet sat på pause i det nye år ([\[forfatter år\]]{.mark}). For beslutningstagere er det derfor relevant at forstå, hvad der driver modstanden. Forskningen i lokal modstand har hidtil handlet om vedvarende energi (Borch et al. 2023; Stokes et al. 2023), og opgaven bidrager empirisk ved at undersøge modstand mod datacentre, der endnu er et nyt område.
+Digitaliseringen og kunstig intelligens har skabt et stigende behov for datakraft, og danske datacentre er blevet en eksplicit prioritet for regeringen (Ritzau 2026). Selvom datacentre dermed er en nødvendighed, er 11 ud af 23 nye danske datacenterprojekter dog blevet sat i bero efter massiv lokal modstand i 2026 ([\[forfatter år\]]{.mark}). For beslutningstagere er det derfor altafgørende at forstå, hvad der driver modstanden. Forskningen i lokal modstand har dog hidtil handlet om vedvarende energiprojekter (Borch et al. 2023; Stokes et al. 2023), og denne opgave bidrager derved empirisk ved at undersøge karakteristika ved lokal modstand mod datacentre.
 
-To datacenterprojekter i Varde Kommune er oplagte at undersøge. Den 11. december 2025 præsenterede Microsoft to datacentre ved landsbyerne Tinghøj og Lunde (Microsoft 2025a; 2025b). Projekterne ligger ca. 14 km fra hinanden, har samme bygherre og har forløbet samtidig, og selvom begge projekter blev sat i bero i efteråret 2026 (Varde Kommune u.å.), tyder medieomtalen på, at det især er datacentret ved Tinghøj, der har mødt massiv modstand (Jenvall & Juul 2026). Det leder til følgende forskningsspørgsmål:
+To datacenterprojekter i Varde Kommune er oplagte at undersøge. Den 11. december 2025 præsenterede Microsoft to datacentre ved landsbyerne Tinghøj og Lunde (Microsoft 2025a; 2025b). Projekterne ligger ca. 14 km fra hinanden, har samme bygherre og har forløbet samtidig, men har tilsyneladende mødt forskellig modstand, da datacentret ved Tinghøj er droppet, mens datacentret ved Lunde fortsætter (GoVarde 2026). Det leder til følgende forskningsspørgsmål:
 
 > *Hvad kan forklare forskellen i lokal modstand mod datacentrene ved Tinghøj og Lunde?*
 
-Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb (Beach & Pedersen 2016: 1–9). Med udgangspunkt i rational choice opstilles to hypoteser om, hvordan antallet af naboer og datacentrets størrelse påvirker modstanden. Efter en kortlægning af modstanden undersøger et most similar systems design (MSSD), om naboer og størrelse samvarierer med den lokale modstand som forventet. Derefter undersøges det gennem process tracing, om borgernes egne begrundelser for modstanden passer med hypoteserne. Begge hypoteser virker gennem negative eksternaliteter som støj, lys og trafik, så har de drevet variation i modstanden, må borgerne forventes at begrunde den med netop dem. Diskussionen vurderer sluttelig fundenes holdbarhed og samler dem i en forklarende typologi.
+Spørgsmålet er forklarende og casebaseret, da det søger årsagen til et udfald i to afgrænsede forløb (Beach & Pedersen 2016: 1–9). Med udgangspunkt i rational choice opstilles to hypoteser om, hvordan antallet af naboer og datacentrets størrelse påvirker modstanden. Efter en kortlægning af modstanden undersøger et most similar systems design (MSSD) om naboer og størrelse samvarierer med den lokale modstand som forventet. Derefter undersøges det gennem process tracing, om borgernes egne begrundelser for modstanden passer med hypoteserne. Begge hypoteser virker gennem negative eksternaliteter som støj, lys og trafik, så har de drevet variation i modstanden, må borgerne forventes at begrunde den med netop dem. Diskussionen vurderer sluttelig fundenes holdbarhed og samler dem i en forklarende typologi.
 
 ## 2. Teori
 
@@ -29,9 +29,9 @@ H1 og H2 er altså to udgaver af én overordnet eksternalitetsforklaring. Modsta
 
 ### 3.1 Forskningsdesign
 
-Opgaven er et kvalitativt komparativt casestudie, der kombinerer et most similar systems design (MSSD) med process tracing. MSSD bygger på Mills forskelsmetode: Når to cases ligner hinanden mest muligt på kontrolvariablene, men varierer på den afhængige variabel, kan de forhold, der er ens, udelukkes som forklaring på forskellen i udfaldet (Przeworski & Teune 1970; Andersen & Skaaning 2025). Tinghøj og Lunde er særdeles velegnede, da mange variable eksplicit er ens.
+Opgaven er et kvalitativt komparativt casestudie, der kombinerer et most similar systems design (MSSD) med process tracing. MSSD bygger på Mills forskelsmetode, hvor de forhold, der er ens, kan udelukkes som forklaring på forskellen i udfaldet, når to cases ligner hinanden mest muligt på kontrolvariablene, men varierer på den afhængige variabel (Przeworski & Teune 1970; Andersen & Skaaning 2025). Tinghøj og Lunde er særdeles velegnede, da mange variable er ens.
 
-Begge projekter ligger i Varde Kommune, er behandlet efter samme procedure og har mødt samme byråd. Den fælles kommune gør det også sandsynligt, at lokalsamfundene ligner hinanden, hvilket er relevant, fordi ressourcer og netværk påvirker evnen til at mobilisere (McCarthy & Zald 1977). Tabel 1 sammenligner dertil lokalsamfundene på centrale variable.
+Begge projekter ligger i Varde Kommune, er behandlet efter samme procedure og har mødt samme byråd. Den fælles kommune gør det også sandsynligt, at lokalsamfundene ligner hinanden, hvilket er relevant, fordi ressourcer og netværk påvirker evnen til at mobilisere modstand (McCarthy & Zald 1977). Tabel 1 sammenligner dertil lokalsamfundene på centrale variable.
 
 **Tabel 1:** Lokalsamfundenes karakteristika
 
@@ -42,13 +42,13 @@ Begge projekter ligger i Varde Kommune, er behandlet efter samme procedure og ha
 | Gns. alder | 45,5 | 42,9 |
 | Blå blok (KV25) | 70,3 % | 68,9 % |
 
-*Kilde:* Danmarks Statistik (2026) for Varde Sogn (Tinghøj) og Lunde Sogn. Blå blok er stemmer på C, I, O, V og Æ ved kommunalvalget 2025 i afstemningsområderne Tinghøj og Lunde.
+*Kilde:* Danmarks Statistik (2026). Blå blok er stemmer på C, I, O, V og Æ ved kommunalvalget 2025 i afstemningsområderne Tinghøj og Lunde.
 
 Forskellene er begrænsede, og lokalsamfundene antages derfor at have haft omtrent samme forudsætninger for at mobilisere sig, hvilket styrker designet.
 
-At begge projekter har samme bygherre, er en yderligere styrke. Der findes ingen lovbestemt kompensationsordning for naboer til datacentre, så kompensationen afhænger af bygherren (Varde Kommune u.å.). Microsoft afviste indledningsvis i begge cases at kompensere naboerne (Reintoft 2025; 2026), men tilbød i september 2026 en frivillig nabostøtteordning for ejendomme inden for 500 m af byggefeltet (Microsoft 2026). Kompensationen, der kan influere modstanden, var dermed den samme i begge cases, og den fælles bygherre betyder, at Microsofts ejerskab ikke kan forklare forskellen i modstand.
+At begge projekter har samme bygherre, er en yderligere styrke. Der findes ingen lovbestemt kompensationsordning for naboer til datacentre, så kompensationen afhænger af bygherren (Varde Kommune u.å.). Microsoft afviste indledningsvis i begge cases at kompensere naboerne (Reintoft 2025), men tilbød i september 2026 en frivillig nabostøtteordning for ejendomme inden for 500 m af byggefeltet (Microsoft 2026). Kompensationen, der kan influere modstanden, var dermed den samme i begge cases, og den fælles bygherre betyder, at Microsofts ejerskab ikke kan forklare forskellen i modstand.
 
-Endelig har projekterne haft samme tidsforløb, da ansøgningerne blev indsendt samme dag i december 2025 og løbende blev behandlet samtidig. Det er relevant, fordi datacentre i 2026 blev et nationalt stridsspørgsmål (Horsager 2026), så borgerne i begge cases kunne mobilisere i samme nationale stemning. Tabel 2 opsummerer designet.
+Endelig har projekterne haft samme tidsforløb, da ansøgningerne blev indsendt samme dag i december 2025 og løbende blev behandlet samtidig. Det er relevant, fordi datacentre i 2026 blev et nationalt stridsspørgsmål (Horsager 2026), så borgerne i begge cases kunne mobilisere i samme nationale stemning. Tabel 2 opsummerer casenes sammenlignelighed.
 
 **Tabel 2:** Most similar systems design
 
@@ -60,11 +60,11 @@ Endelig har projekterne haft samme tidsforløb, da ansøgningerne blev indsendt 
 | Kompensationsgrad | Ens | Ens |
 | Lokalsamfund | Sammenlignelige | Sammenlignelige |
 
-Designet holder dermed kontrolvariablene konstante, og tilbage står en eventuel variation i antallet af naboer (X1) og anlæggets størrelse (X2), der kan have skabt variation i lokal modstand. 
+Designet holder dermed en række kontrolvariable konstante, og tilbage står en eventuel variation i antallet af naboer (X1) og anlæggets størrelse (X2), der kan have skabt variation i lokal modstand. 
 
 ### 3.2 Operationalisering og datagrundlag
 
-Lokal modstand (Y) forstås med udgangspunkt i litteraturen om vedvarende energi som kollektiv handling fra borgere og lokale organisationer, der søger at forhindre eller væsentligt ændre et projekt (Stokes et al. 2023; Borch et al. 2023). Da modstanden kan komme til udtryk gennem flere kanaler, måles den på fire dimensioner, der hver scores 1–5 og lægges sammen til et additivt indeks fra 4 til 20 (4–9 lav, 10–14 middel, 15–20 høj). Tabel 3 viser skalaerne.
+Lokal modstand (Y) forstås med udgangspunkt i litteraturen om vedvarende energi som kollektiv handling fra borgere og lokale organisationer, der søger at forhindre eller væsentligt ændre et projekt (Stokes et al. 2023; Borch et al. 2023). Da modstanden kan komme til udtryk gennem flere kanaler, måles den på fire dimensioner, der hver scores 1–5 og lægges sammen til et additivt indeks fra 4 til 20. Tabel 3 viser dimensionerne og skalaerne.
 
 **Tabel 3:** Dimensioner og skalaer for lokal modstand
 
@@ -85,9 +85,9 @@ Den fjerde dimension er antallet af unikke negative artikler, da medierne er en 
 
 To kodere har uafhængigt af hinanden kodet, om høringssvar og artikler er negative, hvorefter uenigheder er løst i fællesskab. Inden da var Cohens kappa 0,87 for høringssvar og 0,84 for artikler, svarende til næsten fuld enighed (Cohen 1960; Landis & Koch 1977). Inter-koder-reliabiliteten er dermed høj og giver tiltro til, at vurderingen er konsistent og kan gentages af andre.
 
-Naboer (X1) operationaliseres som adresser inden for 500 m af projektområdets grænse. Afgrænsningen er fastlagt ud fra Varde Kommunes definition af nærområdet ved storskalaanlæg (Varde Kommune 2026a). Som robusthedstest opgøres også adresser inden for 1 km.
+Casenes score på de fire dimensioner lægges sammen til den endelige Y-variabel fra 4 til 20, hvor 4–9 er lav modstand, 10–14 middel modstand og 15–20 høj modstand.
 
-Størrelse (X2) operationaliseres ved areal, antal datahaller og bygningshøjde i ansøgningerne fra december 2025.
+Naboer (X1) operationaliseres som adresser inden for 500 m af projektområdets grænse. Afgrænsningen er fastlagt ud fra Varde Kommunes definition af nærområdet ved storskalaanlæg (Varde Kommune 2026a). Som robusthedstest opgøres også adresser inden for 1 km. Størrelse (X2) operationaliseres ved areal, antal datahaller og bygningshøjde i ansøgningerne fra december 2025.
 
 ### 3.3 Analysestrategi og process tracing
 
@@ -251,8 +251,6 @@ Danmarks Statistik (2025). Hver femte ældre arbejder ugentligt frivilligt. Nyt 
 
 Danmarks Statistik (2026). Statistikbanken, tabel [\[ID’er indsættes\]]{.mark}. Hentet [\[dato\]]{.mark}. https://www.statistikbanken.dk
 
-Dansk Sprognævn (2025). JERNMARKER er årets ord 2025. 12. december. https://dsn.dk/nyheder-og-arrangementer/jernmarker-er-aarets-ord-2025/
-
 George, A. L. & Bennett, A. (2005). Case Studies and Theory Development in the Social Sciences. MIT Press.
 
 GoVarde (2026). Planlægningen af et datacenter ved Tinghøj droppet \[pressemeddelelse fra Venstre, Socialdemokratiet og Liberal Alliance\]. GoVarde.dk, 3. december. https://govarde.dk/planlaegningen-af-et-datacenter-ved-tinghoej-droppet/
@@ -260,8 +258,6 @@ GoVarde (2026). Planlægningen af et datacenter ved Tinghøj droppet \[pressemed
 Hillman, A. L. (2019). Public Finance and Public Policy (3. udg.). Cambridge University Press.
 
 Horsager, J. (2026). Analyse: Datacentre bliver de nye jernmarker. ITWatch, 20. februar. https://itwatch.dk/ITNyt/Strategi/article19040456.ece
-
-Jenvall, L. & Juul, T. W. (2026). Oprøret ulmer: Over hele landet siger lokale nej til datacentre. DR, 28. oktober. https://www.dr.dk/nyheder/indland/oproeret-ulmer-over-hele-landet-siger-lokale-nej-til-datacentre
 
 [\[Forfatter\] (\[år\])]{.mark}. Datacentre sat på pause: Vidtgående forslag skal få byggeriet i gang igen. Jyllands-Posten, [\[dato\]]{.mark}. https://jyllands-posten.dk/indland/ECE19867909/datacentre-sat-paa-pause-vidtgaaende-forslag-skal-faa-byggeriet-i-gang-igen/
 
@@ -286,8 +282,6 @@ OpenStreetMap-bidragydere (2026). OpenStreetMap \[adressedata\]. Hentet [\[dato\
 Przeworski, A. & Teune, H. (1970). The Logic of Comparative Social Inquiry. Wiley.
 
 Reintoft, H. (2025). Microsoft med kategorisk og kold afvisning: Betaler ikke erstatning til ramte naboer. JydskeVestkysten, 16. december. https://jv.dk/varde/microsoft-med-kategorisk-og-kold-afvisning-betaler-ikke-erstatning-til-ramte-naboer
-
-Reintoft, H. (2026). Partier vil tvinge Microsoft til forhandlingsbordet. JydskeVestkysten (Esbjerg), 10. juni, s. 10–11.
 
 Ritzau (2026). Ny strategi fra regeringen vil gøre nye datacentre mere danske. Kristeligt Dagblad, 11. august. https://www.kristeligt-dagblad.dk/danmark/ny-strategi-fra-regeringen-vil-goere-nye-datacentre-mere-danske
 
