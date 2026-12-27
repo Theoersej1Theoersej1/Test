@@ -97,9 +97,9 @@ Process tracing studerer den mekanisme, hvorigennem X frembringer Y, ved at lede
 
 Sporene formuleres som observerbare implikationer (OI), der vurderes på sikkerhed, dvs. hvor nødvendigt sporet er, hvis forklaringen er sand, og unikhed, dvs. hvor usandsynligt det er, hvis forklaringen er forkert (Beach & Pedersen 2019: 172–193). Sporene søges i de negative høringssvar, da borgerne her frit kan fremføre deres egne vurderinger.
 
-OI1 er, at negative eksternaliteter fremføres i over halvdelen af de negative høringssvar i Tinghøj. Et svar fremfører negative eksternaliteter, når det nævner gener som støj, lys, trafik, udsyn fra egen ejendom eller værditab. OI1 testes i Tinghøj, hvor X1, X2 og Y er høje, så mekanismen må kunne ses der. Sikkerheden er høj, for hvis generne har drevet modstanden, må borgerne begrunde den med dem. Unikheden er lav, da generne også kan nævnes som supplerende argumenter, selvom modstanden er drevet af andre forhold. OI1 er derfor en hoop-test.
+OI1 er, at langt flere negative høringssvar begrunder modstanden med negative eksternaliteter i Tinghøj end i Lunde. Et svar fremfører negative eksternaliteter, når det nævner gener som støj, lys, trafik, udsyn fra egen ejendom eller værditab. Sikkerheden er høj, for har eksternaliteterne skabt forskellen i modstand, må flest begrunde modstanden med dem i casen med flest naboer og det største anlæg. Unikheden er lav, da generne også kan nævnes som supplerende argumenter, selvom modstanden er drevet af andre forhold. OI1 er derfor en hoop-test.
 
-OI2 er, at krav om omplacering af hensyn til de negative eksternaliteter fylder langt mere i de negative høringssvar i Tinghøj end i Lunde. Hvor OI1 kun undersøger Tinghøj, sammenligner OI2 de to cases. Skyldes forskellen i modstand de negative eksternaliteter, må krav om at få dem fjernet nemlig fylde mest i casen med flest naboer og det største anlæg. Unikheden er høj, fordi borgere, der bærer de negative eksternaliteter, kan få dem fjernet ved en omplacering, og et sådant krav viser, at modstanden er rettet mod placeringen og ikke mod datacentre generelt. Omplacering kan dog også foreslås af hensyn til fx naturværdier, og derfor kodes svarenes begrundelse, så kun krav af hensyn til nabogener tælles med. Sikkerheden er lav, da borgerne med gener ikke nødvendigvis ræsonnerer sig frem til en omplacering, men lige så vel kan kræve projektet stoppet. Med høj unikhed og lav sikkerhed er OI2 en smoking gun-test.
+OI2 er, at krav om omplacering af hensyn til de negative eksternaliteter fylder langt mere i de negative høringssvar i Tinghøj end i Lunde. Skyldes forskellen i modstand de negative eksternaliteter, må også krav om at få dem fjernet fylde mest i casen med flest naboer og det største anlæg. Unikheden er høj, fordi borgere, der bærer de negative eksternaliteter, kan få dem fjernet ved en omplacering, og et sådant krav viser, at modstanden er rettet mod placeringen og ikke mod datacentre generelt. Omplacering kan dog også foreslås af hensyn til fx naturværdier, og derfor kodes svarenes begrundelse, så kun krav af hensyn til nabogener tælles med. Sikkerheden er lav, da borgerne med gener ikke nødvendigvis ræsonnerer sig frem til en omplacering, men lige så vel kan kræve projektet stoppet. Med høj unikhed og lav sikkerhed er OI2 en smoking gun-test.
 
 Resultaterne af OI1 og OI2 tolkes samlet: Fejler OI1, afkræftes forklaringen uanset OI2. Bestås kun OI1, er forklaringen relevant, men ikke bekræftet. Bestås begge, bekræftes forklaringen, og alternativerne svækkes betydeligt, så slutningen nærmer sig en dobbelt afgørende test (Collier 2011: 825–827).
 
@@ -107,7 +107,7 @@ Resultaterne af OI1 og OI2 tolkes samlet: Fejler OI1, afkræftes forklaringen ua
 
 |  | **Observerbar implikation** | **Sikkerhed / unikhed** | **Test** |
 |---|---|---|---|
-| OI1 | Negative eksternaliteter fremføres i over halvdelen af de negative høringssvar i Tinghøj | Høj / lav | Hoop |
+| OI1 | Langt flere negative høringssvar begrunder modstanden med negative eksternaliteter i Tinghøj end i Lunde | Høj / lav | Hoop |
 | OI2 | Krav om omplacering af hensyn til negative eksternaliteter fylder langt mere i Tinghøj end i Lunde | Lav / høj | Smoking gun |
 
 Kodningen følger en lukket kodebog, der er udviklet ud fra en indledende åben kodning, og grænsetilfælde er afgjort efter faste regler (bilag 2). Den er foretaget af én koder (AI), så inter-koder-reliabiliteten kan ikke beregnes.
@@ -171,9 +171,9 @@ Tinghøj er næsten dobbelt så stort som Lunde og har seks datahaller mod Lunde
 
 Process tracingen tester, om samvariationen i afsnit 4.2 og 4.3 afspejler en påvirkning gennem negative eksternaliteter.
 
-#### OI1 (hoop-test): Negative eksternaliteter i over halvdelen af de negative høringssvar i Tinghøj
+#### OI1 (hoop-test): Langt flere negative høringssvar begrunder modstanden med negative eksternaliteter i Tinghøj end i Lunde
 
-47 af de 50 negative høringssvar i Tinghøj (94 %) nævner negative eksternaliteter, så hoop-testen er bestået. Et høringssvar fremhæver fx, at “der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning” (idéhøring Tinghøj, ID 46).
+47 af Tinghøjs 50 negative høringssvar (94 %) nævner negative eksternaliteter mod 25 af Lundes 36 (69 %), så hoop-testen er bestået. Et høringssvar fremhæver fx, at “der ligger 100 husstande indenfor 500 meter fra byggeriet, som ikke kan undgå at blive påvirket af støj, lysforurening, trafik og visuel påvirkning” (idéhøring Tinghøj, ID 46).
 
 #### OI2 (smoking gun-test): Krav om omplacering af hensyn til negative eksternaliteter fylder langt mere i Tinghøj end i Lunde
 
@@ -185,7 +185,7 @@ Process tracingen tester, om samvariationen i afsnit 4.2 og 4.3 afspejler en på
 
 |  | **Test** | **Resultat** | **Vurdering** |
 |---|---|---|---|
-| OI1 | Hoop | 47 af 50 (94 %) i Tinghøj nævner negative eksternaliteter | Bestået |
+| OI1 | Hoop | Tinghøj 47 (94 %) mod Lunde 25 (69 %) | Bestået |
 | OI2 | Smoking gun | Tinghøj 44 % mod Lunde 3 % | Bestået |
 
 Eksternalitetsforklaringen har dermed bestået begge test. Kravene begrundes oftest med naboerne, men størrelsen nævnes næsten altid sammen med nærheden, fx i citatet ovenfor, så process tracingen kan ikke afgøre, om det er naboerne, størrelsen eller de to i samspil, der skaber forskellen.
