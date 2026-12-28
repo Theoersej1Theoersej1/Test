@@ -81,7 +81,7 @@ Flag: BORDERLINE = svag eller tvetydig illoyalitet. ACTOR-ELIGIBILITY = aktøren
 | 13 | a dozen MILITARY OFFICERs | Last year, he dismissed a dozen MILITARY OFFICERs | Government action; no act by the officers is described. |
 | 14 | SOLDIERs | rumours that SOLDIERs were hunting disgruntled junta member COLONEL Major Mathias Doue | Rule 2: rumour; not stated whether these soldiers act for or against the junta. |
 | 14 | TROOP movements | Rumours of shooting and TROOP movements swept the commercial capital | Rule 2: rumour without an identified direction. |
-| 15 | second- and thirdranking command OFFICERs | The junta has fired its second- and thirdranking command OFFICERs | Dismissal by the junta; no act by these officers is described. |
+| 15 | second- and third-ranking command OFFICERs | The junta has fired its second- and third-ranking command OFFICERs | Dismissal by the junta; no act by these officers is described. |
 | 15 | Guei’s junta | rose to power in a Dec. 24 coup | Rule 6: the coup nine months earlier, mentioned in passing. |
 | 15 | MILITARY | The junta quelled two smaller MILITARY uprisings since | Rule 6: earlier uprisings mentioned in passing (no actor, date or place). |
 | 16 | SECURITY FORCEs | stormed a base housing the rebels | Loyal. |
